@@ -9,7 +9,7 @@
       "@id": "https://nexahubtech.company/#organization",
       "name": "NexaHubTech",
       "url": "https://nexahubtech.company/",
-      "description": "NexaHubTech is a Nigerian software company with two arms: a software studio that designs, builds and maintains software for businesses, and NexaHubTech Academy, which teaches practical technology skills — online and in person — and develops the talent our engineering work depends on.",
+      "description": "NexaHubTech is a Nigerian software company. We design, build, and maintain software for businesses, and run NexaHubTech Academy to teach practical tech skills virtually and in-house — training some of the talent that goes on to build with us.",
       "slogan": "Design. Ship. Support.",
       "logo": {
         "@type": "ImageObject",
@@ -107,7 +107,7 @@
       "name": "NexaHubTech Academy",
       "alternateName": "NexaHubTech Academy, the training arm of NexaHubTech",
       "url": "https://nexahubtech.company/academy",
-      "description": "NexaHubTech Academy is the training arm of NexaHubTech, alongside its software studio. It teaches software development, data, office productivity and video in live, instructor-led courses — online or in person, starting any day.",
+      "description": "Through NexaHubTech Academy, we teach software development, data, office productivity, and video in live, instructor-led courses — virtual or in-house, starting any day.",
       "slogan": "Learn. Build. Ship.",
       "parentOrganization": {
         "@id": "https://nexahubtech.company/#organization"
@@ -135,7 +135,7 @@
       "@id": "https://nexahubtech.company/#website",
       "url": "https://nexahubtech.company/",
       "name": "NexaHubTech",
-      "description": "NexaHubTech designs, builds and maintains production software for businesses and founders — scoped carefully, built properly, and supported long after launch. Based in Abuja, Nigeria.",
+      "description": "NexaHubTech designs, builds and maintains software for businesses and founders, from Abuja, Nigeria.",
       "inLanguage": "en-NG",
       "publisher": {
         "@id": "https://nexahubtech.company/#organization"
@@ -260,7 +260,7 @@
       "@id": "https://nexahubtech.company/courses/computer-essentials#course",
       "url": "https://nexahubtech.company/courses/computer-essentials",
       "name": "Computer Essentials",
-      "description": "From never having used a computer to managing files, browsing safely, and working with documents — with an instructor beside you every step.",
+      "description": "From your first time on a computer to files, safe browsing and documents, with an instructor beside you.",
       "about": "Digital Literacy & PC Basics",
       "image": "https://nexahubtech.company/og/course-computer-essentials.jpg",
       "inLanguage": "en",
@@ -323,7 +323,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "Live online",
+          "name": "Virtual",
           "price": "65000",
           "description": "₦65,000 in full, or 2 × ₦35,000.",
           "url": "https://nexahubtech.company/enrol?course=computer-essentials"
@@ -336,7 +336,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "In person",
+          "name": "In-house",
           "price": "75000",
           "description": "₦75,000 in full, or 2 × ₦40,000.",
           "url": "https://nexahubtech.company/enrol?course=computer-essentials"
@@ -346,13 +346,13 @@
         {
           "@type": "CourseInstance",
           "courseMode": "Online",
-          "description": "Taught live — online or in person. Learn live online with screen sharing and guided practice, or in person in a class of no more than 6 on machines provided in our Kubwa centre. Either way an instructor is beside you explaining every step, and you start whenever you are ready.",
+          "description": "Taught live — virtual or in-house. Learn in a live virtual class with screen sharing and guided practice, or in-house on machines provided in our Kubwa centre. Either way an instructor is beside you explaining every step, and you start whenever you are ready.",
           "duration": "P6W"
         },
         {
           "@type": "CourseInstance",
           "courseMode": "Onsite",
-          "description": "Taught live — online or in person. Learn live online with screen sharing and guided practice, or in person in a class of no more than 6 on machines provided in our Kubwa centre. Either way an instructor is beside you explaining every step, and you start whenever you are ready.",
+          "description": "Taught live — virtual or in-house. Learn in a live virtual class with screen sharing and guided practice, or in-house on machines provided in our Kubwa centre. Either way an instructor is beside you explaining every step, and you start whenever you are ready.",
           "duration": "P6W",
           "location": {
             "@id": "https://nexahubtech.company/#organization"
@@ -434,7 +434,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "Live online",
+          "name": "Virtual",
           "price": "80000",
           "description": "₦80,000 in full, or 2 × ₦42,500.",
           "url": "https://nexahubtech.company/enrol?course=office-essentials"
@@ -447,7 +447,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "In person",
+          "name": "In-house",
           "price": "95000",
           "description": "₦95,000 in full, or 2 × ₦52,500.",
           "url": "https://nexahubtech.company/enrol?course=office-essentials"
@@ -457,13 +457,13 @@
         {
           "@type": "CourseInstance",
           "courseMode": "Online",
-          "description": "Taught live — online or in person. Learn live online on your own Windows PC, or in person in a class of no more than 6 on our licensed machines. Either way the course is built around real work from your own desk, so you leave each session with something that already runs better. Start the day you are ready. Teams can also be trained at their own office.",
+          "description": "Taught live — virtual or in-house. Learn in a live virtual class on your own Windows PC, or in-house on our licensed machines. Either way the course is built around real work from your own desk, so you leave each session with something that already runs better. Start the day you are ready. Teams can also be trained at their own office.",
           "duration": "P8W"
         },
         {
           "@type": "CourseInstance",
           "courseMode": "Onsite",
-          "description": "Taught live — online or in person. Learn live online on your own Windows PC, or in person in a class of no more than 6 on our licensed machines. Either way the course is built around real work from your own desk, so you leave each session with something that already runs better. Start the day you are ready. Teams can also be trained at their own office.",
+          "description": "Taught live — virtual or in-house. Learn in a live virtual class on your own Windows PC, or in-house on our licensed machines. Either way the course is built around real work from your own desk, so you leave each session with something that already runs better. Start the day you are ready. Teams can also be trained at their own office.",
           "duration": "P8W",
           "location": {
             "@id": "https://nexahubtech.company/#organization"
@@ -476,7 +476,7 @@
       "@id": "https://nexahubtech.company/courses/ai-for-office-use#course",
       "url": "https://nexahubtech.company/courses/ai-for-office-use",
       "name": "AI for Office Use",
-      "description": "Master practical AI tools, prompt engineering, and their application across Microsoft Office to automate tasks and work faster.",
+      "description": "Use AI tools and clear prompts across Microsoft Office to automate routine tasks and finish work faster.",
       "about": "Prompting & Office AI",
       "image": "https://nexahubtech.company/og/course-ai-for-office-use.jpg",
       "inLanguage": "en",
@@ -492,7 +492,7 @@
       "teaches": [
         "AI is a fast collaborator that needs clear context and direction",
         "Draft polished reports, letters and minutes in Word in minutes instead of hours",
-        "Generate complex Excel formulas, clean messy tables and analyze numbers using natural language prompts",
+        "Generate complex Excel formulas, clean messy tables and analyse numbers using natural language prompts",
         "Create compelling PowerPoint outlines, rewrite emails, and automate routine administrative tasks safely"
       ],
       "timeRequired": "P4W",
@@ -507,7 +507,7 @@
           "@type": "Syllabus",
           "position": 2,
           "name": "AI for Microsoft Word and corporate documents",
-          "description": "Drafting formal letters, reports, executive summaries, tone shifting, grammar refinement, and summarizing long PDFs."
+          "description": "Drafting formal letters, reports, executive summaries, tone shifting, grammar refinement, and summarising long PDFs."
         },
         {
           "@type": "Syllabus",
@@ -533,7 +533,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "Live online",
+          "name": "Virtual",
           "price": "60000",
           "description": "₦60,000 in full, or 2 × ₦32,500.",
           "url": "https://nexahubtech.company/enrol?course=ai-for-office-use"
@@ -546,7 +546,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "In person",
+          "name": "In-house",
           "price": "75000",
           "description": "₦75,000 in full, or 2 × ₦40,000.",
           "url": "https://nexahubtech.company/enrol?course=ai-for-office-use"
@@ -556,13 +556,13 @@
         {
           "@type": "CourseInstance",
           "courseMode": "Online",
-          "description": "Taught live — online or in person. Join live online from anywhere or attend in person in a small group of no more than 6 in our Kubwa centre. You will work directly with current AI tools and your own office files, learning hands-on prompting that produces accurate, usable workplace results from day one.",
+          "description": "Taught live — virtual or in-house. Join a live virtual class from anywhere or learn in-house at our Kubwa centre. You will work directly with current AI tools and your own office files, learning hands-on prompting that produces accurate, usable workplace results from day one.",
           "duration": "P4W"
         },
         {
           "@type": "CourseInstance",
           "courseMode": "Onsite",
-          "description": "Taught live — online or in person. Join live online from anywhere or attend in person in a small group of no more than 6 in our Kubwa centre. You will work directly with current AI tools and your own office files, learning hands-on prompting that produces accurate, usable workplace results from day one.",
+          "description": "Taught live — virtual or in-house. Join a live virtual class from anywhere or learn in-house at our Kubwa centre. You will work directly with current AI tools and your own office files, learning hands-on prompting that produces accurate, usable workplace results from day one.",
           "duration": "P4W",
           "location": {
             "@id": "https://nexahubtech.company/#organization"
@@ -604,7 +604,7 @@
           "@type": "Syllabus",
           "position": 2,
           "name": "Functions & data structures",
-          "description": "Organize your code and your data. Lists, dictionaries, and clean function design."
+          "description": "Organise your code and your data. Lists, dictionaries, and clean function design."
         },
         {
           "@type": "Syllabus",
@@ -655,7 +655,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "Live online",
+          "name": "Virtual",
           "price": "95000",
           "description": "₦95,000 in full, or 2 × ₦52,500.",
           "url": "https://nexahubtech.company/enrol?course=python-programming"
@@ -668,7 +668,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "In person",
+          "name": "In-house",
           "price": "115000",
           "description": "₦115,000 in full, or 2 × ₦62,500.",
           "url": "https://nexahubtech.company/enrol?course=python-programming"
@@ -678,13 +678,13 @@
         {
           "@type": "CourseInstance",
           "courseMode": "Online",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P6W"
         },
         {
           "@type": "CourseInstance",
           "courseMode": "Onsite",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P6W",
           "location": {
             "@id": "https://nexahubtech.company/#organization"
@@ -785,7 +785,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "Live online",
+          "name": "Virtual",
           "price": "95000",
           "description": "₦95,000 in full, or 2 × ₦52,500.",
           "url": "https://nexahubtech.company/enrol?course=javascript-programming"
@@ -798,7 +798,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "In person",
+          "name": "In-house",
           "price": "115000",
           "description": "₦115,000 in full, or 2 × ₦62,500.",
           "url": "https://nexahubtech.company/enrol?course=javascript-programming"
@@ -808,13 +808,13 @@
         {
           "@type": "CourseInstance",
           "courseMode": "Online",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P8W"
         },
         {
           "@type": "CourseInstance",
           "courseMode": "Onsite",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P8W",
           "location": {
             "@id": "https://nexahubtech.company/#organization"
@@ -907,7 +907,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "Live online",
+          "name": "Virtual",
           "price": "120000",
           "description": "₦120,000 in full, or 2 × ₦65,000.",
           "url": "https://nexahubtech.company/enrol?course=frontend-development"
@@ -920,7 +920,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "In person",
+          "name": "In-house",
           "price": "145000",
           "description": "₦145,000 in full, or 2 × ₦77,500.",
           "url": "https://nexahubtech.company/enrol?course=frontend-development"
@@ -930,13 +930,13 @@
         {
           "@type": "CourseInstance",
           "courseMode": "Online",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P10W"
         },
         {
           "@type": "CourseInstance",
           "courseMode": "Onsite",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P10W",
           "location": {
             "@id": "https://nexahubtech.company/#organization"
@@ -984,7 +984,7 @@
         {
           "@type": "Syllabus",
           "position": 3,
-          "name": "Databases & data modeling",
+          "name": "Databases & data modelling",
           "description": "Store, query, and relate data. SQL or NoSQL — understanding the tradeoffs."
         },
         {
@@ -1030,7 +1030,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "Live online",
+          "name": "Virtual",
           "price": "110000",
           "description": "₦110,000 in full, or 2 × ₦60,000.",
           "url": "https://nexahubtech.company/enrol?course=backend-development"
@@ -1043,7 +1043,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "In person",
+          "name": "In-house",
           "price": "135000",
           "description": "₦135,000 in full, or 2 × ₦72,500.",
           "url": "https://nexahubtech.company/enrol?course=backend-development"
@@ -1053,13 +1053,13 @@
         {
           "@type": "CourseInstance",
           "courseMode": "Online",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P8W"
         },
         {
           "@type": "CourseInstance",
           "courseMode": "Onsite",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P8W",
           "location": {
             "@id": "https://nexahubtech.company/#organization"
@@ -1166,7 +1166,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "Live online",
+          "name": "Virtual",
           "price": "200000",
           "description": "₦200,000 in full, or 3 × ₦75,000.",
           "url": "https://nexahubtech.company/enrol?course=web-development-fullstack"
@@ -1179,7 +1179,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "In person",
+          "name": "In-house",
           "price": "240000",
           "description": "₦240,000 in full, or 3 × ₦87,500.",
           "url": "https://nexahubtech.company/enrol?course=web-development-fullstack"
@@ -1189,13 +1189,13 @@
         {
           "@type": "CourseInstance",
           "courseMode": "Online",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P18W"
         },
         {
           "@type": "CourseInstance",
           "courseMode": "Onsite",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P18W",
           "location": {
             "@id": "https://nexahubtech.company/#organization"
@@ -1297,7 +1297,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "Live online",
+          "name": "Virtual",
           "price": "130000",
           "description": "₦130,000 in full, or 2 × ₦70,000.",
           "url": "https://nexahubtech.company/enrol?course=react-development"
@@ -1310,7 +1310,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "In person",
+          "name": "In-house",
           "price": "160000",
           "description": "₦160,000 in full, or 2 × ₦87,500.",
           "url": "https://nexahubtech.company/enrol?course=react-development"
@@ -1320,13 +1320,13 @@
         {
           "@type": "CourseInstance",
           "courseMode": "Online",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P8W"
         },
         {
           "@type": "CourseInstance",
           "courseMode": "Onsite",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P8W",
           "location": {
             "@id": "https://nexahubtech.company/#organization"
@@ -1434,7 +1434,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "Live online",
+          "name": "Virtual",
           "price": "160000",
           "description": "₦160,000 in full, or 2 × ₦87,500.",
           "url": "https://nexahubtech.company/enrol?course=nextjs-fullstack"
@@ -1447,7 +1447,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "In person",
+          "name": "In-house",
           "price": "195000",
           "description": "₦195,000 in full, or 2 × ₦105,000.",
           "url": "https://nexahubtech.company/enrol?course=nextjs-fullstack"
@@ -1457,13 +1457,13 @@
         {
           "@type": "CourseInstance",
           "courseMode": "Online",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P10W"
         },
         {
           "@type": "CourseInstance",
           "courseMode": "Onsite",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P10W",
           "location": {
             "@id": "https://nexahubtech.company/#organization"
@@ -1557,7 +1557,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "Live online",
+          "name": "Virtual",
           "price": "190000",
           "description": "₦190,000 in full, or 2 × ₦102,500.",
           "url": "https://nexahubtech.company/enrol?course=mobile-development"
@@ -1570,7 +1570,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "In person",
+          "name": "In-house",
           "price": "230000",
           "description": "₦230,000 in full, or 2 × ₦125,000.",
           "url": "https://nexahubtech.company/enrol?course=mobile-development"
@@ -1580,13 +1580,13 @@
         {
           "@type": "CourseInstance",
           "courseMode": "Online",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P12W"
         },
         {
           "@type": "CourseInstance",
           "courseMode": "Onsite",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P12W",
           "location": {
             "@id": "https://nexahubtech.company/#organization"
@@ -1640,7 +1640,7 @@
         {
           "@type": "Syllabus",
           "position": 4,
-          "name": "Visualization & storytelling",
+          "name": "Visualisation & storytelling",
           "description": "Charts, dashboards, and narratives. Make your findings clear and compelling."
         },
         {
@@ -1686,7 +1686,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "Live online",
+          "name": "Virtual",
           "price": "130000",
           "description": "₦130,000 in full, or 2 × ₦70,000.",
           "url": "https://nexahubtech.company/enrol?course=data-analysis"
@@ -1699,7 +1699,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "In person",
+          "name": "In-house",
           "price": "160000",
           "description": "₦160,000 in full, or 2 × ₦87,500.",
           "url": "https://nexahubtech.company/enrol?course=data-analysis"
@@ -1709,13 +1709,13 @@
         {
           "@type": "CourseInstance",
           "courseMode": "Online",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P10W"
         },
         {
           "@type": "CourseInstance",
           "courseMode": "Onsite",
-          "description": "Taught live — online or in person. You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
+          "description": "Taught live — virtual or in-house. You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.",
           "duration": "P10W",
           "location": {
             "@id": "https://nexahubtech.company/#organization"
@@ -1784,7 +1784,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "Live online",
+          "name": "Virtual",
           "price": "50000",
           "description": "₦50,000 in full, or 2 × ₦27,500.",
           "url": "https://nexahubtech.company/enrol?course=mobile-videography"
@@ -1797,7 +1797,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "In person",
+          "name": "In-house",
           "price": "60000",
           "description": "₦60,000 in full, or 2 × ₦32,500.",
           "url": "https://nexahubtech.company/enrol?course=mobile-videography"
@@ -1807,13 +1807,13 @@
         {
           "@type": "CourseInstance",
           "courseMode": "Online",
-          "description": "Taught live — online or in person. Everything is done on the phone you already own, so you can learn live online from anywhere or in person in a class of no more than 6. Your clips are reviewed between sessions either way, and you start the day you are ready. When you want cameras, lights and an edit suite, Videography & Video Editing is the next step.",
+          "description": "Taught live — virtual or in-house. Everything is done on the phone you already own, so you can join a live virtual class from anywhere or learn in-house at our Kubwa centre. Your clips are reviewed between sessions either way, and you start the day you are ready. When you want cameras, lights and an edit suite, Videography & Video Editing is the next step.",
           "duration": "P4W"
         },
         {
           "@type": "CourseInstance",
           "courseMode": "Onsite",
-          "description": "Taught live — online or in person. Everything is done on the phone you already own, so you can learn live online from anywhere or in person in a class of no more than 6. Your clips are reviewed between sessions either way, and you start the day you are ready. When you want cameras, lights and an edit suite, Videography & Video Editing is the next step.",
+          "description": "Taught live — virtual or in-house. Everything is done on the phone you already own, so you can join a live virtual class from anywhere or learn in-house at our Kubwa centre. Your clips are reviewed between sessions either way, and you start the day you are ready. When you want cameras, lights and an edit suite, Videography & Video Editing is the next step.",
           "duration": "P4W",
           "location": {
             "@id": "https://nexahubtech.company/#organization"
@@ -1866,8 +1866,8 @@
         {
           "@type": "Syllabus",
           "position": 4,
-          "name": "Color & finishing",
-          "description": "Color grading, titles, and export. Polishing your work to a professional standard."
+          "name": "Colour & finishing",
+          "description": "Colour grading, titles, and export. Polishing your work to a professional standard."
         },
         {
           "@type": "Syllabus",
@@ -1887,7 +1887,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "Live online",
+          "name": "Virtual",
           "price": "100000",
           "description": "₦100,000 in full, or 2 × ₦55,000.",
           "url": "https://nexahubtech.company/enrol?course=videography-video-editing"
@@ -1900,7 +1900,7 @@
           "seller": {
             "@id": "https://nexahubtech.company/#organization"
           },
-          "name": "In person",
+          "name": "In-house",
           "price": "120000",
           "description": "₦120,000 in full, or 2 × ₦65,000.",
           "url": "https://nexahubtech.company/enrol?course=videography-video-editing"
@@ -1910,13 +1910,13 @@
         {
           "@type": "CourseInstance",
           "courseMode": "Online",
-          "description": "Taught live — online or in person, with shoots on location. Learn live online, with your footage reviewed between sessions, or in person in a class of no more than 6, with cameras, lights and an edit suite to work on. Either way, shooting assignments happen out on location, and you start the day you are ready. New to video with only a phone? Mobile Videography is the quickest way in.",
+          "description": "Taught live — virtual or in-house, with shoots on location. Learn in a live virtual class, with your footage reviewed between sessions, or in-house, with cameras, lights and an edit suite to work on. Either way, shooting assignments happen out on location, and you start the day you are ready. New to video with only a phone? Mobile Videography is the quickest way in.",
           "duration": "P8W"
         },
         {
           "@type": "CourseInstance",
           "courseMode": "Onsite",
-          "description": "Taught live — online or in person, with shoots on location. Learn live online, with your footage reviewed between sessions, or in person in a class of no more than 6, with cameras, lights and an edit suite to work on. Either way, shooting assignments happen out on location, and you start the day you are ready. New to video with only a phone? Mobile Videography is the quickest way in.",
+          "description": "Taught live — virtual or in-house, with shoots on location. Learn in a live virtual class, with your footage reviewed between sessions, or in-house, with cameras, lights and an edit suite to work on. Either way, shooting assignments happen out on location, and you start the day you are ready. New to video with only a phone? Mobile Videography is the quickest way in.",
           "duration": "P8W",
           "location": {
             "@id": "https://nexahubtech.company/#organization"
@@ -1929,7 +1929,7 @@
       "@id": "https://nexahubtech.company/cbt#course",
       "url": "https://nexahubtech.company/cbt",
       "name": "WAEC & JAMB CBT Training",
-      "description": "Get comfortable with the computer-based exam before the day. CBT practice for JAMB and WAEC candidates at NexaHubTech Academy, Phase 2, F01 Building Materials Market, Kubwa: keyboard shortcuts, pacing, past questions and timed mock exams.",
+      "description": "WAEC and JAMB CBT Training in Kubwa, Abuja: timed mock exams and past questions before the real day.",
       "image": "https://nexahubtech.company/og/cbt.jpg",
       "inLanguage": "en",
       "provider": {
@@ -1989,7 +1989,7 @@
           },
           "@id": "https://nexahubtech.company/cbt#masterclass",
           "name": "Full Training",
-          "description": "4 weeks · Mon – Fri. Candidates who want to be fully ready. Includes: 2 hours of guided practice each day; Keyboard shortcuts and on-screen calculator; Past questions across your four subjects; 4 full mock exams with a review.",
+          "description": "4 Weeks · Mon – Fri. Candidates who want to be fully ready. Includes: 2 hours of guided practice each day; Keyboard shortcuts and on-screen calculator; Past questions across your four subjects; 4 full mock exams with a review.",
           "price": "25000",
           "url": "https://nexahubtech.company/cbt"
         },
@@ -2003,7 +2003,7 @@
           },
           "@id": "https://nexahubtech.company/cbt#intensive-crash",
           "name": "Crash Course",
-          "description": "2 weeks · Mon – Fri. Candidates whose exam is close. Includes: Daily timed practice; Speed drills on the keyboard and calculator; 2 full mock exams with a review.",
+          "description": "2 Weeks · Mon – Fri. Candidates whose exam is close. Includes: Daily timed practice; Speed drills on the keyboard and calculator; 2 full mock exams with a review.",
           "price": "15000",
           "url": "https://nexahubtech.company/cbt"
         },
@@ -2017,7 +2017,7 @@
           },
           "@id": "https://nexahubtech.company/cbt#school-group",
           "name": "School & Group Training",
-          "description": "4 weeks · Mon – Fri · per candidate, groups of 10 or more. Schools, tutorial centres and study groups of 10 or more. Includes: The Full Training, for every candidate in the group; Morning or weekend sessions set aside for the group; 4 full mock exams with a review; One invoice for the school or centre.",
+          "description": "4 Weeks · Mon – Fri · per candidate, groups of 10 or more. Schools, tutorial centres and study groups of 10 or more. Includes: The Full Training, for every candidate in the group; Morning or weekend sessions set aside for the group; 4 full mock exams with a review; One invoice for the school or centre.",
           "price": "20000",
           "url": "https://nexahubtech.company/cbt"
         },
@@ -2308,7 +2308,7 @@
       "@type": "HowTo",
       "@id": "https://nexahubtech.company/approach#process",
       "name": "How NexaHubTech designs software before building it",
-      "description": "How NexaHubTech works: we settle what should be built, and why, before any of it gets written — for company websites and for the software your members sign into.",
+      "description": "How NexaHubTech works: we agree what should be built, and why, before any of it is written.",
       "step": [
         {
           "@type": "HowToSection",
@@ -2407,7 +2407,7 @@
       "@id": "https://nexahubtech.company/#webpage",
       "url": "https://nexahubtech.company/",
       "name": "NexaHubTech — Software Development Company in Abuja, Nigeria",
-      "description": "NexaHubTech designs, builds and maintains production software for businesses and founders — scoped carefully, built properly, and supported long after launch. Based in Abuja, Nigeria.",
+      "description": "NexaHubTech designs, builds and maintains software for businesses and founders, from Abuja, Nigeria.",
       "inLanguage": "en-NG",
       "isPartOf": {
         "@id": "https://nexahubtech.company/#website"
@@ -2427,8 +2427,8 @@
       "@type": "WebPage",
       "@id": "https://nexahubtech.company/academy#webpage",
       "url": "https://nexahubtech.company/academy",
-      "name": "NexaHubTech Academy — Live Tech Courses, Online or In Person",
-      "description": "NexaHubTech Academy, the training arm of NexaHubTech, offers live, instructor-led courses in software development, data, office productivity and video. Learn online or in person, start any day, and pay in instalments.",
+      "name": "NexaHubTech Academy — Live Tech Courses, Virtual or In-House",
+      "description": "Live tech courses, virtual or in-house in Kubwa, Abuja: software, data, office and video. Start any day.",
       "inLanguage": "en-NG",
       "isPartOf": {
         "@id": "https://nexahubtech.company/#website"
@@ -2470,7 +2470,7 @@
       "@id": "https://nexahubtech.company/courses#webpage",
       "url": "https://nexahubtech.company/courses",
       "name": "Courses — NexaHubTech Academy",
-      "description": "Every NexaHubTech Academy course, from first steps on a computer to React, data analysis and video — taught live, online or in person, with flexible payment plans. Start any day.",
+      "description": "Every NexaHubTech Academy course, from computer basics to React, data and video. Virtual or in-house.",
       "inLanguage": "en-NG",
       "isPartOf": {
         "@id": "https://nexahubtech.company/#website"
@@ -2512,7 +2512,7 @@
       "@id": "https://nexahubtech.company/cbt#webpage",
       "url": "https://nexahubtech.company/cbt",
       "name": "WAEC & JAMB CBT Training in Kubwa, Abuja — NexaHubTech Academy",
-      "description": "Get comfortable with the computer-based exam before the day. CBT practice for JAMB and WAEC candidates at NexaHubTech Academy, Phase 2, F01 Building Materials Market, Kubwa: keyboard shortcuts, pacing, past questions and timed mock exams.",
+      "description": "WAEC and JAMB CBT Training in Kubwa, Abuja: timed mock exams and past questions before the real day.",
       "inLanguage": "en-NG",
       "isPartOf": {
         "@id": "https://nexahubtech.company/#website"
@@ -2593,10 +2593,10 @@
     },
     {
       "@type": "WebPage",
-      "@id": "https://nexahubtech.company/fees#webpage",
-      "url": "https://nexahubtech.company/fees",
+      "@id": "https://nexahubtech.company/pricing#webpage",
+      "url": "https://nexahubtech.company/pricing",
       "name": "Pricing — NexaHubTech Academy",
-      "description": "Simple, all-inclusive pricing for every NexaHubTech Academy course: one fee for the whole course, online or in person, paid in full or in parts — plus CBT practice and rates for organisations.",
+      "description": "One fee for the whole course, virtual or in-house, paid in full or in parts. Plus CBT Training and group rates.",
       "inLanguage": "en-NG",
       "isPartOf": {
         "@id": "https://nexahubtech.company/#website"
@@ -2606,10 +2606,10 @@
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://nexahubtech.company/og/fees.jpg"
+        "url": "https://nexahubtech.company/og/pricing.jpg"
       },
       "breadcrumb": {
-        "@id": "https://nexahubtech.company/fees#breadcrumb"
+        "@id": "https://nexahubtech.company/pricing#breadcrumb"
       },
       "mainEntity": {
         "@id": "https://nexahubtech.company/courses#catalog"
@@ -2617,7 +2617,7 @@
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://nexahubtech.company/fees#breadcrumb",
+      "@id": "https://nexahubtech.company/pricing#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -2629,7 +2629,7 @@
           "@type": "ListItem",
           "position": 2,
           "name": "Pricing",
-          "item": "https://nexahubtech.company/fees"
+          "item": "https://nexahubtech.company/pricing"
         }
       ]
     },
@@ -2638,7 +2638,7 @@
       "@id": "https://nexahubtech.company/for-business#webpage",
       "url": "https://nexahubtech.company/for-business",
       "name": "Training for Organisations — NexaHubTech Academy",
-      "description": "Train your staff, your students or your team with NexaHubTech Academy: Microsoft Office taught at your office, CBT exam practice for schools, and any course for a group — online, in person or at your office.",
+      "description": "Train your staff or students: Microsoft Office at your office, CBT Training for schools, or a group course.",
       "inLanguage": "en-NG",
       "isPartOf": {
         "@id": "https://nexahubtech.company/#website"
@@ -2680,7 +2680,7 @@
       "@id": "https://nexahubtech.company/enrol#webpage",
       "url": "https://nexahubtech.company/enrol",
       "name": "Enrol — NexaHubTech Academy",
-      "description": "Apply for a place at NexaHubTech Academy — taught live, online or in person, and started whenever you are ready. Tell us about you, pick your course and how you want to learn, and we'll agree your start date and session times.",
+      "description": "Apply for a NexaHubTech Academy course: in-house, virtual or hybrid. We’ll agree your start date and times.",
       "inLanguage": "en-NG",
       "isPartOf": {
         "@id": "https://nexahubtech.company/#website"
@@ -2722,7 +2722,7 @@
       "@id": "https://nexahubtech.company/services#webpage",
       "url": "https://nexahubtech.company/services",
       "name": "Services — NexaHubTech",
-      "description": "What NexaHubTech builds — custom software, websites, mobile apps, enterprise systems and API work, plus strategy, automation, cloud and support.",
+      "description": "Custom software, websites, mobile apps and APIs, plus strategy, automation, cloud and support after launch.",
       "inLanguage": "en-NG",
       "isPartOf": {
         "@id": "https://nexahubtech.company/#website"
@@ -2764,7 +2764,7 @@
       "@id": "https://nexahubtech.company/approach#webpage",
       "url": "https://nexahubtech.company/approach",
       "name": "Our Approach — NexaHubTech",
-      "description": "How NexaHubTech works: we settle what should be built, and why, before any of it gets written — for company websites and for the software your members sign into.",
+      "description": "How NexaHubTech works: we agree what should be built, and why, before any of it is written.",
       "inLanguage": "en-NG",
       "isPartOf": {
         "@id": "https://nexahubtech.company/#website"
@@ -2806,7 +2806,7 @@
       "@id": "https://nexahubtech.company/about#webpage",
       "url": "https://nexahubtech.company/about",
       "name": "About — NexaHubTech",
-      "description": "NexaHubTech is a Nigeria-based software company with two arms: a software studio that builds for businesses, and NexaHubTech Academy, which teaches the skills the studio practises. Meet the team, see how we work and teach, and visit our office and learning centre in Kubwa, Abuja.",
+      "description": "A software studio and NexaHubTech Academy, in Kubwa, Abuja. Meet the team and see how we work.",
       "inLanguage": "en-NG",
       "isPartOf": {
         "@id": "https://nexahubtech.company/#website"
@@ -2848,7 +2848,7 @@
       "@id": "https://nexahubtech.company/contact#webpage",
       "url": "https://nexahubtech.company/contact",
       "name": "Contact — NexaHubTech",
-      "description": "Get in touch with NexaHubTech — start a software project with the studio, or ask NexaHubTech Academy about a course.",
+      "description": "Start a software project with the studio, or ask NexaHubTech Academy about a course.",
       "inLanguage": "en-NG",
       "isPartOf": {
         "@id": "https://nexahubtech.company/#website"
@@ -2890,7 +2890,7 @@
       "@id": "https://nexahubtech.company/courses/computer-essentials#webpage",
       "url": "https://nexahubtech.company/courses/computer-essentials",
       "name": "Computer Essentials — NexaHubTech Academy",
-      "description": "From never having used a computer to managing files, browsing safely, and working with documents — with an instructor beside you every step.",
+      "description": "From your first time on a computer to files, safe browsing and documents, with an instructor beside you.",
       "inLanguage": "en-NG",
       "isPartOf": {
         "@id": "https://nexahubtech.company/#website"
@@ -2986,7 +2986,7 @@
       "@id": "https://nexahubtech.company/courses/ai-for-office-use#webpage",
       "url": "https://nexahubtech.company/courses/ai-for-office-use",
       "name": "AI for Office Use — NexaHubTech Academy",
-      "description": "Master practical AI tools, prompt engineering, and their application across Microsoft Office to automate tasks and work faster.",
+      "description": "Use AI tools and clear prompts across Microsoft Office to automate routine tasks and finish work faster.",
       "inLanguage": "en-NG",
       "isPartOf": {
         "@id": "https://nexahubtech.company/#website"

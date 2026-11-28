@@ -20,6 +20,7 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as EnrolRouteImport } from './routes/enrol'
 import { Route as FeesRouteImport } from './routes/fees'
 import { Route as ForBusinessRouteImport } from './routes/for-business'
+import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as TeachingRouteImport } from './routes/teaching'
 import { Route as TimetableRouteImport } from './routes/timetable'
 import { Route as WorkRouteImport } from './routes/work'
@@ -84,6 +85,11 @@ const ForBusinessRoute = ForBusinessRouteImport.update({
   path: '/for-business',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PricingRoute = PricingRouteImport.update({
+  id: '/pricing',
+  path: '/pricing',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TeachingRoute = TeachingRouteImport.update({
   id: '/teaching',
   path: '/teaching',
@@ -137,6 +143,7 @@ export interface FileRoutesByFullPath {
   '/enrol': typeof EnrolRoute
   '/fees': typeof FeesRoute
   '/for-business': typeof ForBusinessRoute
+  '/pricing': typeof PricingRoute
   '/teaching': typeof TeachingRoute
   '/timetable': typeof TimetableRoute
   '/work': typeof WorkRoute
@@ -158,6 +165,7 @@ export interface FileRoutesByTo {
   '/enrol': typeof EnrolRoute
   '/fees': typeof FeesRoute
   '/for-business': typeof ForBusinessRoute
+  '/pricing': typeof PricingRoute
   '/teaching': typeof TeachingRoute
   '/timetable': typeof TimetableRoute
   '/work': typeof WorkRoute
@@ -180,6 +188,7 @@ export interface FileRoutesById {
   '/enrol': typeof EnrolRoute
   '/fees': typeof FeesRoute
   '/for-business': typeof ForBusinessRoute
+  '/pricing': typeof PricingRoute
   '/teaching': typeof TeachingRoute
   '/timetable': typeof TimetableRoute
   '/work': typeof WorkRoute
@@ -203,6 +212,7 @@ export interface FileRouteTypes {
     | '/enrol'
     | '/fees'
     | '/for-business'
+    | '/pricing'
     | '/teaching'
     | '/timetable'
     | '/work'
@@ -224,6 +234,7 @@ export interface FileRouteTypes {
     | '/enrol'
     | '/fees'
     | '/for-business'
+    | '/pricing'
     | '/teaching'
     | '/timetable'
     | '/work'
@@ -245,6 +256,7 @@ export interface FileRouteTypes {
     | '/enrol'
     | '/fees'
     | '/for-business'
+    | '/pricing'
     | '/teaching'
     | '/timetable'
     | '/work'
@@ -267,6 +279,7 @@ export interface RootRouteChildren {
   EnrolRoute: typeof EnrolRoute
   FeesRoute: typeof FeesRoute
   ForBusinessRoute: typeof ForBusinessRoute
+  PricingRoute: typeof PricingRoute
   TeachingRoute: typeof TeachingRoute
   TimetableRoute: typeof TimetableRoute
   WorkRoute: typeof WorkRoute
@@ -356,6 +369,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ForBusinessRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/pricing': {
+      id: '/pricing'
+      path: '/pricing'
+      fullPath: '/pricing'
+      preLoaderRoute: typeof PricingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/teaching': {
       id: '/teaching'
       path: '/teaching'
@@ -427,6 +447,7 @@ const rootRouteChildren: RootRouteChildren = {
   EnrolRoute: EnrolRoute,
   FeesRoute: FeesRoute,
   ForBusinessRoute: ForBusinessRoute,
+  PricingRoute: PricingRoute,
   TeachingRoute: TeachingRoute,
   TimetableRoute: TimetableRoute,
   WorkRoute: WorkRoute,

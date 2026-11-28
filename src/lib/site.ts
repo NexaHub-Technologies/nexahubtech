@@ -20,7 +20,7 @@ export const ACADEMY_HOME = "/academy";
 export const ACADEMY_ROUTES: readonly string[] = [
 	"/academy",
 	"/courses",
-	"/fees",
+	"/pricing",
 	"/cbt",
 	"/enrol",
 	"/for-business",

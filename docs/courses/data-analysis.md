@@ -13,7 +13,7 @@ thinking.
 
 | | |
 |---|---|
-| **Format** | Taught live — online or in person · start any time |
+| **Format** | Taught live — virtual or in-house · start any time |
 
 ## Before you start
 
@@ -30,7 +30,7 @@ internet connection; 6–8 hours a week.
 | 1 | 01 | Thinking with data |
 | 2–3 | 02 | SQL for analysis |
 | 4–6 | 03 | Python for data |
-| 7–8 | 04 | Visualization & storytelling |
+| 7–8 | 04 | Visualisation & storytelling |
 | 9–10 | 05 | A real analysis project |
 
 ## Projects
@@ -317,7 +317,7 @@ data differently and both be defensible; what is not defensible is not saying so
 
 ---
 
-## Module 04 — Visualization & storytelling
+## Module 04 — Visualisation & storytelling
 *Weeks 7–8*
 
 Charts, dashboards, and narratives. Make your findings clear and compelling.

@@ -78,7 +78,7 @@ export const ANTIPATTERNS: Antipattern[] = [
 		d: "Typing what somebody else typed produces a working app and no transferable skill. You will build things here that you have to think your way through.",
 	},
 	{
-		t: "Twelve tools in six weeks",
+		t: "12 tools in 6 Weeks",
 		d: "A tour of frameworks looks impressive on a syllabus and leaves you unable to use any of them. We go slower, over fewer things, deliberately.",
 	},
 	{

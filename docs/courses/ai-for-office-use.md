@@ -15,7 +15,7 @@ Word, Excel and PowerPoint to get real work done in less time.
 
 | | |
 |---|---|
-| **Format** | Taught live — online or in person · start any time |
+| **Format** | Taught live — virtual or in-house · start any time |
 
 **Online or in person.** Learn live online on your own machine with your own office
 files, or attend in person in our Kubwa centre in a class of no more than six. Either way
@@ -77,7 +77,7 @@ formats like tables and bulleted executive summaries.
 *Week 2*
 
 Drafting formal letters, reports, executive summaries, tone shifting, grammar
-refinement, and summarizing long PDFs.
+refinement, and summarising long PDFs.
 
 **By the end you can**
 - Draft initial reports, formal memos, and customer letters from brief notes in minutes.

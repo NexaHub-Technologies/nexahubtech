@@ -1,6 +1,6 @@
 # Services — NexaHubTech
 
-> What NexaHubTech builds — custom software, websites, mobile apps, enterprise systems and API work, plus strategy, automation, cloud and support.
+> Custom software, websites, mobile apps and APIs, plus strategy, automation, cloud and support after launch.
 
 Canonical page: https://nexahubtech.company/services
 

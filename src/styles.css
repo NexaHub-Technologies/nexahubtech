@@ -45,6 +45,7 @@ html {
   --on-action: #ffffff;     /* 8.2:1 on --action */
   --rose-ink: #a8287a;      /* rose as readable text: the second accent */
   --rose-tint: #fbe8f1;     /* soft wash behind rose-ink (6.1:1) */
+  --orange-ink: #c2410c;    /* orange as readable text: where the calm gradient ends (4.9:1) */
   --arm-studio: #4a1063;    /* the Studio's cue: the eyebrow rule */
   --arm-academy: #6a2cad;   /* the Academy's cue */
   --error: #b42318;
@@ -59,8 +60,8 @@ html {
   --hot-3: #ffd25a;         /* yellow */
   --on-hot: #1a0828;        /* text on anything filled with the hot gradient */
   --hot: linear-gradient(100deg, var(--hot-1) 0%, var(--hot-2) 55%, var(--hot-3) 100%);
-  /* the one gradient allowed on calm paper: accent to deep rose */
-  --hot-light: linear-gradient(100deg, var(--accent) 0%, var(--rose-ink) 100%);
+  /* the one gradient allowed on calm paper: violet to orange */
+  --hot-light: linear-gradient(100deg, var(--accent) 0%, var(--orange-ink) 100%);
 
   /* radii (radius-lg in the system is --radius-panel here, so it does not
      clash with Tailwind's own --radius-* scale) */
@@ -139,6 +140,7 @@ html {
   --action-hover: #7e22ce;
   --rose-ink: #f9a8cd;
   --rose-tint: rgba(240, 107, 168, 0.16);
+  --orange-ink: #ff9a62;    /* the brand's peach (--hot-2) */
   --arm-studio: #f06ba8;    /* rose on dark */
   --arm-academy: #c084fc;   /* lilac on dark */
   --error: #f87171;
@@ -344,9 +346,11 @@ main[data-section='academy'] .eyebrow.is-studio::before,
 .eyebrow.is-studio::before {
   background: var(--arm-studio);
 }
-/* one phrase per headline in the calm gradient, violet to deep rose
-   (lilac to pink in dark mode); display sizes only */
-.hot-text {
+/* one phrase per headline in the calm gradient, violet to orange
+   (lilac to peach in dark mode); display sizes only. The Academy's name in
+   its sub-navigation wears it too. */
+.hot-text,
+.academy-bar-name {
   background: var(--hot-light);
   -webkit-background-clip: text;
   background-clip: text;
@@ -356,7 +360,8 @@ main[data-section='academy'] .eyebrow.is-studio::before,
   padding-inline-end: 0.04em;
 }
 @media (forced-colors: active) {
-  .hot-text {
+  .hot-text,
+  .academy-bar-name {
     background: none;
     color: inherit;
   }
@@ -455,7 +460,8 @@ main[data-section='academy'] .eyebrow.is-studio::before,
   font-family: var(--font-display);
   font-weight: 700;
   font-size: 0.95rem;
-  color: var(--arm-academy);
+  /* the gradient spans the word, not the padding before the divider */
+  background-origin: content-box;
   padding-right: 0.75rem;
   margin-right: 0.25rem;
   border-right: 1px solid var(--line);
@@ -1778,7 +1784,7 @@ main[data-section='academy'].is-lit > :first-child::after {
 /* ═══════════════════════════════════════════════════════════════
    Colour details — the brand palette carried through the calm pages:
    rose as a second accent beside violet, coloured washes on bands and
-   page openings, one plum band, gradient prices, and a violet → rose
+   page openings, one plum band, gradient prices, and a violet → orange
    edge on linked cards. Openings stay light; the closing call to action
    stays the page's one stage moment.
    ═══════════════════════════════════════════════════════════════ */
@@ -1839,6 +1845,7 @@ main[data-section='academy'].is-lit > :first-child::after {
   --accent-tint: rgba(192, 132, 252, 0.18);
   --arm-academy: #c084fc;
   --rose-ink: #f9a8cd;
+  --orange-ink: #ff9a62;
   color: var(--ink);
   border-block: 0;
 }
@@ -1905,7 +1912,7 @@ main:not([data-section='academy']) > .page-head:first-child::before {
   }
 }
 
-/* linked cards: a violet → rose edge sweeps across the top on hover,
+/* linked cards: a violet → orange edge sweeps across the top on hover,
    drawn above the card's contents so a picture at the top can't hide it */
 a.card,
 .card-lift {

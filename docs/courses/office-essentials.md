@@ -17,7 +17,7 @@ losing hours a week to it.
 
 | | |
 |---|---|
-| **Format** | Taught live — online or in person · start any time |
+| **Format** | Taught live — virtual or in-house · start any time |
 
 **Online or in person.** Online, you learn on your own Windows PC with your own
 files open, and share your screen when a sheet will not add up. In person, the

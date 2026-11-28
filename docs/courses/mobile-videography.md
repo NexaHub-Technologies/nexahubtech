@@ -13,7 +13,7 @@ Shoot, light, record and edit video worth watching — on the phone you already 
 
 | | |
 |---|---|
-| **Format** | Taught live — online or in person · start any time |
+| **Format** | Taught live — virtual or in-house · start any time |
 
 **Online or in person.** Everything is done on the phone you already own, so you can
 learn live online from anywhere or in person in a class of no more than six in our Kubwa

@@ -40,10 +40,12 @@ test("register links carry the CBT course to the enrol form", async ({
 }) => {
 	await page.goto("/cbt");
 	await page
-		.getByRole("link", { name: "Register for CBT training" })
+		.getByRole("link", { name: "Register for CBT Training" })
 		.first()
 		.click();
 	await expect(page).toHaveURL(/\/enrol\?course=cbt-training/);
-	await expect(page.getByText("CBT Training (WAEC & JAMB)").first()).toBeVisible();
+	await expect(
+		page.getByRole("heading", { name: "CBT Training", exact: true }),
+	).toBeVisible();
 	await expect(page.getByText("From ₦3,000", { exact: true })).toBeVisible();
 });

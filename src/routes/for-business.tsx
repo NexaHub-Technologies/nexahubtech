@@ -1,6 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { CONTACT, Eyebrow } from "../components/site";
-import { BUSINESS_OFFERS } from "../lib/business";
+import { CtaBanner } from "../components/ui/cta";
+import { Eyebrow, PageHead, SectionHead } from "../components/ui/headings";
+import { Arrow, ExternalLink } from "../components/ui/links";
+import { CheckList } from "../components/ui/lists";
+import { BUSINESS_OFFERS, BUSINESS_STEPS } from "../lib/business";
+import { CONTACT, whatsappLink } from "../lib/contact";
 import { PAGES } from "../lib/pages";
 import { pageMeta } from "../lib/seo";
 
@@ -10,45 +14,22 @@ export const Route = createFileRoute("/for-business")({
 });
 
 const proposalLink = (offer: string) =>
-	`${CONTACT.whatsapp}?text=${encodeURIComponent(
+	whatsappLink(
 		`Hello NexaHubTech! I would like a proposal for: ${offer}. We are…`,
-	)}`;
-
-const STEPS = [
-	{
-		n: "01",
-		t: "Tell us who and what",
-		d: "How many people, what they need to be able to do, and when they can attend. A few lines on WhatsApp is enough.",
-	},
-	{
-		n: "02",
-		t: "We send a proposal",
-		d: "The course, the schedule, where it happens, and one price for the group — in writing, before anybody commits.",
-	},
-	{
-		n: "03",
-		t: "We teach, you see progress",
-		d: "Same curriculum and materials as the public courses, built around your work where it helps.",
-	},
-];
+	);
 
 function ForBusinessPage() {
 	return (
 		<>
-			<section className="wrap page-head">
-				<div className="max-w-[46rem]">
-					<span className="pill">For organisations</span>
-					<h1 className="h1 mt-3">
+			<PageHead
+				eyebrow="For organisations"
+				title={
+					<>
 						Train your team, <span className="hot-text">properly</span>.
-					</h1>
-					<p className="lead mt-6 text-[1.1rem] max-w-[38rem]">
-						Staff who lose hours to Word and Excel. Candidates who have never
-						sat a computer-based exam. A team that needs to learn to build. We
-						teach them where it suits you — at your office, at our learning
-						centre, or live online.
-					</p>
-				</div>
-			</section>
+					</>
+				}
+				intro="Staff who lose hours to Word and Excel. Candidates who have never sat a computer-based exam. A team that needs to learn to build. We teach them where it suits you — at your office, in-house at our learning centre, or in a live virtual class."
+			/>
 
 			<section className="wrap py-10 grid gap-6">
 				{BUSINESS_OFFERS.map((o) => (
@@ -58,16 +39,7 @@ function ForBusinessPage() {
 								<Eyebrow>{o.for}</Eyebrow>
 								<h2 className="shout shout-md mt-4">{o.t}</h2>
 								<p className="lead mt-4">{o.d}</p>
-								<ul className="mt-5">
-									{o.points.map((p) => (
-										<li key={p} className="feat">
-											<span className="mk mk-learn" aria-hidden="true">
-												✓
-											</span>
-											<span>{p}</span>
-										</li>
-									))}
-								</ul>
+								<CheckList items={o.points} className="mt-5" />
 							</div>
 							<div className="card panel-learn p-7">
 								<span className="display figure-hot text-[2rem]">
@@ -75,17 +47,15 @@ function ForBusinessPage() {
 								</span>
 								<p className="text-[0.88rem] text-mute mt-1">{o.unit}</p>
 								<div className="mt-6 flex flex-col gap-3">
-									<a
+									<ExternalLink
 										href={proposalLink(o.t)}
-										target="_blank"
-										rel="noreferrer"
 										className="btn btn-primary"
 									>
 										Ask for a proposal
-									</a>
+									</ExternalLink>
 									{o.link ? (
 										<a href={o.link.to} className="view-link justify-center">
-											{o.link.label} <i aria-hidden="true">→</i>
+											{o.link.label} <Arrow />
 										</a>
 									) : null}
 								</div>
@@ -96,12 +66,14 @@ function ForBusinessPage() {
 			</section>
 
 			<section className="wrap py-14">
-				<div className="max-w-[40rem] mb-9">
-					<Eyebrow>How it works</Eyebrow>
-					<h2 className="shout shout-md mt-4">Three steps, in writing.</h2>
-				</div>
+				<SectionHead
+					eyebrow="How it works"
+					title="Three steps, in writing."
+					size="md"
+					className="mb-9"
+				/>
 				<div className="grid md:grid-cols-3 gap-5">
-					{STEPS.map((s) => (
+					{BUSINESS_STEPS.map((s) => (
 						<div key={s.n} className="step-card">
 							<span className="step-num">{s.n}</span>
 							<h3 className="display text-[1.35rem] mt-2">{s.t}</h3>
@@ -111,28 +83,18 @@ function ForBusinessPage() {
 				</div>
 			</section>
 
-			<section className="wrap py-14">
-				<div className="card p-8 md:p-10 flex flex-col md:flex-row gap-6 items-start md:items-center justify-between">
-					<div className="max-w-[36rem]">
-						<Eyebrow>Need software, not training?</Eyebrow>
-						<h2 className="display text-[1.5rem] mt-3">
-							NexaHubTech builds it for you.
-						</h2>
-						<p className="lead text-[0.97rem] mt-2">
-							NexaHubTech, our parent company, builds production software for
-							businesses — designed before it is built, and maintained after.
-						</p>
-					</div>
-					<div className="flex flex-wrap gap-3 shrink-0">
-						<Link to="/services" className="btn btn-teal">
-							See our services
-						</Link>
-						<a href={`mailto:${CONTACT.email}`} className="btn btn-ghost">
-							{CONTACT.email}
-						</a>
-					</div>
-				</div>
-			</section>
+			<CtaBanner
+				eyebrow="Need software, not training?"
+				title="NexaHubTech builds it for you."
+				lead="NexaHubTech’s software studio builds production software for businesses — designed before it is built, and maintained after."
+			>
+				<Link to="/services" className="btn btn-teal">
+					See Our Services
+				</Link>
+				<a href={`mailto:${CONTACT.email}`} className="btn btn-ghost">
+					{CONTACT.email}
+				</a>
+			</CtaBanner>
 		</>
 	);
 }

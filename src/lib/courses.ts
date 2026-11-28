@@ -32,7 +32,7 @@ export interface Requirements {
    than as fixed copy in the route because it is not fixed: PC Basics is taught
    in person, and the course page told visitors it was online until somebody read
    the curriculum document and the page side by side. The document states the same
-   thing in its Format row, and `src/lib/course-docs.test.ts` fails if the two
+   thing in its Format row, and `src/__tests__/lib/course-docs.test.ts` fails if the two
    disagree about whether a course is taught in person. */
 export interface Format {
 	/* the headline — how it is delivered, as a sentence */
@@ -54,18 +54,19 @@ export interface CourseProject {
 	capstone?: boolean;
 }
 
-/* The two ways a course can be taken: live online, or in person in a small
-   class at the learning centre in Kubwa, Abuja. The room seats six, so that
-   number is a fact about the building, not a marketing figure. Every course is
-   offered both ways except PC Basics, which is in person only — see its format. */
+/* The two ways a course can be taken: virtual (a live class joined from
+   anywhere), or in-house, in a small class at the learning centre in Kubwa,
+   Abuja. The room seats 6, so that number is a fact about the building, not a
+   marketing figure. Every course is offered both ways; "in-house", "virtual"
+   and "hybrid" are the words used for them everywhere on the site. */
 export type Delivery = "online" | "inhouse";
 export const DELIVERIES: readonly Delivery[] = ["online", "inhouse"];
 
 export const CENTRE_SEATS = 6;
 
 export const DELIVERY_LABEL: Record<Delivery, string> = {
-	online: "Live online",
-	inhouse: "In person",
+	online: "Virtual",
+	inhouse: "In-house",
 };
 
 /* A fee is paid in full before the first session, or in equal instalments —
@@ -173,8 +174,8 @@ export interface Course {
    paragraph each, which is how a single course quietly ends up describing
    itself wrongly. */
 const ONLINE_OR_CENTRE: Format = {
-	t: "Taught live — online or in person.",
-	d: `You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than ${CENTRE_SEATS}. The instructor, the materials and the standard are the same either way — and you start the day you are ready.`,
+	t: "Taught live — virtual or in-house.",
+	d: `You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.`,
 };
 
 /* Every course we have written, including any not offered right now. The site
@@ -186,7 +187,7 @@ export const CATALOGUE: Course[] = [
 		t: "Computer Essentials",
 		d: "Digital Literacy & PC Basics",
 		tagline:
-			"From never having used a computer to managing files, browsing safely, and working with documents — with an instructor beside you every step.",
+			"From your first time on a computer to files, safe browsing and documents, with an instructor beside you.",
 		duration: "6 Weeks",
 		category: "learn",
 		level: "start-here",
@@ -198,8 +199,8 @@ export const CATALOGUE: Course[] = [
 		},
 		next: { slug: "office-essentials" },
 		format: {
-			t: "Taught live — online or in person.",
-			d: `Learn live online with screen sharing and guided practice, or in person in a class of no more than ${CENTRE_SEATS} on machines provided in our Kubwa centre. Either way an instructor is beside you explaining every step, and you start whenever you are ready.`,
+			t: "Taught live — virtual or in-house.",
+			d: `Learn in a live virtual class with screen sharing and guided practice, or in-house on machines provided in our Kubwa centre. Either way an instructor is beside you explaining every step, and you start whenever you are ready.`,
 		},
 		mentalModel: {
 			t: "Everything lives somewhere, and every screen is asking a question",
@@ -291,8 +292,8 @@ export const CATALOGUE: Course[] = [
 		},
 		next: { slug: "ai-for-office-use" },
 		format: {
-			t: "Taught live — online or in person.",
-			d: `Learn live online on your own Windows PC, or in person in a class of no more than ${CENTRE_SEATS} on our licensed machines. Either way the course is built around real work from your own desk, so you leave each session with something that already runs better. Start the day you are ready. Teams can also be trained at their own office.`,
+			t: "Taught live — virtual or in-house.",
+			d: `Learn in a live virtual class on your own Windows PC, or in-house on our licensed machines. Either way the course is built around real work from your own desk, so you leave each session with something that already runs better. Start the day you are ready. Teams can also be trained at their own office.`,
 		},
 		mentalModel: {
 			t: "The data is not the document",
@@ -312,7 +313,7 @@ export const CATALOGUE: Course[] = [
 			],
 			have: [
 				"A Windows PC — Access is not made for macOS, and module 05 is Access",
-				"Online: a Microsoft 365 or Office licence. In person: licensed machines are provided",
+				"Virtual: a Microsoft 365 or Office licence. In-house: licensed machines are provided",
 				"Real work from your own desk to bring, or use the sample desk we supply",
 				"4–6 hours a week outside sessions to practise",
 			],
@@ -369,7 +370,7 @@ export const CATALOGUE: Course[] = [
 			"Mail merge, lookups, pivot tables and relational queries",
 			"Built around real clerical work, not invented exercises",
 			"When to stop using a spreadsheet and start using a database",
-			"Learn online, or in person on our licensed machines",
+			"Learn virtual, or in-house on our licensed machines",
 		],
 	},
 	{
@@ -377,7 +378,7 @@ export const CATALOGUE: Course[] = [
 		t: "AI for Office Use",
 		d: "Prompting & Office AI",
 		tagline:
-			"Master practical AI tools, prompt engineering, and their application across Microsoft Office to automate tasks and work faster.",
+			"Use AI tools and clear prompts across Microsoft Office to automate routine tasks and finish work faster.",
 		duration: "4 Weeks",
 		category: "learn",
 		level: "start-here",
@@ -389,15 +390,15 @@ export const CATALOGUE: Course[] = [
 		},
 		next: { slug: "data-analysis" },
 		format: {
-			t: "Taught live — online or in person.",
-			d: `Join live online from anywhere or attend in person in a small group of no more than ${CENTRE_SEATS} in our Kubwa centre. You will work directly with current AI tools and your own office files, learning hands-on prompting that produces accurate, usable workplace results from day one.`,
+			t: "Taught live — virtual or in-house.",
+			d: `Join a live virtual class from anywhere or learn in-house at our Kubwa centre. You will work directly with current AI tools and your own office files, learning hands-on prompting that produces accurate, usable workplace results from day one.`,
 		},
 		mentalModel: {
 			t: "AI is a fast collaborator that needs clear context and direction",
 			d: "Artificial intelligence does not guess your mind; it predicts the most useful continuation based on the context and instructions you provide. Treat an AI assistant like an eager junior colleague: explain the goal, define the constraints, show an example, and verify the output. Once you master structured prompting and apply it directly within Word, Excel and PowerPoint, tasks that used to consume hours turn into minutes of thoughtful editing.",
 			unlocks: [
 				"Draft polished reports, letters and minutes in Word in minutes instead of hours",
-				"Generate complex Excel formulas, clean messy tables and analyze numbers using natural language prompts",
+				"Generate complex Excel formulas, clean messy tables and analyse numbers using natural language prompts",
 				"Create compelling PowerPoint outlines, rewrite emails, and automate routine administrative tasks safely",
 			],
 		},
@@ -426,7 +427,7 @@ export const CATALOGUE: Course[] = [
 			{
 				n: "02",
 				t: "AI for Microsoft Word and corporate documents",
-				d: "Drafting formal letters, reports, executive summaries, tone shifting, grammar refinement, and summarizing long PDFs.",
+				d: "Drafting formal letters, reports, executive summaries, tone shifting, grammar refinement, and summarising long PDFs.",
 			},
 			{
 				n: "03",
@@ -457,7 +458,7 @@ export const CATALOGUE: Course[] = [
 			"Practical prompt engineering designed specifically for workplace tasks",
 			"Automate document drafting, tone adjustment, and reporting in Word",
 			"Generate and troubleshoot complex formulas and spreadsheet analysis in Excel",
-			"Build presentation outlines and summarize emails and meeting notes",
+			"Build presentation outlines and summarise emails and meeting notes",
 			"Privacy, security, and verification practices for safe corporate AI use",
 		],
 	},
@@ -529,7 +530,7 @@ export const CATALOGUE: Course[] = [
 			{
 				n: "02",
 				t: "Functions & data structures",
-				d: "Organize your code and your data. Lists, dictionaries, and clean function design.",
+				d: "Organise your code and your data. Lists, dictionaries, and clean function design.",
 			},
 			{
 				n: "03",
@@ -865,7 +866,7 @@ export const CATALOGUE: Course[] = [
 			},
 			{
 				n: "03",
-				t: "Databases & data modeling",
+				t: "Databases & data modelling",
 				d: "Store, query, and relate data. SQL or NoSQL — understanding the tradeoffs.",
 			},
 			{
@@ -1448,7 +1449,7 @@ export const CATALOGUE: Course[] = [
 			},
 			{
 				n: "04",
-				t: "Visualization & storytelling",
+				t: "Visualisation & storytelling",
 				d: "Charts, dashboards, and narratives. Make your findings clear and compelling.",
 			},
 			{
@@ -1474,7 +1475,7 @@ export const CATALOGUE: Course[] = [
 		features: [
 			"SQL and Python for data work",
 			"Data cleaning and transformation",
-			"Visualization with real datasets",
+			"Visualisation with real datasets",
 			"Analytical thinking and storytelling",
 			"Capstone analysis project",
 		],
@@ -1496,8 +1497,8 @@ export const CATALOGUE: Course[] = [
 		},
 		next: { slug: "videography-video-editing" },
 		format: {
-			t: "Taught live — online or in person.",
-			d: `Everything is done on the phone you already own, so you can learn live online from anywhere or in person in a class of no more than ${CENTRE_SEATS}. Your clips are reviewed between sessions either way, and you start the day you are ready. When you want cameras, lights and an edit suite, Videography & Video Editing is the next step.`,
+			t: "Taught live — virtual or in-house.",
+			d: `Everything is done on the phone you already own, so you can join a live virtual class from anywhere or learn in-house at our Kubwa centre. Your clips are reviewed between sessions either way, and you start the day you are ready. When you want cameras, lights and an edit suite, Videography & Video Editing is the next step.`,
 		},
 		mentalModel: {
 			t: "The edit starts when you press record",
@@ -1517,7 +1518,7 @@ export const CATALOGUE: Course[] = [
 			have: [
 				"A phone that records at 1080p or better, with 10GB free",
 				"A free phone editing app — we say which in the first session",
-				"For online sessions, a stable internet connection",
+				"For virtual sessions, a stable internet connection",
 				"3–4 hours a week for shooting and editing assignments",
 			],
 		},
@@ -1563,7 +1564,7 @@ export const CATALOGUE: Course[] = [
 			"Framing, light and sound without buying kit",
 			"Editing in a free phone app",
 			"A finished short for a real purpose",
-			"Online or in person — start any day",
+			"Virtual or in-house — start any day",
 		],
 	},
 	{
@@ -1582,8 +1583,8 @@ export const CATALOGUE: Course[] = [
 			inhouse: { upfront: 120_000, instalments: { count: 2, amount: 65_000 } },
 		},
 		format: {
-			t: "Taught live — online or in person, with shoots on location.",
-			d: `Learn live online, with your footage reviewed between sessions, or in person in a class of no more than ${CENTRE_SEATS}, with cameras, lights and an edit suite to work on. Either way, shooting assignments happen out on location, and you start the day you are ready. New to video with only a phone? Mobile Videography is the quickest way in.`,
+			t: "Taught live — virtual or in-house, with shoots on location.",
+			d: `Learn in a live virtual class, with your footage reviewed between sessions, or in-house, with cameras, lights and an edit suite to work on. Either way, shooting assignments happen out on location, and you start the day you are ready. New to video with only a phone? Mobile Videography is the quickest way in.`,
 		},
 		mentalModel: {
 			t: "You are directing attention, not recording events",
@@ -1645,8 +1646,8 @@ export const CATALOGUE: Course[] = [
 			},
 			{
 				n: "04",
-				t: "Color & finishing",
-				d: "Color grading, titles, and export. Polishing your work to a professional standard.",
+				t: "Colour & finishing",
+				d: "Colour grading, titles, and export. Polishing your work to a professional standard.",
 			},
 			{
 				n: "05",
@@ -1672,7 +1673,7 @@ export const CATALOGUE: Course[] = [
 			"Camera operation and composition",
 			"Lighting and audio techniques",
 			"Professional editing workflows",
-			"Color grading and post-production",
+			"Colour grading and post-production",
 			"Complete video project delivery",
 		],
 	},
@@ -1838,7 +1839,8 @@ const NUMBER_WORDS = [
    the day a twelfth course was added every one of them still said "eleven" —
    a number spelled out in prose is invisible to the compiler, to the tests and
    to anyone not looking for it. Derived here so they cannot drift again, and
-   `src/lib/courses.test.ts` fails if a route spells one out by hand. */
+   `src/__tests__/lib/courses.test.ts` fails if a route or component spells one
+   out by hand. */
 export const COURSE_COUNT = COURSES.length;
 export const COURSE_COUNT_WORD =
 	NUMBER_WORDS[COURSE_COUNT] ?? String(COURSE_COUNT);
@@ -1859,7 +1861,7 @@ export function formatNaira(amount: number): string {
 	return `₦${String(amount).replace(/\B(?=(\d{3})+(?!\d))/g, ",")}`;
 }
 
-/* the deliveries a course is offered in, online first */
+/* the deliveries a course is offered in, virtual first */
 export function deliveriesOf(c: Course): Delivery[] {
 	return DELIVERIES.filter((d) => c.fees[d]);
 }
@@ -1867,10 +1869,10 @@ export function deliveriesOf(c: Course): Delivery[] {
 export const offeredInPerson = (c: Course) => Boolean(c.fees.inhouse);
 export const offeredOnline = (c: Course) => Boolean(c.fees.online);
 
-/* "live online", "in person" or both — for one-line summaries */
+/* "virtual", "in-house" or both — for one-line summaries */
 export function deliveryPhrase(c: Course): string {
 	const parts = deliveriesOf(c).map((d) =>
-		d === "online" ? "live online" : "in person",
+		d === "online" ? "virtual" : "in-house",
 	);
 	return parts.join(" or ");
 }
@@ -1894,7 +1896,7 @@ export function instalmentTotal(fee: Fee): number {
 	return fee.instalments.count * fee.instalments.amount;
 }
 
-/* "Live online ₦120,000 (or 2 × ₦65,000) · In person ₦145,000 (or 2 × ₦77,500)" */
+/* "Virtual ₦120,000 (or 2 × ₦65,000) · In-house ₦145,000 (or 2 × ₦77,500)" */
 export function feeSummary(c: Course): string {
 	return deliveriesOf(c)
 		.map((d) => {

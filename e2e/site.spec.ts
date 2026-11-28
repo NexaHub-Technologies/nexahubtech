@@ -26,7 +26,7 @@ test("Academy pages carry the Academy's own row of links", async ({ page }) => {
 		/is-active/,
 	);
 	await academy.getByRole("link", { name: "Pricing" }).click();
-	await expect(page).toHaveURL(/\/fees$/);
+	await expect(page).toHaveURL(/\/pricing$/);
 	await expect(page.getByRole("link", { name: "Enrol" }).first()).toBeVisible();
 });
 

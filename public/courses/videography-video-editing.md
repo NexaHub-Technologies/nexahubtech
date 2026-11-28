@@ -7,15 +7,15 @@ Canonical page: https://nexahubtech.company/courses/videography-video-editing
 | | |
 |---|---|
 | Subject | Videography & Video Editing |
-| Fee — live online | ₦100,000, or 2 × ₦55,000 |
-| Fee — in person | ₦120,000, or 2 × ₦65,000 |
+| Fee — virtual | ₦100,000, or 2 × ₦55,000 |
+| Fee — in-house | ₦120,000, or 2 × ₦65,000 |
 | Duration | 8 Weeks |
-| Format | Taught live — online or in person, with shoots on location. |
+| Format | Taught live — virtual or in-house, with shoots on location. |
 | Level | Built for complete beginners |
 | Start | Any day |
-| Session times | Tue, Thu · 11:30 AM – 2:00 PM (in person); Mon, Wed · 6:30 PM – 8:00 PM (live online) |
+| Session times | Tue, Thu · 11:30 AM – 2:00 PM (in-house); Mon, Wed · 6:30 PM – 8:00 PM (virtual) |
 
-Learn live online, with your footage reviewed between sessions, or in person in a class of no more than 6, with cameras, lights and an edit suite to work on. Either way, shooting assignments happen out on location, and you start the day you are ready. New to video with only a phone? Mobile Videography is the quickest way in.
+Learn in a live virtual class, with your footage reviewed between sessions, or in-house, with cameras, lights and an edit suite to work on. Either way, shooting assignments happen out on location, and you start the day you are ready. New to video with only a phone? Mobile Videography is the quickest way in.
 
 ## The idea this course installs: You are directing attention, not recording events
 
@@ -45,7 +45,7 @@ What you need to have:
 01. **Camera fundamentals** — Exposure, framing, and movement. How to use a camera with intention, not guesswork.
 02. **Lighting & audio** — The invisible elements that make or break a video. Sound and light, controlled.
 03. **Editing with purpose** — Cuts, pacing, and flow. Software skills plus the editorial thinking behind them.
-04. **Color & finishing** — Color grading, titles, and export. Polishing your work to a professional standard.
+04. **Colour & finishing** — Colour grading, titles, and export. Polishing your work to a professional standard.
 05. **A complete project** — Shoot, edit, and deliver a finished piece from concept to export.
 
 ## Every session
@@ -59,7 +59,7 @@ What you need to have:
 - Camera operation and composition
 - Lighting and audio techniques
 - Professional editing workflows
-- Color grading and post-production
+- Colour grading and post-production
 - Complete video project delivery
 
 ## Enrol

@@ -17,10 +17,12 @@ import { SERVICES, type ServiceLine } from "./services";
    schema knowledge graph, llms.txt and the markdown mirrors all read from here,
    so a page cannot be retitled in one of them and left behind in the others.
 
-   Every route renders client-side only (ssr: false), so a crawler that does not
-   run JavaScript sees the <head> and an empty body. What is declared here is
-   therefore most of what a search engine or an AI agent will ever read about a
-   page — which is why it is data, and not strings scattered across routes. */
+   Every route renders on the server (a test forbids ssr: false), but the
+   discovery files — sitemap, llms.txt, schema graph, markdown mirrors — are
+   built from this registry rather than from the rendered pages. What is
+   declared here is therefore much of what a search engine or an AI agent reads
+   about a page, which is why it is data and not strings scattered across
+   routes. */
 
 export interface Page {
 	path: string;
@@ -58,7 +60,7 @@ export const PAGES = {
 		name: "Home",
 		title: "NexaHubTech — Software Development Company in Abuja, Nigeria",
 		description:
-			"NexaHubTech designs, builds and maintains production software for businesses and founders — scoped carefully, built properly, and supported long after launch. Based in Abuja, Nigeria.",
+			"NexaHubTech designs, builds and maintains software for businesses and founders, from Abuja, Nigeria.",
 		image: "/og/home.jpg",
 		card: {
 			eyebrow: "Software development company",
@@ -71,15 +73,15 @@ export const PAGES = {
 	academy: {
 		path: "/academy",
 		name: "NexaHubTech Academy",
-		title: "NexaHubTech Academy — Live Tech Courses, Online or In Person",
+		title: "NexaHubTech Academy — Live Tech Courses, Virtual or In-House",
 		description:
-			"NexaHubTech Academy, the training arm of NexaHubTech, offers live, instructor-led courses in software development, data, office productivity and video. Learn online or in person, start any day, and pay in instalments.",
+			"Live tech courses, virtual or in-house in Kubwa, Abuja: software, data, office and video. Start any day.",
 		image: "/og/academy.jpg",
 		card: {
 			eyebrow: "Live, instructor-led courses",
 			headline: "Learn tech,",
 			accent: "the right way.",
-			sub: `Online or in person · courses from ${cheapestCourse} · ${CONTACT.website}/academy`,
+			sub: `Virtual or in-house · courses from ${cheapestCourse} · ${CONTACT.website}/academy`,
 		},
 		kind: "WebPage",
 	},
@@ -88,13 +90,13 @@ export const PAGES = {
 		name: "Courses",
 		title: "Courses — NexaHubTech Academy",
 		description:
-			"Every NexaHubTech Academy course, from first steps on a computer to React, data analysis and video — taught live, online or in person, with flexible payment plans. Start any day.",
+			"Every NexaHubTech Academy course, from computer basics to React, data and video. Virtual or in-house.",
 		image: "/og/courses.jpg",
 		card: {
 			eyebrow: "Our courses",
 			headline: "Find your",
 			accent: "course.",
-			sub: `${COURSE_COUNT_WORD_CAP} courses · online or in person · start any day`,
+			sub: `${COURSE_COUNT_WORD_CAP} courses · virtual or in-house · start any day`,
 		},
 		kind: "CollectionPage",
 	},
@@ -103,23 +105,23 @@ export const PAGES = {
 		name: "WAEC & JAMB CBT Training",
 		title: "WAEC & JAMB CBT Training in Kubwa, Abuja — NexaHubTech Academy",
 		description:
-			"Get comfortable with the computer-based exam before the day. CBT practice for JAMB and WAEC candidates at NexaHubTech Academy, Phase 2, F01 Building Materials Market, Kubwa: keyboard shortcuts, pacing, past questions and timed mock exams.",
+			"WAEC and JAMB CBT Training in Kubwa, Abuja: timed mock exams and past questions before the real day.",
 		image: "/og/cbt.jpg",
 		card: {
-			eyebrow: "WAEC & JAMB CBT training",
+			eyebrow: "WAEC & JAMB CBT Training",
 			headline: "Walk into your CBT exam",
 			accent: "already at ease.",
 			sub: `Phase 2, F01 Building Materials Market, Kubwa · mock exams from ${CBT_FROM_PRICE}`,
 		},
 		kind: "FAQPage",
 	},
-	fees: {
-		path: "/fees",
+	pricing: {
+		path: "/pricing",
 		name: "Pricing",
 		title: "Pricing — NexaHubTech Academy",
 		description:
-			"Simple, all-inclusive pricing for every NexaHubTech Academy course: one fee for the whole course, online or in person, paid in full or in parts — plus CBT practice and rates for organisations.",
-		image: "/og/fees.jpg",
+			"One fee for the whole course, virtual or in-house, paid in full or in parts. Plus CBT Training and group rates.",
+		image: "/og/pricing.jpg",
 		card: {
 			eyebrow: "Pricing",
 			headline: "Simple pricing,",
@@ -133,7 +135,7 @@ export const PAGES = {
 		name: "Organisations",
 		title: "Training for Organisations — NexaHubTech Academy",
 		description:
-			"Train your staff, your students or your team with NexaHubTech Academy: Microsoft Office taught at your office, CBT exam practice for schools, and any course for a group — online, in person or at your office.",
+			"Train your staff or students: Microsoft Office at your office, CBT Training for schools, or a group course.",
 		image: "/og/for-business.jpg",
 		card: {
 			eyebrow: "For organisations",
@@ -148,7 +150,7 @@ export const PAGES = {
 		name: "Enrol",
 		title: "Enrol — NexaHubTech Academy",
 		description:
-			"Apply for a place at NexaHubTech Academy — taught live, online or in person, and started whenever you are ready. Tell us about you, pick your course and how you want to learn, and we'll agree your start date and session times.",
+			"Apply for a NexaHubTech Academy course: in-house, virtual or hybrid. We’ll agree your start date and times.",
 		image: "/og/enrol.jpg",
 		card: {
 			eyebrow: "Enrolment",
@@ -163,10 +165,10 @@ export const PAGES = {
 		name: "Services",
 		title: "Services — NexaHubTech",
 		description:
-			"What NexaHubTech builds — custom software, websites, mobile apps, enterprise systems and API work, plus strategy, automation, cloud and support.",
+			"Custom software, websites, mobile apps and APIs, plus strategy, automation, cloud and support after launch.",
 		image: "/og/services.jpg",
 		card: {
-			eyebrow: "Our services",
+			eyebrow: "Our Services",
 			headline: "Software, built",
 			accent: "properly.",
 			sub: SERVICES.map((s) => s.t).join(" · "),
@@ -178,7 +180,7 @@ export const PAGES = {
 		name: "Our Approach",
 		title: "Our Approach — NexaHubTech",
 		description:
-			"How NexaHubTech works: we settle what should be built, and why, before any of it gets written — for company websites and for the software your members sign into.",
+			"How NexaHubTech works: we agree what should be built, and why, before any of it is written.",
 		image: "/og/approach.jpg",
 		card: {
 			eyebrow: "How we work",
@@ -192,7 +194,8 @@ export const PAGES = {
 		path: "/about",
 		name: "About",
 		title: "About — NexaHubTech",
-		description: `NexaHubTech is a Nigeria-based software company with two arms: a software studio that builds for businesses, and NexaHubTech Academy, which teaches the skills the studio practises. Meet the team, see how we work and teach, and visit our office and learning centre in Kubwa, Abuja.`,
+		description:
+			"A software studio and NexaHubTech Academy, in Kubwa, Abuja. Meet the team and see how we work.",
 		image: "/og/about.jpg",
 		card: {
 			eyebrow: "Who we are",
@@ -207,7 +210,7 @@ export const PAGES = {
 		name: "Contact",
 		title: "Contact — NexaHubTech",
 		description:
-			"Get in touch with NexaHubTech — start a software project with the studio, or ask NexaHubTech Academy about a course.",
+			"Start a software project with the studio, or ask NexaHubTech Academy about a course.",
 		image: "/og/contact.jpg",
 		card: {
 			eyebrow: "Two ways in",
@@ -221,13 +224,13 @@ export const PAGES = {
 		name: "Our Work",
 		title: "Our Work — NexaHubTech",
 		description:
-			"Case studies from NexaHubTech: cooperative society platforms, a two-sided parking marketplace, a real-time video platform, and an infinite-canvas social product.",
+			"Case studies: a cooperative society platform, and Sign Me Out, a shared canvas for the sign-out day.",
 		image: "/og/work.jpg",
 		card: {
 			eyebrow: "Our work",
 			headline: "What we’ve",
 			accent: "built.",
-			sub: "Marketplaces · real-time video · platforms",
+			sub: "A cooperative society platform · a shared signing canvas",
 		},
 		kind: "WebPage",
 		/* /work is reachable by URL while it is hidden */
@@ -274,7 +277,7 @@ export const INDEXABLE_PAGES: Page[] = [
 		PAGES.academy,
 		PAGES.courses,
 		PAGES.cbt,
-		PAGES.fees,
+		PAGES.pricing,
 		PAGES.forBusiness,
 		PAGES.enrol,
 		PAGES.services,

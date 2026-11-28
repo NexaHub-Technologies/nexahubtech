@@ -33,6 +33,11 @@ export function pageMeta({
 	const url = `${SITE_URL}${path}`;
 	/* a hidden page stays out of the graph and the mirrors along with search */
 	const page = noindex ? undefined : findPage(path);
+	/* the root's alt describes the homepage card; every other card says
+	   something else, so each page describes its own */
+	const imageAlt = card
+		? `NexaHubTech — ${[card.headline, card.accent].filter(Boolean).join(" ")} ${card.sub}`
+		: title;
 	return {
 		meta: [
 			{ title },
@@ -43,13 +48,15 @@ export function pageMeta({
 			{ property: "og:image", content: `${SITE_URL}${image}` },
 			/* the root's alt describes the homepage card; every other card says
 			   something else, so each page describes its own */
-			{
-				property: "og:image:alt",
-				content: card
-					? `NexaHubTech — ${[card.headline, card.accent].filter(Boolean).join(" ")} ${card.sub}`
-					: title,
-			},
+			{ property: "og:image:alt", content: imageAlt },
+			/* X reads its own tags before og:*, so a page that only overrode og:*
+			   previewed there with the root's title, or none */
+			{ name: "twitter:card", content: "summary_large_image" },
+			{ name: "twitter:title", content: title },
+			{ name: "twitter:description", content: description },
+			{ name: "twitter:url", content: url },
 			{ name: "twitter:image", content: `${SITE_URL}${image}` },
+			{ name: "twitter:image:alt", content: imageAlt },
 			...(noindex ? [{ name: "robots", content: "noindex, nofollow" }] : []),
 			...(page ? [{ "script:ld+json": pageGraph(page) }] : []),
 		],
