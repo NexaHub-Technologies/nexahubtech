@@ -840,6 +840,35 @@ a.card:hover,
   object-fit: cover;
   display: block;
 }
+/* real photos get a soft vignette in the brand's colours: the edges sink into
+   grape, with a breath of violet in one corner and orange in the other, so
+   phone photos of the centre sit in the palette instead of beside it.
+   Placeholders and screenshots are left alone. */
+.figure-photo .figure-frame:has(.figure-img)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      ellipse farthest-corner at 50% 45%,
+      transparent 45%,
+      color-mix(in srgb, var(--plum) 22%, transparent) 70%,
+      color-mix(in srgb, var(--plum) 62%, transparent) 100%
+    ),
+    linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--accent) 20%, transparent),
+      transparent 35%,
+      transparent 70%,
+      color-mix(in srgb, var(--orange-ink) 16%, transparent)
+    );
+}
+@media (forced-colors: active) {
+  .figure-photo .figure-frame:has(.figure-img)::after {
+    display: none;
+  }
+}
 .figure-phone .figure-frame,
 .figure-logo .figure-frame {
   border-radius: var(--radius-panel);

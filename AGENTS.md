@@ -212,7 +212,9 @@ Decisions to keep:
   (`--accent` → `--orange-ink`). It is for **one phrase per headline**
   (`.hot-text`), prices and big figures (`.price-figure`, `.figure-hot`), the
   hover edge of linked cards, the active nav underline and the Academy's name
-  in its nav row. Nothing else gets a gradient.
+  in its nav row. Nothing else gets a gradient, except the soft vignette on
+  real photos (`.figure-photo` with an image): grape edges, with a faint
+  violet and orange in opposite corners, so phone photos sit in the palette.
   The brighter `--hot` (rose → peach → yellow) belongs only to the dark "stage"
   (`.cta-stage`, the closing CTA), and the stage is the page's one loud moment.
 - **Two arms, two cue colours**, used sparingly: the eyebrow rule is plum for

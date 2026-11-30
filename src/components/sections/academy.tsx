@@ -133,16 +133,12 @@ export function InsideTheCentre() {
 				className="mb-10"
 			/>
 			<div className="grid md:grid-cols-3 gap-6">
-				<Figure {...ACADEMY_PHOTOS.room} caption="The learning centre" />
 				<Figure
 					{...ACADEMY_PHOTOS.instructor}
 					caption="Working through an exercise"
 				/>
-				<Figure
-					{...ACADEMY_PHOTOS.online}
-					ratio="4 / 3"
-					caption="Learning virtual"
-				/>
+				<Figure {...ACADEMY_PHOTOS.online} caption="A live virtual class" />
+				<Figure {...ACADEMY_PHOTOS.outside} caption="Find us in Kubwa" />
 			</div>
 			<ViewLink to="/about" hash="visit" className="mt-8">
 				Visit the centre

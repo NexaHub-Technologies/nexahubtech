@@ -96,10 +96,13 @@ Every photo, screenshot, client logo, testimonial, team portrait and case-study
 result is a slot listed in `src/lib/evidence.ts`. Until a slot has real material
 it renders a labelled placeholder, so the layout is finished and only the
 material is missing. Filling one is a file under `public/images/` and one line
-in that file. So far only the two case studies (DOMICOOP and Sign Me Out)
-are filled: DOMICOOP's landing page, a Sign Me Out signing space (with the
-signer's details blurred), and each public website on a phone. The rest are still placeholders. Only real material goes in, and a client is named only with their
-written permission.
+in that file. Filled so far: the two case studies (DOMICOOP's landing page, a
+Sign Me Out signing space with the signer's details blurred, and each public
+website on a phone) and the Academy's pictures: the centre in Kubwa (the room, a session and the
+front window) and a live virtual class, shown on the Academy page, the front
+page's Academy section, About and Contact. The rest are
+still placeholders. Only real material goes in, and a client is named only with
+their written permission.
 
 ## Forms
 

@@ -90,23 +90,34 @@ export const CLIENT_TESTIMONIALS: Testimonial[] = [{}, {}];
 
 export const ACADEMY_PHOTOS = {
 	hero: {
+		src: "/images/academy/centre-room.jpg",
 		kind: "photo",
-		alt: "A session in progress at the learning centre",
+		alt: "The learning centre in Kubwa: white desks, purple chairs, a whiteboard and a desktop computer by the window",
 		ratio: "4 / 3",
 	},
 	room: {
+		src: "/images/academy/centre-room.jpg",
 		kind: "photo",
-		alt: "The learning centre: the seats and the screen",
+		alt: "The learning centre in Kubwa: white desks, purple chairs, a whiteboard and a desktop computer by the window",
 		ratio: "4 / 3",
 	},
 	instructor: {
+		src: "/images/academy/centre-session.jpg",
 		kind: "photo",
-		alt: "An instructor working through an exercise with a learner",
+		alt: "A session at the centre: HTML and CSS for a row of cards on the whiteboard, built on a laptop",
+		ratio: "4 / 3",
+	},
+	outside: {
+		src: "/images/academy/centre-outside.jpg",
+		kind: "photo",
+		alt: "The centre's front window in Kubwa, with NexaHubTech posters behind the gate",
 		ratio: "4 / 3",
 	},
 	online: {
+		src: "/images/academy/virtual-class.jpg",
 		kind: "screenshot",
-		alt: "A live virtual class, seen from a learner's laptop",
+		alt: "A live virtual class on Google Meet: a learner shares the shop website they are building, with its HTML open beside it",
+		ratio: "4 / 3",
 	},
 } satisfies Record<string, FigureSpec>;
 
@@ -173,6 +184,7 @@ export const TEAM: Person[] = [
 
 /* the office and learning centre, for About and Contact */
 export const OFFICE_PHOTO: FigureSpec = {
+	src: "/images/academy/centre-outside.jpg",
 	kind: "photo",
 	alt: "The NexaHubTech office and learning centre in Kubwa, from outside",
 	ratio: "21 / 9",
