@@ -45,27 +45,46 @@ export const BUSINESS_OFFERS: BusinessOffer[] = [
 	},
 	{
 		id: "cbt-schools",
-		t: "CBT practice for schools",
+		t: "CBT Training for schools",
 		for: "Secondary schools, tutorial centres and study groups",
 		d: "Your candidates practise the computer-based exam on real desktops at our Kubwa lab — keyboard shortcuts, pacing, past questions and full timed mocks — in sessions set aside for your group.",
 		price: CBT_GROUP_PACKAGE.price,
 		unit: CBT_GROUP_PACKAGE.duration,
 		points: CBT_GROUP_PACKAGE.features,
-		link: { to: "/cbt", label: "See CBT training" },
+		link: { to: "/cbt", label: "See CBT Training" },
 	},
 	{
 		id: "team-training",
 		t: "Training for a team",
 		for: "Companies, agencies and NGOs",
-		d: "Any course in the catalogue — development, data, video or office skills — for a group from one organisation, online, in person or at your office, scheduled around your team. Tell us who needs to learn what, and we will send a proposal.",
+		d: "Any course in the catalogue — development, data, video or office skills — for a group from one organisation: virtual, in-house at our centre, or at your office, scheduled around your team. Tell us who needs to learn what, and we will send a proposal.",
 		price: "On proposal",
 		unit: "priced per group",
 		points: [
 			"The same curriculum, mental model and model answers as the public course",
-			"Sessions online, in person or at your office, on your schedule",
+			"Sessions virtual, in-house at our centre or at your office, on your schedule",
 			"Examples and exercises taken from your own work where it helps",
 			"A short report on each person's progress, if you want one",
 		],
 		link: { to: "/courses", label: "Browse the courses" },
+	},
+];
+
+/* how an organisation's training is arranged, in order */
+export const BUSINESS_STEPS = [
+	{
+		n: "01",
+		t: "Tell us who and what",
+		d: "How many people, what they need to be able to do, and when they can attend. A few lines on WhatsApp is enough.",
+	},
+	{
+		n: "02",
+		t: "We send a proposal",
+		d: "The course, the schedule, where it happens, and one price for the group — in writing, before anybody commits.",
+	},
+	{
+		n: "03",
+		t: "We teach, you see progress",
+		d: "Same curriculum and materials as the public courses, built around your work where it helps.",
 	},
 ];

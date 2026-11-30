@@ -13,7 +13,7 @@
     <loc>https://nexahubtech.company/cbt</loc>
   </url>
   <url>
-    <loc>https://nexahubtech.company/fees</loc>
+    <loc>https://nexahubtech.company/pricing</loc>
   </url>
   <url>
     <loc>https://nexahubtech.company/for-business</loc>
@@ -80,5 +80,11 @@
   </url>
   <url>
     <loc>https://nexahubtech.company/services/digital-solutions</loc>
+  </url>
+  <url>
+    <loc>https://nexahubtech.company/privacy</loc>
+  </url>
+  <url>
+    <loc>https://nexahubtech.company/terms</loc>
   </url>
 </urlset>

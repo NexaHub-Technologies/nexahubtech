@@ -68,7 +68,6 @@ const CARDS = [
 	"PersonCard",
 	"StudioHero",
 	"ClientLogos",
-	"ProductShowcase",
 	"FeaturedWork",
 	"Services",
 	"StudioProcess",

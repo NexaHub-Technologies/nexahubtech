@@ -44,7 +44,30 @@ export const MOTTO = TAGLINE.build;
    the studio is fully booked, and the badge says so instead. */
 export const AVAILABLE_FOR_PROJECTS = true;
 
+/* a WhatsApp chat with us, with the visitor's first message already typed */
+export function whatsappLink(text: string): string {
+	return `${CONTACT.whatsapp}?text=${encodeURIComponent(text)}`;
+}
+
 /* where "Book a call" goes: WhatsApp, with the message started for them */
-export const BOOK_A_CALL = `${CONTACT.whatsapp}?text=${encodeURIComponent(
+export const BOOK_A_CALL = whatsappLink(
 	"Hello NexaHubTech! I'd like to book a call about a project.",
-)}`;
+);
+
+/* the company's social accounts; each `id` has an icon in
+   components/layout/social-icons.tsx */
+export const SOCIALS = [
+	{ id: "x", label: "X", href: "https://x.com/nexahubtech" },
+	{
+		id: "instagram",
+		label: "Instagram",
+		href: "https://www.instagram.com/nexahubtech",
+	},
+	{
+		id: "tiktok",
+		label: "TikTok",
+		href: "https://www.tiktok.com/@nexahubtech",
+	},
+] as const;
+
+export type SocialId = (typeof SOCIALS)[number]["id"];

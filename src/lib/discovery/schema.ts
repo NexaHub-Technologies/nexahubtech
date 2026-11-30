@@ -465,7 +465,7 @@ function subjectOf(page: Page): { main?: string; nodes: Node[] } {
 		case PAGES.approach.path:
 			return { main: ID.approach, nodes: [approachHowTo()] };
 		case PAGES.enrol.path:
-		case PAGES.fees.path:
+		case PAGES.pricing.path:
 			return { main: ID.courseCatalog, nodes: [courseCatalog()] };
 		default:
 			/* home, about, contact: the page is about the company itself */

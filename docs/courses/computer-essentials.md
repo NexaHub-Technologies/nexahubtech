@@ -14,7 +14,7 @@ actually doing, and how to use one without the constant worry of breaking it.
 
 | | |
 |---|---|
-| **Format** | Taught live — online or in person · start any time |
+| **Format** | Taught live — virtual or in-house · start any time |
 
 **Online or in person.** Learn live online with guided practice and screen sharing,
 or in person in a class of no more than six at our learning centre in Kubwa, Abuja,

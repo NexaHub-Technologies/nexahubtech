@@ -1,6 +1,6 @@
 # Enrol — NexaHubTech Academy
 
-> Apply for a place at NexaHubTech Academy — taught live, online or in person, and started whenever you are ready. Tell us about you, pick your course and how you want to learn, and we'll agree your start date and session times.
+> Apply for a NexaHubTech Academy course: in-house, virtual or hybrid. We’ll agree your start date and times.
 
 Canonical page: https://nexahubtech.company/enrol
 
@@ -23,7 +23,7 @@ The application form is at https://nexahubtech.company/enrol. To open it with a 
 - Mobile Videography (From ₦50,000): https://nexahubtech.company/enrol?course=mobile-videography
 - Videography & Video Editing (From ₦100,000): https://nexahubtech.company/enrol?course=videography-video-editing
 
-For WAEC & JAMB CBT training, see [WAEC & JAMB CBT Training](https://nexahubtech.company/cbt.md), or walk in during opening hours.
+For WAEC & JAMB CBT Training, see [WAEC & JAMB CBT Training](https://nexahubtech.company/cbt.md), or walk in during opening hours.
 
 ## Contact
 

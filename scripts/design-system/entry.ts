@@ -2,42 +2,44 @@
    the fee previews show a real course; WORK and TEAM give the evidence cards
    real entries to render. */
 
+import { CourseCard } from "../../src/components/courses/course-card";
+import { FeeLines, PriceBox } from "../../src/components/courses/fees";
 import {
 	CaseStudyCard,
 	LogoRow,
 	PersonCard,
 	Quote,
 	TextSlot,
-} from "../../src/components/evidence";
-import { CourseCard, FeeLines, PriceBox } from "../../src/components/fees";
-import { Figure } from "../../src/components/figure";
+} from "../../src/components/evidence/cards";
+import { Figure } from "../../src/components/evidence/figure";
+import { Footer } from "../../src/components/layout/footer";
+import { Header } from "../../src/components/layout/header";
+import { Logo } from "../../src/components/layout/logo";
 import {
 	AcademyFacts,
 	AcademyHero,
-	AcademyPointer,
-	ClientLogos,
-	ClientQuotes,
-	ClosingCTA,
-	FeaturedWork,
 	HowItWorks,
 	InsideTheCentre,
 	LearnerQuotes,
 	LearnerWork,
-	ProductShowcase,
-	Services,
-	StudioHero,
-	StudioProcess,
 	StudioProof,
 	Tracks,
-} from "../../src/components/home";
+} from "../../src/components/sections/academy";
+import {
+	AcademyPointer,
+	ClientLogos,
+	ClientQuotes,
+	FeaturedWork,
+	Services,
+	StudioProcess,
+} from "../../src/components/sections/studio";
+import { StudioHero } from "../../src/components/sections/studio-hero";
+import { ClosingCTA } from "../../src/components/ui/cta";
 import {
 	Eyebrow,
-	Footer,
-	Header,
-	Logo,
 	PageHead,
 	SectionHead,
-} from "../../src/components/site";
+} from "../../src/components/ui/headings";
 import { getCourseBySlug } from "../../src/lib/courses";
 import { CLIENT_LOGOS, TEAM } from "../../src/lib/evidence";
 import { WORK } from "../../src/lib/work";
@@ -63,7 +65,6 @@ window.NexaHub = {
 	PersonCard,
 	StudioHero,
 	ClientLogos,
-	ProductShowcase,
 	FeaturedWork,
 	Services,
 	StudioProcess,

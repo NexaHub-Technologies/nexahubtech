@@ -16,15 +16,9 @@
    - Name a client, or show their logo, only with their written permission.
    - Photograph learners only with their consent (a parent's, for under-18s). */
 
-import type { FigureSpec } from "../components/figure";
+import type { FigureSpec } from "../components/evidence/figure";
 
 /* ── the studio ─────────────────────────────────────────────────── */
-
-/* the front page's main image: the best screen of the best shipped product */
-export const HOME_HERO: FigureSpec = {
-	kind: "screenshot",
-	alt: "A shipped product's main screen, e.g. the DOMICOOP admin dashboard",
-};
 
 /* logos of organisations we have built for (with permission) */
 export const CLIENT_LOGOS: FigureSpec[] = [
@@ -45,31 +39,40 @@ export interface CaseStudyMedia {
 }
 
 export const CASE_STUDY_MEDIA: Record<string, CaseStudyMedia> = {
+	/* DOMICOOP's cover is its public landing page (domicoop.org), not the admin
+	   dashboard, which holds members' names and money. Sign Me Out's is a real
+	   signing space supplied by the team, with the signer's name and the
+	   space's link blurred. The phone shots are the public websites. */
 	domicop: {
 		cover: {
+			src: "/images/work/domicoop-landing.jpg",
 			kind: "screenshot",
-			alt: "DOMICOOP admin portal — members and contributions",
+			ratio: "2 / 1",
+			alt: "DOMICOOP's website: the Dominion Co-operative home page, with its member passbook of contributions, loans and dividends",
 		},
-		phone: { kind: "phone", alt: "DOMICOOP member app — savings balance" },
-	},
-	itc: {
-		cover: { kind: "screenshot", alt: "ITC platform — main dashboard" },
-	},
-	parkmate: {
-		cover: { kind: "screenshot", alt: "ParkMate — space owner dashboard" },
-		phone: { kind: "phone", alt: "ParkMate driver app — finding a space" },
-	},
-	streamconf: {
-		cover: { kind: "screenshot", alt: "StreamConf — a live room" },
+		phone: {
+			src: "/images/work/domicoop-phone.jpg",
+			kind: "phone",
+			alt: "DOMICOOP's website on a phone",
+		},
 	},
 	"sign-me-out": {
-		cover: { kind: "screenshot", alt: "Sign Me Out — a signing board" },
-		phone: { kind: "phone", alt: "Sign Me Out — signing on a phone" },
+		cover: {
+			src: "/images/work/sign-me-out-board.jpg",
+			kind: "screenshot",
+			ratio: "2 / 1",
+			alt: "A Sign Me Out signing space: signatures and messages drawn on one shared canvas",
+		},
+		phone: {
+			src: "/images/work/sign-me-out-phone.jpg",
+			kind: "phone",
+			alt: "Sign Me Out’s sample signing board, on a phone",
+		},
 	},
 };
 
 /* which case studies the front page features, in order */
-export const FEATURED_WORK = ["domicop", "parkmate"];
+export const FEATURED_WORK = ["domicop", "sign-me-out"];
 
 /* What clients say. Fill one in only with the client's words and permission to
    quote them; an empty entry shows a placeholder card. */
@@ -87,23 +90,34 @@ export const CLIENT_TESTIMONIALS: Testimonial[] = [{}, {}];
 
 export const ACADEMY_PHOTOS = {
 	hero: {
+		src: "/images/academy/centre-room.jpg",
 		kind: "photo",
-		alt: "A session in progress at the learning centre",
+		alt: "The learning centre in Kubwa: white desks, purple chairs, a whiteboard and a desktop computer by the window",
 		ratio: "4 / 3",
 	},
 	room: {
+		src: "/images/academy/centre-room.jpg",
 		kind: "photo",
-		alt: "The learning centre: the six seats and the screen",
+		alt: "The learning centre in Kubwa: white desks, purple chairs, a whiteboard and a desktop computer by the window",
 		ratio: "4 / 3",
 	},
 	instructor: {
+		src: "/images/academy/centre-session.jpg",
 		kind: "photo",
-		alt: "An instructor working through an exercise with a learner",
+		alt: "A session at the centre: HTML and CSS for a row of cards on the whiteboard, built on a laptop",
+		ratio: "4 / 3",
+	},
+	outside: {
+		src: "/images/academy/centre-outside.jpg",
+		kind: "photo",
+		alt: "The centre's front window in Kubwa, with NexaHubTech posters behind the gate",
 		ratio: "4 / 3",
 	},
 	online: {
+		src: "/images/academy/virtual-class.jpg",
 		kind: "screenshot",
-		alt: "A live online session, seen from a learner's laptop",
+		alt: "A live virtual class on Google Meet: a learner shares the shop website they are building, with its HTML open beside it",
+		ratio: "4 / 3",
 	},
 } satisfies Record<string, FigureSpec>;
 
@@ -170,6 +184,7 @@ export const TEAM: Person[] = [
 
 /* the office and learning centre, for About and Contact */
 export const OFFICE_PHOTO: FigureSpec = {
+	src: "/images/academy/centre-outside.jpg",
 	kind: "photo",
 	alt: "The NexaHubTech office and learning centre in Kubwa, from outside",
 	ratio: "21 / 9",

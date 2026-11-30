@@ -1,21 +1,21 @@
 # Computer Essentials — NexaHubTech Academy
 
-> From never having used a computer to managing files, browsing safely, and working with documents — with an instructor beside you every step.
+> From your first time on a computer to files, safe browsing and documents, with an instructor beside you.
 
 Canonical page: https://nexahubtech.company/courses/computer-essentials
 
 | | |
 |---|---|
 | Subject | Digital Literacy & PC Basics |
-| Fee — live online | ₦65,000, or 2 × ₦35,000 |
-| Fee — in person | ₦75,000, or 2 × ₦40,000 |
+| Fee — virtual | ₦65,000, or 2 × ₦35,000 |
+| Fee — in-house | ₦75,000, or 2 × ₦40,000 |
 | Duration | 6 Weeks |
-| Format | Taught live — online or in person. |
+| Format | Taught live — virtual or in-house. |
 | Level | The place to begin if a computer still feels risky or unfamiliar |
 | Start | Any day |
-| Session times | Tue, Thu · 8:30 AM – 11:00 AM (in person); Mon, Wed, Fri · 11:30 AM – 2:00 PM (in person); Sat · 9:00 AM – 12:00 PM (in person); Mon, Wed · 7:00 PM – 9:00 PM (live online) |
+| Session times | Tue, Thu · 8:30 AM – 11:00 AM (in-house); Mon, Wed, Fri · 11:30 AM – 2:00 PM (in-house); Sat · 9:00 AM – 12:00 PM (in-house); Mon, Wed · 7:00 PM – 9:00 PM (virtual) |
 
-Learn live online with screen sharing and guided practice, or in person in a class of no more than 6 on machines provided in our Kubwa centre. Either way an instructor is beside you explaining every step, and you start whenever you are ready.
+Learn in a live virtual class with screen sharing and guided practice, or in-house on machines provided in our Kubwa centre. Either way an instructor is beside you explaining every step, and you start whenever you are ready.
 
 ## The idea this course installs: Everything lives somewhere, and every screen is asking a question
 

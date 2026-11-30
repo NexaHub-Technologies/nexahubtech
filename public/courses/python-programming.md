@@ -7,15 +7,15 @@ Canonical page: https://nexahubtech.company/courses/python-programming
 | | |
 |---|---|
 | Subject | Python Programming |
-| Fee — live online | ₦95,000, or 2 × ₦52,500 |
-| Fee — in person | ₦115,000, or 2 × ₦62,500 |
+| Fee — virtual | ₦95,000, or 2 × ₦52,500 |
+| Fee — in-house | ₦115,000, or 2 × ₦62,500 |
 | Duration | 6 Weeks |
-| Format | Taught live — online or in person. |
+| Format | Taught live — virtual or in-house. |
 | Level | The right place to start if you have never coded |
 | Start | Any day |
-| Session times | Mon, Wed, Fri · 8:30 AM – 11:00 AM (in person); Tue, Thu · 2:00 PM – 4:00 PM (in person); Sat · 12:30 PM – 3:30 PM (in person); Mon, Wed, Fri · 7:00 PM – 9:00 PM (live online); Tue, Thu · 7:00 PM – 9:00 PM (live online) |
+| Session times | Mon, Wed, Fri · 8:30 AM – 11:00 AM (in-house); Tue, Thu · 2:00 PM – 4:00 PM (in-house); Sat · 12:30 PM – 3:30 PM (in-house); Mon, Wed, Fri · 7:00 PM – 9:00 PM (virtual); Tue, Thu · 7:00 PM – 9:00 PM (virtual) |
 
-You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.
+You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.
 
 ## The idea this course installs: Names are labels, not boxes
 
@@ -43,7 +43,7 @@ What you need to have:
 ## Modules
 
 01. **How programming works** — Variables, logic, and control flow — the universal building blocks of code.
-02. **Functions & data structures** — Organize your code and your data. Lists, dictionaries, and clean function design.
+02. **Functions & data structures** — Organise your code and your data. Lists, dictionaries, and clean function design.
 03. **Working with files & APIs** — Read, write, and fetch data. Connect your scripts to the real world.
 04. **Object-oriented Python** — Classes, objects, and when OOP actually helps — not just when it adds noise.
 05. **Building a project** — Put it all together into something real you can show and explain.

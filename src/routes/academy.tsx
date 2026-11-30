@@ -2,14 +2,14 @@ import { createFileRoute } from "@tanstack/react-router";
 import {
 	AcademyFacts,
 	AcademyHero,
-	ClosingCTA,
 	HowItWorks,
 	InsideTheCentre,
 	LearnerQuotes,
 	LearnerWork,
 	StudioProof,
 	Tracks,
-} from "../components/home";
+} from "../components/sections/academy";
+import { ClosingCTA } from "../components/ui/cta";
 import { PAGES } from "../lib/pages";
 import { pageMeta } from "../lib/seo";
 
@@ -34,7 +34,7 @@ function Academy() {
 			<StudioProof />
 			<ClosingCTA
 				title="Ready to start?"
-				lead="Start any day, online or in person, and pay in parts if you prefer."
+				lead="Start any day, virtual or in-house, and pay in parts if you prefer."
 				primary={{ to: "/courses", label: "Find your course" }}
 				secondary={{ to: "/enrol", label: "Enrol" }}
 			/>

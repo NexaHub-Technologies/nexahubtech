@@ -4,16 +4,15 @@ import {
 	HeadContent,
 	Outlet,
 	Scripts,
-	useRouterState,
 } from "@tanstack/react-router";
 import { TanStackRouterDevtoolsPanel } from "@tanstack/react-router-devtools";
-import { useEffect, useRef } from "react";
-
-import { Footer, Header } from "../components/site";
-import { DEFINITION, ONE_LINER } from "../lib/company";
+import { Footer } from "../components/layout/footer";
+import { Header } from "../components/layout/header";
+import { usePathname } from "../hooks/use-pathname";
+import { useOpeningGlow } from "../hooks/use-pointer-glow";
+import { ONE_LINER } from "../lib/company";
 import { MOTTO, SITE_URL } from "../lib/contact";
 import { PAGES } from "../lib/pages";
-import { followPointerGlow, fullBleedOrigin } from "../lib/pointer-glow";
 import { inAcademy } from "../lib/site";
 import appCss from "../styles.css?url";
 
@@ -30,9 +29,11 @@ export const Route = createRootRoute({
 			{
 				title: PAGES.home.title,
 			},
+			/* the homepage's own description: DEFINITION is the full statement,
+			   too long for a search result or a share preview */
 			{
 				name: "description",
-				content: DEFINITION,
+				content: PAGES.home.description,
 			},
 			{ name: "theme-color", content: "#ffffff" },
 			{
@@ -41,7 +42,7 @@ export const Route = createRootRoute({
 			},
 			{
 				property: "og:description",
-				content: ONE_LINER,
+				content: PAGES.home.description,
 			},
 			{ property: "og:type", content: "website" },
 			{ property: "og:site_name", content: "NexaHubTech" },
@@ -55,6 +56,10 @@ export const Route = createRootRoute({
 				content: `NexaHubTech — ${MOTTO} ${ONE_LINER}`,
 			},
 			{ name: "twitter:card", content: "summary_large_image" },
+			/* X reads its own tags first; without these it shows a bare image */
+			{ name: "twitter:title", content: PAGES.home.title },
+			{ name: "twitter:description", content: PAGES.home.description },
+			{ name: "twitter:url", content: `${SITE_URL}/` },
 			{ name: "twitter:image", content: `${SITE_URL}/og-image.png` },
 		],
 		links: [
@@ -84,29 +89,8 @@ export const Route = createRootRoute({
 function RootLayout() {
 	/* the Academy's pages carry its doodle pattern behind their opening
 	   section, with a soft glow that follows the mouse across it */
-	const pathname = useRouterState({ select: (s) => s.location.pathname });
-	const academy = inAcademy(pathname);
-	const mainRef = useRef<HTMLElement>(null);
-	useEffect(() => {
-		const main = mainRef.current;
-		if (!academy || !main) return;
-		/* the opening section is looked up on every move rather than once:
-		   after a click through to another page it is a different element,
-		   and the new page may not have rendered yet when this runs */
-		const opening = () => {
-			const el = main.firstElementChild;
-			return el instanceof HTMLElement ? el : null;
-		};
-		return followPointerGlow({
-			area: main,
-			layers: [{ el: opening, origin: fullBleedOrigin }],
-			// the pattern only covers the opening, edge to edge
-			isInside: (_x, y) => {
-				const box = opening()?.getBoundingClientRect();
-				return !!box && y >= box.top && y <= box.bottom;
-			},
-		});
-	}, [academy]);
+	const academy = inAcademy(usePathname());
+	const mainRef = useOpeningGlow(academy);
 	return (
 		<>
 			<Header />

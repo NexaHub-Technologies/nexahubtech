@@ -50,6 +50,34 @@ export function Link({
 	);
 }
 
+/* createLink(Comp): a Link that renders Comp in place of the <a> — Comp
+   receives the resolved href, as it would from the router */
+export function createLink(Comp) {
+	return function CreatedLink({
+		to,
+		params,
+		search,
+		hash,
+		onClick,
+		activeProps,
+		activeOptions,
+		inactiveProps,
+		preload,
+		replace,
+		resetScroll,
+		...rest
+	}) {
+		return R.createElement(Comp, {
+			...rest,
+			href: hrefFor(to, params, search, hash),
+			onClick: (e) => {
+				e.preventDefault();
+				onClick?.(e);
+			},
+		});
+	};
+}
+
 export function useRouterState({ select } = {}) {
 	const state = { location: { pathname: PATH } };
 	return select ? select(state) : state;

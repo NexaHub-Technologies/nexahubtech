@@ -33,6 +33,15 @@ export interface CbtSampleQuestion {
 	explanation: string;
 }
 
+/* CBT Training is enrolled in like a course but is not one in courses.ts: the
+   enrol form and the application email recognise it by either of these slugs
+   (the CBT page links with "cbt-training"; "cbt" is the short form). */
+export const CBT_SLUGS = ["cbt", "cbt-training"] as const;
+
+export function isCbtSlug(slug: string): boolean {
+	return (CBT_SLUGS as readonly string[]).includes(slug);
+}
+
 export const CBT_DETAILS = {
 	title: "WAEC & JAMB CBT Training",
 	location: CONTACT.address,
@@ -80,7 +89,7 @@ export const CBT_PACKAGES: CbtPackage[] = [
 		id: "masterclass",
 		name: "Full Training",
 		price: "₦25,000",
-		duration: "4 weeks · Mon – Fri",
+		duration: "4 Weeks · Mon – Fri",
 		badge: "Most popular",
 		features: [
 			"2 hours of guided practice each day",
@@ -94,7 +103,7 @@ export const CBT_PACKAGES: CbtPackage[] = [
 		id: "intensive-crash",
 		name: "Crash Course",
 		price: "₦15,000",
-		duration: "2 weeks · Mon – Fri",
+		duration: "2 Weeks · Mon – Fri",
 		features: [
 			"Daily timed practice",
 			"Speed drills on the keyboard and calculator",
@@ -106,7 +115,7 @@ export const CBT_PACKAGES: CbtPackage[] = [
 		id: "school-group",
 		name: "School & Group Training",
 		price: "₦20,000",
-		duration: "4 weeks · Mon – Fri · per candidate, groups of 10 or more",
+		duration: "4 Weeks · Mon – Fri · per candidate, groups of 10 or more",
 		badge: "For schools",
 		features: [
 			"The Full Training, for every candidate in the group",

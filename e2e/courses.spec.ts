@@ -44,9 +44,9 @@ test("a course page shows one price at a time, and the switch changes it", async
 	const figure = box.locator(".price-figure");
 
 	await expect(figure).toHaveText(formatNaira(course.fees.online.upfront));
-	await box.getByRole("button", { name: "In person" }).click();
+	await box.getByRole("button", { name: "In-house" }).click();
 	await expect(figure).toHaveText(formatNaira(course.fees.inhouse.upfront));
-	await expect(box.getByRole("button", { name: "In person" })).toHaveAttribute(
+	await expect(box.getByRole("button", { name: "In-house" })).toHaveAttribute(
 		"aria-pressed",
 		"true",
 	);
@@ -88,6 +88,6 @@ test("a paused course is nowhere on the site, and its address lands on the catal
 	await page.goto("/courses/cybersecurity");
 	await expect(page).toHaveURL(/\/courses\/?$/);
 	await expect(page.getByText("Cybersecurity")).toHaveCount(0);
-	await page.goto("/fees");
+	await page.goto("/pricing");
 	await expect(page.getByText("Cybersecurity")).toHaveCount(0);
 });

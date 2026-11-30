@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Eyebrow } from "../../components/site";
+import { PageHead, SectionHead } from "../../components/ui/headings";
+import { NotFound } from "../../components/ui/not-found";
 import { servicePage } from "../../lib/pages";
 import { pageMeta } from "../../lib/seo";
 import { getServiceBySlug, SERVICES } from "../../lib/services";
@@ -27,15 +28,14 @@ function ServiceDetail() {
 
 	if (!service) {
 		return (
-			<section className="wrap page-head">
-				<h1 className="display text-[2.6rem]">Service not found</h1>
-				<p className="lead mt-4">
-					The service you're looking for doesn't exist.
-				</p>
+			<NotFound
+				title="Service not found"
+				body="The service you're looking for doesn't exist."
+			>
 				<Link to="/services" className="btn btn-primary mt-6">
 					View all services
 				</Link>
-			</section>
+			</NotFound>
 		);
 	}
 
@@ -46,31 +46,30 @@ function ServiceDetail() {
 
 	return (
 		<>
-			<section className="wrap page-head">
-				<div className="max-w-[46rem]">
-					<span className="pill">Our services</span>
-					<h1 className="h1 mt-3">{service.t}</h1>
-					<p className="lead mt-6 text-[1.1rem] max-w-[38rem]">
-						{service.tagline}
-					</p>
-					<div className="mt-8 flex flex-wrap gap-3">
-						<Link to="/contact" className="btn btn-teal">
-							Start a project
-						</Link>
-						<Link to="/services" className="btn btn-ghost">
-							All services
-						</Link>
-					</div>
+			<PageHead
+				eyebrow="Our Services"
+				title={service.t}
+				intro={service.tagline}
+			>
+				<div className="mt-8 flex flex-wrap gap-3">
+					<Link to="/contact" className="btn btn-teal">
+						Start a project
+					</Link>
+					<Link to="/services" className="btn btn-ghost">
+						All services
+					</Link>
 				</div>
-			</section>
+			</PageHead>
 
 			{/* what it covers */}
 			<section className="wrap py-14">
-				<div className="max-w-[40rem] mb-9">
-					<Eyebrow>What it covers</Eyebrow>
-					<h2 className="shout shout-md mt-4">The work, specifically.</h2>
-					<p className="lead mt-4">{service.d}</p>
-				</div>
+				<SectionHead
+					eyebrow="What it covers"
+					title="The work, specifically."
+					intro={service.d}
+					size="md"
+					className="mb-9"
+				/>
 				<div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
 					{service.items.map((item, i) => (
 						<div key={item.t} className="step-card">
@@ -88,10 +87,11 @@ function ServiceDetail() {
 			<section className="wrap py-14">
 				<div className="grid md:grid-cols-[1.1fr_0.9fr] gap-6 items-center">
 					<div>
-						<Eyebrow>How we work</Eyebrow>
-						<h2 className="shout shout-md mt-4">
-							Understand first, then build.
-						</h2>
+						<SectionHead
+							eyebrow="How we work"
+							title="Understand first, then build."
+							size="md"
+						/>
 						<p className="lead mt-4 max-w-[34rem]">
 							We treat every project as a problem worth understanding before
 							it's a thing worth building. You'll know what we're building and

@@ -12,7 +12,7 @@ Capture and craft video content that communicates — from shooting to final cut
 
 | | |
 |---|---|
-| **Format** | Taught live — online or in person · start any time · shooting assignments on location |
+| **Format** | Taught live — virtual or in-house · start any time · shooting assignments on location |
 
 ## Before you start
 
@@ -33,7 +33,7 @@ edit video — 8GB RAM and 100GB free; 6–8 hours a week.
 | 1–2 | 01 | Camera fundamentals |
 | 3–4 | 02 | Lighting & audio |
 | 5–6 | 03 | Editing with purpose |
-| 7–8 | 04–05 | Color & finishing · A complete project |
+| 7–8 | 04–05 | Colour & finishing · A complete project |
 
 ## Projects
 
@@ -169,10 +169,10 @@ second reading rather than a reshuffle.
 
 ---
 
-## Module 04 — Color & finishing
+## Module 04 — Colour & finishing
 *Week 7*
 
-Color grading, titles, and export. Polishing your work to a professional
+Colour grading, titles, and export. Polishing your work to a professional
 standard.
 
 **By the end you can**

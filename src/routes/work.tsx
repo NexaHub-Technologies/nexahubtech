@@ -1,8 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { TextSlot } from "../components/evidence";
-import { Figure } from "../components/figure";
-import { ClientQuotes, ClosingCTA } from "../components/home";
-import { PageHead } from "../components/site";
+import { TextSlot } from "../components/evidence/cards";
+import { Figure } from "../components/evidence/figure";
+import { ClientQuotes } from "../components/sections/studio";
+import { ClosingCTA } from "../components/ui/cta";
+import { PageHead } from "../components/ui/headings";
+import { Arrow, ExternalLink } from "../components/ui/links";
 import { CASE_STUDY_MEDIA } from "../lib/evidence";
 import { PAGES } from "../lib/pages";
 import { pageMeta } from "../lib/seo";
@@ -12,7 +14,7 @@ import { WORK } from "../lib/work";
    claim. Each case study has a screenshot slot, an optional phone slot and a
    slot for one measurable result — all filled from src/lib/evidence.ts.
 
-   Still noindex: confirm permission to name DOMICOOP and ITC publicly before
+   Still noindex: confirm permission to name DOMICOOP publicly before
    dropping `noindex` from PAGES.work (see lib/pages.ts). */
 export const Route = createFileRoute("/work")({
 	component: Work,
@@ -25,7 +27,7 @@ function Work() {
 			<PageHead
 				eyebrow="Our work"
 				title="What we've built."
-				intro="Cooperative platforms, a two-sided marketplace, real-time video and an infinite canvas. Each is described by the problem it had to solve and the decisions that shaped it — the part worth judging us on."
+				intro="A cooperative society platform and a shared signing canvas. Each is described by the problem it had to solve and the decisions that shaped it — the part worth judging us on."
 			>
 				<nav className="mt-7 flex flex-wrap gap-2" aria-label="Case studies">
 					{WORK.map((w) => (
@@ -66,6 +68,12 @@ function Work() {
 											</TextSlot>
 										)}
 									</p>
+
+									{w.url ? (
+										<ExternalLink href={w.url} className="btn btn-ghost mt-7">
+											Visit {new URL(w.url).hostname} <Arrow />
+										</ExternalLink>
+									) : null}
 
 									<div className="flex flex-wrap gap-2 mt-6">
 										{w.stack.map((s) => (

@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { FeaturedWork } from "../../components/home";
-import { Eyebrow } from "../../components/site";
-import { COURSE_COUNT_WORD } from "../../lib/courses";
+import { FeaturedWork } from "../../components/sections/studio";
+import { Eyebrow, PageHead } from "../../components/ui/headings";
+import { Arrow } from "../../components/ui/links";
 import { PAGES } from "../../lib/pages";
 import { pageMeta } from "../../lib/seo";
 import { SERVICES } from "../../lib/services";
@@ -14,22 +14,20 @@ export const Route = createFileRoute("/services/")({
 function ServicesIndex() {
 	return (
 		<>
-			<section className="wrap page-head">
-				<div className="max-w-[46rem]">
-					<span className="pill">Our Services</span>
-					<h1 className="h1 mt-3">
+			<PageHead
+				eyebrow="Our Services"
+				title={
+					<>
 						Software, built{" "}
 						<span style={{ color: "var(--build-ink)" }}>properly</span>.
-					</h1>
-					<p className="lead mt-6 text-[1.1rem] max-w-[38rem]">
-						We take on the full range of client work — from a first product to
-						the systems and support that keep it running.
-					</p>
-					<p className="mt-4 text-[0.95rem] text-mute">
-						Select a service to see what it covers in detail.
-					</p>
-				</div>
-			</section>
+					</>
+				}
+				intro="We take on the full range of client work — from a first product to the systems and support that keep it running."
+			>
+				<p className="mt-4 text-[0.95rem] text-mute">
+					Select a service to see what it covers in detail.
+				</p>
+			</PageHead>
 
 			<section className="wrap py-14">
 				<div className="grid md:grid-cols-2 gap-5">
@@ -46,7 +44,7 @@ function ServicesIndex() {
 								{s.items.length} services
 							</p>
 							<span className="view-link mt-3">
-								View services <i aria-hidden="true">→</i>
+								View services <Arrow />
 							</span>
 						</Link>
 					))}
@@ -64,24 +62,24 @@ function ServicesIndex() {
 							written down and agreed with you, before implementation begins.
 						</p>
 						<span className="view-link is-build mt-5">
-							See how we work <i aria-hidden="true">→</i>
+							See how we work <Arrow />
 						</span>
 					</Link>
 					<Link
 						to="/academy"
 						className="card card-lift panel-learn p-8 flex flex-col"
 					>
-						<Eyebrow>Looking to learn instead?</Eyebrow>
+						<Eyebrow arm="academy">Want to learn?</Eyebrow>
 						<h2 className="display text-[1.6rem] mt-3">
-							NexaHubTech Academy runs {COURSE_COUNT_WORD} courses.
+							Learn tech, live and hands-on.
 						</h2>
 						<p className="lead mt-3 text-[0.97rem] flex-1">
-							Our Academy teaches software development, data, office
-							productivity and video — live, online or in person, starting
-							whenever you are ready.
+							We offer courses in software development, data, office
+							productivity, and video. Join virtually or in-house, whenever
+							you’re ready.
 						</p>
 						<span className="view-link mt-5">
-							Visit the Academy <i aria-hidden="true">→</i>
+							Visit our Academy <Arrow />
 						</span>
 					</Link>
 

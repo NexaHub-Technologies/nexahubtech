@@ -1,6 +1,6 @@
 # Organisations — NexaHubTech Academy
 
-> Train your staff, your students or your team with NexaHubTech Academy: Microsoft Office taught at your office, CBT exam practice for schools, and any course for a group — online, in person or at your office.
+> Train your staff or students: Microsoft Office at your office, CBT Training for schools, or a group course.
 
 Canonical page: https://nexahubtech.company/for-business
 
@@ -15,9 +15,9 @@ The full Office Essentials course — Word, Excel, PowerPoint & Access — taugh
 - Exercises built from the documents and sheets your team already uses
 - One invoice for the whole group
 
-## CBT practice for schools
+## CBT Training for schools
 
-For: Secondary schools, tutorial centres and study groups. **₦20,000** 4 weeks · Mon – Fri · per candidate, groups of 10 or more.
+For: Secondary schools, tutorial centres and study groups. **₦20,000** 4 Weeks · Mon – Fri · per candidate, groups of 10 or more.
 
 Your candidates practise the computer-based exam on real desktops at our Kubwa lab — keyboard shortcuts, pacing, past questions and full timed mocks — in sessions set aside for your group.
 
@@ -30,10 +30,10 @@ Your candidates practise the computer-based exam on real desktops at our Kubwa l
 
 For: Companies, agencies and NGOs. **On proposal** priced per group.
 
-Any course in the catalogue — development, data, video or office skills — for a group from one organisation, online, in person or at your office, scheduled around your team. Tell us who needs to learn what, and we will send a proposal.
+Any course in the catalogue — development, data, video or office skills — for a group from one organisation: virtual, in-house at our centre, or at your office, scheduled around your team. Tell us who needs to learn what, and we will send a proposal.
 
 - The same curriculum, mental model and model answers as the public course
-- Sessions online, in person or at your office, on your schedule
+- Sessions virtual, in-house at our centre or at your office, on your schedule
 - Examples and exercises taken from your own work where it helps
 - A short report on each person's progress, if you want one
 

@@ -3,13 +3,12 @@ import {
 	AcademyPointer,
 	ClientLogos,
 	ClientQuotes,
-	ClosingCTA,
 	FeaturedWork,
-	ProductShowcase,
 	Services,
-	StudioHero,
 	StudioProcess,
-} from "../components/home";
+} from "../components/sections/studio";
+import { StudioHero } from "../components/sections/studio-hero";
+import { ClosingCTA } from "../components/ui/cta";
 import { PAGES } from "../lib/pages";
 import { pageMeta } from "../lib/seo";
 
@@ -24,7 +23,6 @@ function App() {
 	return (
 		<>
 			<StudioHero />
-			<ProductShowcase />
 			<ClientLogos />
 			<FeaturedWork />
 			<Services />

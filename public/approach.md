@@ -1,6 +1,6 @@
 # Our Approach — NexaHubTech
 
-> How NexaHubTech works: we settle what should be built, and why, before any of it gets written — for company websites and for the software your members sign into.
+> How NexaHubTech works: we agree what should be built, and why, before any of it is written.
 
 Canonical page: https://nexahubtech.company/approach
 

@@ -1,7 +1,11 @@
+Read AGENTS.md first: it holds this codebase's conventions, patterns and design decisions.
+
 # shadcn instructions
 
-Use the latest version of Shadcn to install new components, like this command to add a button component:
+Use the latest version of shadcn to add components, with Bun (the project's package manager):
 
 ```bash
-pnpm dlx shadcn@latest add button
+bunx shadcn@latest add button
 ```
+
+components.json points shadcn at src/components/ui/, which also holds the site's own shared components. Check AGENTS.md's "Shared UI" table before adding one: the site may already have it.

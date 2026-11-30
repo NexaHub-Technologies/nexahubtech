@@ -2,7 +2,7 @@ import { defineConfig, devices } from "@playwright/test";
 
 /* End-to-end tests run against a production build, in a desktop and a phone
    viewport — most visitors arrive on a phone. Unit tests stay in vitest
-   (src/**\/*.test.ts); the specs here live in e2e/ so neither runner picks
+   (src/__tests__/); the specs here live in e2e/ so neither runner picks
    up the other's files. */
 /* E2E_PORT moves the site off :3000 when something else holds it */
 const port = Number(process.env.E2E_PORT ?? 3000);

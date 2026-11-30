@@ -1,8 +1,9 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { TrackIcon } from "../../components/course-icon";
-import { CourseCard } from "../../components/fees";
-import { Eyebrow } from "../../components/site";
+import { CourseCard } from "../../components/courses/course-card";
+import { TrackIcon } from "../../components/courses/course-icon";
+import { Eyebrow, PageHead } from "../../components/ui/headings";
+import { ViewLink } from "../../components/ui/links";
 import {
 	COURSE_COUNT_WORD_CAP,
 	coursesIn,
@@ -42,18 +43,15 @@ function CoursesIndex() {
 
 	return (
 		<>
-			<section className="wrap page-head">
-				<div className="max-w-[46rem]">
-					<span className="pill">NexaHubTech Academy</span>
-					<h1 className="h1 mt-3">
+			<PageHead
+				eyebrow="NexaHubTech Academy"
+				title={
+					<>
 						Find your <span className="hot-text">course</span>.
-					</h1>
-					<p className="lead mt-6 text-[1.1rem] max-w-[38rem]">
-						{COURSE_COUNT_WORD_CAP} courses, grouped by what you want to do.
-						Every one is taught live by an instructor, online or in person, and
-						you can start any day.
-					</p>
-				</div>
+					</>
+				}
+				intro={`${COURSE_COUNT_WORD_CAP} courses, grouped by what you want to do. Every one is taught live by an instructor, virtual or in-house, and you can start any day.`}
+			>
 				<fieldset className="track-filter mt-8">
 					<legend className="sr-only">Show courses in</legend>
 					<button
@@ -74,7 +72,7 @@ function CoursesIndex() {
 						</button>
 					))}
 				</fieldset>
-			</section>
+			</PageHead>
 
 			{shown.map((t) => (
 				<section key={t.id} id={t.id} className="wrap py-8 scroll-mt-28">
@@ -99,12 +97,12 @@ function CoursesIndex() {
 					<div className="card panel-learn p-8">
 						<h2 className="display text-[1.4rem]">Sitting WAEC or JAMB?</h2>
 						<p className="lead mt-2 text-[0.95rem]">
-							Short, practical CBT preparation on real exam-style software —
-							from a single walk-in mock to a full masterclass.
+							Short, practical CBT Training on real exam-style software — from a
+							single walk-in mock to a full masterclass.
 						</p>
-						<Link to="/cbt" className="view-link mt-5">
-							CBT prep <i aria-hidden="true">→</i>
-						</Link>
+						<ViewLink to="/cbt" className="mt-5">
+							CBT Training
+						</ViewLink>
 					</div>
 					<div className="card p-8">
 						<h2 className="display text-[1.4rem]">Not sure where to start?</h2>
@@ -112,9 +110,9 @@ function CoursesIndex() {
 							Tell us what you want to be able to do. We'll point you to the
 							right first course — honestly, even if it's the cheapest one.
 						</p>
-						<Link to="/contact" className="view-link mt-5">
-							Ask us <i aria-hidden="true">→</i>
-						</Link>
+						<ViewLink to="/contact" className="mt-5">
+							Ask us
+						</ViewLink>
 					</div>
 				</div>
 			</section>

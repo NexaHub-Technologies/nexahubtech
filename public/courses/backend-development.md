@@ -7,15 +7,15 @@ Canonical page: https://nexahubtech.company/courses/backend-development
 | | |
 |---|---|
 | Subject | Backend Development |
-| Fee — live online | ₦110,000, or 2 × ₦60,000 |
-| Fee — in person | ₦135,000, or 2 × ₦72,500 |
+| Fee — virtual | ₦110,000, or 2 × ₦60,000 |
+| Fee — in-house | ₦135,000, or 2 × ₦72,500 |
 | Duration | 8 Weeks |
-| Format | Taught live — online or in person. |
+| Format | Taught live — virtual or in-house. |
 | Level | Open to beginners; smoother with some programming |
 | Start | Any day |
-| Session times | Mon, Wed, Fri · 8:30 AM – 11:00 AM (in person); Tue, Thu · 2:00 PM – 4:00 PM (in person); Sat · 12:30 PM – 3:30 PM (in person); Mon, Wed, Fri · 7:00 PM – 9:00 PM (live online); Tue, Thu · 7:00 PM – 9:00 PM (live online) |
+| Session times | Mon, Wed, Fri · 8:30 AM – 11:00 AM (in-house); Tue, Thu · 2:00 PM – 4:00 PM (in-house); Sat · 12:30 PM – 3:30 PM (in-house); Mon, Wed, Fri · 7:00 PM – 9:00 PM (virtual); Tue, Thu · 7:00 PM – 9:00 PM (virtual) |
 
-You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.
+You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.
 
 ## The idea this course installs: A server is a function you can call over a wire
 
@@ -45,7 +45,7 @@ What you need to have:
 
 01. **How servers work** — Requests, responses, and the HTTP lifecycle — the foundation everything else sits on.
 02. **Node.js & Express** — Build your first API. Routes, middleware, and the patterns that make backends tick.
-03. **Databases & data modeling** — Store, query, and relate data. SQL or NoSQL — understanding the tradeoffs.
+03. **Databases & data modelling** — Store, query, and relate data. SQL or NoSQL — understanding the tradeoffs.
 04. **Authentication & security** — Sessions, tokens, and the basics of keeping users and data safe.
 05. **Deploying your API** — Ship it. Get your backend running in the real world, not just on your machine.
 

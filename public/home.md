@@ -1,6 +1,6 @@
 # NexaHubTech
 
-> NexaHubTech designs, builds and maintains production software for businesses and founders — scoped carefully, built properly, and supported long after launch. Based in Abuja, Nigeria.
+> NexaHubTech designs, builds and maintains software for businesses and founders, from Abuja, Nigeria.
 
 Canonical page: https://nexahubtech.company/
 
@@ -17,7 +17,7 @@ How a project runs: [Our Approach](https://nexahubtech.company/approach.md). To 
 
 ## NexaHubTech Academy
 
-NexaHubTech Academy is the training arm of NexaHubTech, alongside its software studio. It teaches software development, data, office productivity and video in live, instructor-led courses — online or in person, starting any day. It has its own pages: [NexaHubTech Academy](https://nexahubtech.company/academy.md).
+Through NexaHubTech Academy, we teach software development, data, office productivity, and video in live, instructor-led courses — virtual or in-house, starting any day. The Academy has its own pages: [NexaHubTech Academy](https://nexahubtech.company/academy.md).
 
 ## Contact
 
