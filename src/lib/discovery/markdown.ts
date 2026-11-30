@@ -46,6 +46,13 @@ import {
 	priceLabel,
 	TRACKS,
 } from "../courses";
+import {
+	LEGAL_UPDATED,
+	type LegalSection,
+	legalDate,
+	PRIVACY,
+	TERMS,
+} from "../legal";
 import { ARM_NAME, modeForPath } from "../mode";
 import {
 	coursePage,
@@ -413,6 +420,22 @@ function contact(): string {
 The centre at ${CBT_DETAILS.location} is open ${CBT_DETAILS.hours}.`;
 }
 
+/* the legal text is already written in markdown; only its site-relative links
+   need an origin, so they still work in a file fetched on its own */
+function legal(page: Page, sections: LegalSection[]): string {
+	const absolute = (text: string) =>
+		text.replace(
+			/\]\((\/[^)]*|#[^)]*)\)/g,
+			(_, href: string) =>
+				`](${abs(href.startsWith("#") ? `${page.path}${href}` : href)})`,
+		);
+	const block = (b: LegalSection["blocks"][number]) =>
+		"p" in b ? absolute(b.p) : bullets(b.ul.map(absolute));
+	return `Last updated: ${legalDate(LEGAL_UPDATED)}
+
+${sections.map((s) => `## ${s.t}\n\n${s.blocks.map(block).join("\n\n")}`).join("\n\n")}`;
+}
+
 function body(page: Page): string {
 	const c = COURSES.find((x) => coursePage(x).path === page.path);
 	if (c) return courseDetail(c);
@@ -431,6 +454,8 @@ function body(page: Page): string {
 		[PAGES.approach.path]: approach,
 		[PAGES.about.path]: about,
 		[PAGES.contact.path]: contact,
+		[PAGES.privacy.path]: () => legal(PAGES.privacy, PRIVACY),
+		[PAGES.terms.path]: () => legal(PAGES.terms, TERMS),
 	};
 	const render = bodies[page.path];
 	if (!render) throw new Error(`no markdown body for ${page.path}`);
@@ -471,7 +496,7 @@ const school = [
 	PAGES.enrol,
 ];
 const studio = [PAGES.services, PAGES.approach];
-const company = [PAGES.about, PAGES.contact];
+const company = [PAGES.about, PAGES.contact, PAGES.privacy, PAGES.terms];
 
 const entry = (page: Page, note = page.description) =>
 	`- ${mdLink(page)}: ${note}`;

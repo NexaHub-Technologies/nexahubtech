@@ -232,6 +232,34 @@ export const PAGES = {
 		},
 		kind: "ContactPage",
 	},
+	privacy: {
+		path: "/privacy",
+		name: "Privacy Policy",
+		title: "Privacy Policy — NexaHubTech",
+		description:
+			"What personal data NexaHubTech collects, why, who we share it with, and your rights under the NDPA.",
+		image: "/og/privacy.jpg",
+		card: {
+			eyebrow: "Legal",
+			headline: "Privacy Policy",
+			sub: "What we collect · why · your rights",
+		},
+		kind: "WebPage",
+	},
+	terms: {
+		path: "/terms",
+		name: "Terms of Service",
+		title: "Terms of Service — NexaHubTech",
+		description:
+			"The terms for applying to NexaHubTech Academy, taking live classes and using the student portal.",
+		image: "/og/terms.jpg",
+		card: {
+			eyebrow: "Legal",
+			headline: "Terms of Service",
+			sub: "Enrolment · fees · classes · your account",
+		},
+		kind: "WebPage",
+	},
 	work: {
 		path: "/work",
 		name: "Our Work",
@@ -301,6 +329,8 @@ export const INDEXABLE_PAGES: Page[] = [
 	],
 	...COURSES.map(coursePage),
 	...SERVICES.map(servicePage),
+	PAGES.privacy,
+	PAGES.terms,
 ];
 
 export function findPage(path: string): Page | undefined {

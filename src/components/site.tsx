@@ -350,6 +350,15 @@ export function Footer() {
 					</div>
 					<p className="text-[0.85rem] text-mute">© 2026 NexaHubTech</p>
 					<p className="text-[0.78rem] text-mute">RC {CONTACT.rc}</p>
+					<p className="text-[0.78rem] text-mute">
+						<Link to="/privacy" className="hover:underline">
+							Privacy Policy
+						</Link>{" "}
+						·{" "}
+						<Link to="/terms" className="hover:underline">
+							Terms of Service
+						</Link>
+					</p>
 					<Link
 						to={mode === "build" ? ARM_HOME.learn : ARM_HOME.build}
 						className="cross-link"

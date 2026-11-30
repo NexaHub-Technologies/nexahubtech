@@ -51,6 +51,8 @@ NexaHubTech Academy is the training arm of NexaHubTech, alongside its software s
 
 - [About](https://nexahubtech.company/about.md): NexaHubTech is a Nigeria-based software company with two arms: a software studio that builds for businesses, and NexaHubTech Academy, which teaches the skills the studio practises — in live courses, online or in person.
 - [Contact](https://nexahubtech.company/contact.md): Get in touch with NexaHubTech — start a software project with the studio, or ask NexaHubTech Academy about a course.
+- [Privacy Policy](https://nexahubtech.company/privacy.md): What personal data NexaHubTech collects, why, who we share it with, and your rights under the NDPA.
+- [Terms of Service](https://nexahubtech.company/terms.md): The terms for applying to NexaHubTech Academy, taking live classes and using the student portal.
 
 ## Optional
 
