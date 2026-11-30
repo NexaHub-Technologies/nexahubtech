@@ -49,6 +49,8 @@ Through NexaHubTech Academy, we teach software development, data, office product
 
 - [About](https://nexahubtech.company/about.md): A software studio and NexaHubTech Academy, in Kubwa, Abuja. Meet the team and see how we work.
 - [Contact](https://nexahubtech.company/contact.md): Start a software project with the studio, or ask NexaHubTech Academy about a course.
+- [Privacy Policy](https://nexahubtech.company/privacy.md): What personal data NexaHubTech collects, why, who we share it with, and your rights under the NDPA.
+- [Terms of Service](https://nexahubtech.company/terms.md): The terms for applying to NexaHubTech Academy, taking live classes and using the student portal.
 
 ## Optional
 

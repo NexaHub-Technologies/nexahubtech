@@ -19,7 +19,8 @@ There is no switch between the two arms. The Academy is a *section* of the site.
 Which routes belong to it is decided in one place, `ACADEMY_ROUTES` in
 `src/lib/site.ts`. Pages inside it get the Academy's second nav row, its doodle
 pattern behind the opening section, its name in titles and share cards, and
-"Enrol" as the header's action. `/about` and `/contact` serve both arms.
+"Enrol" as the header's action. `/about`, `/contact`, `/privacy` and `/terms`
+serve both arms.
 
 How the company describes itself (`DEFINITION`, `ONE_LINER`, summaries, thesis)
 lives once, in `src/lib/company.ts`. Where `nexahubtech-website-brief.md`
@@ -59,6 +60,7 @@ src/components/
   courses/         CourseIcon/TrackIcon, CourseCard, fees.tsx (PriceBox, FeeLines), CourseSummary, SessionTimes
   forms/           fields.tsx, form-status.tsx, ContactForm, EnrolForm
   cbt/, about/     pieces used by a single page
+  legal/           LegalDocument: the layout /privacy and /terms share
 src/hooks/         usePathname, useMenuLock, useMarkGlow/useOpeningGlow, useDelivery
 src/lib/           content and logic, no React. Server-only files end in .server.ts
 src/__tests__/     Vitest, mirroring src/ (lib/…). Setup in src/__tests__/setup.ts
@@ -184,6 +186,17 @@ string comparisons.
 For this audience WhatsApp is often preferred over email. Pre-filled chats use
 `whatsappLink(text)` from `lib/contact.ts`. Contact details and socials are only
 ever read from `CONTACT` and `SOCIALS` there.
+
+### The legal pages are data, and Google reads them
+
+`/privacy` and `/terms` are the links on the Google OAuth consent screen of the
+"NexaHubTech Classes" app, so they must stay public, server-rendered and
+indexable. Their words live in `lib/legal.ts` (sections of paragraphs and
+lists, with inline `[link](href)`, `**bold**` and `` `code` ``), rendered by
+`LegalDocument` and printed as markdown mirrors. `legal.test.ts` pins Google's
+Limited Use sentence word for word and checks every link. Every statement must
+describe what the website, the staff console or the student portal actually
+does: change the practice first, then the policy, and move `LEGAL_UPDATED`.
 
 ### Redirects keep old addresses alive
 

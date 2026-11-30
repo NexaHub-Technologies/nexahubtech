@@ -21,7 +21,9 @@ import { Route as EnrolRouteImport } from './routes/enrol'
 import { Route as FeesRouteImport } from './routes/fees'
 import { Route as ForBusinessRouteImport } from './routes/for-business'
 import { Route as PricingRouteImport } from './routes/pricing'
+import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as TeachingRouteImport } from './routes/teaching'
+import { Route as TermsRouteImport } from './routes/terms'
 import { Route as TimetableRouteImport } from './routes/timetable'
 import { Route as WorkRouteImport } from './routes/work'
 import { Route as AcademyAboutRouteImport } from './routes/academy_.about'
@@ -90,9 +92,19 @@ const PricingRoute = PricingRouteImport.update({
   path: '/pricing',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TeachingRoute = TeachingRouteImport.update({
   id: '/teaching',
   path: '/teaching',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TimetableRoute = TimetableRouteImport.update({
@@ -144,7 +156,9 @@ export interface FileRoutesByFullPath {
   '/fees': typeof FeesRoute
   '/for-business': typeof ForBusinessRoute
   '/pricing': typeof PricingRoute
+  '/privacy': typeof PrivacyRoute
   '/teaching': typeof TeachingRoute
+  '/terms': typeof TermsRoute
   '/timetable': typeof TimetableRoute
   '/work': typeof WorkRoute
   '/academy/about': typeof AcademyAboutRoute
@@ -166,7 +180,9 @@ export interface FileRoutesByTo {
   '/fees': typeof FeesRoute
   '/for-business': typeof ForBusinessRoute
   '/pricing': typeof PricingRoute
+  '/privacy': typeof PrivacyRoute
   '/teaching': typeof TeachingRoute
+  '/terms': typeof TermsRoute
   '/timetable': typeof TimetableRoute
   '/work': typeof WorkRoute
   '/academy/about': typeof AcademyAboutRoute
@@ -189,7 +205,9 @@ export interface FileRoutesById {
   '/fees': typeof FeesRoute
   '/for-business': typeof ForBusinessRoute
   '/pricing': typeof PricingRoute
+  '/privacy': typeof PrivacyRoute
   '/teaching': typeof TeachingRoute
+  '/terms': typeof TermsRoute
   '/timetable': typeof TimetableRoute
   '/work': typeof WorkRoute
   '/academy_/about': typeof AcademyAboutRoute
@@ -213,7 +231,9 @@ export interface FileRouteTypes {
     | '/fees'
     | '/for-business'
     | '/pricing'
+    | '/privacy'
     | '/teaching'
+    | '/terms'
     | '/timetable'
     | '/work'
     | '/academy/about'
@@ -235,7 +255,9 @@ export interface FileRouteTypes {
     | '/fees'
     | '/for-business'
     | '/pricing'
+    | '/privacy'
     | '/teaching'
+    | '/terms'
     | '/timetable'
     | '/work'
     | '/academy/about'
@@ -257,7 +279,9 @@ export interface FileRouteTypes {
     | '/fees'
     | '/for-business'
     | '/pricing'
+    | '/privacy'
     | '/teaching'
+    | '/terms'
     | '/timetable'
     | '/work'
     | '/academy_/about'
@@ -280,7 +304,9 @@ export interface RootRouteChildren {
   FeesRoute: typeof FeesRoute
   ForBusinessRoute: typeof ForBusinessRoute
   PricingRoute: typeof PricingRoute
+  PrivacyRoute: typeof PrivacyRoute
   TeachingRoute: typeof TeachingRoute
+  TermsRoute: typeof TermsRoute
   TimetableRoute: typeof TimetableRoute
   WorkRoute: typeof WorkRoute
   AcademyAboutRoute: typeof AcademyAboutRoute
@@ -376,11 +402,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PricingRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/teaching': {
       id: '/teaching'
       path: '/teaching'
       fullPath: '/teaching'
       preLoaderRoute: typeof TeachingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/timetable': {
@@ -448,7 +488,9 @@ const rootRouteChildren: RootRouteChildren = {
   FeesRoute: FeesRoute,
   ForBusinessRoute: ForBusinessRoute,
   PricingRoute: PricingRoute,
+  PrivacyRoute: PrivacyRoute,
   TeachingRoute: TeachingRoute,
+  TermsRoute: TermsRoute,
   TimetableRoute: TimetableRoute,
   WorkRoute: WorkRoute,
   AcademyAboutRoute: AcademyAboutRoute,

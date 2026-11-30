@@ -60,7 +60,16 @@ export function Footer() {
 				))}
 			</div>
 			<div className="wrap py-6 border-t border-[var(--line)] flex flex-col sm:flex-row gap-2 justify-between text-[0.82rem] text-mute">
-				<span>© 2026 NexaHubTech Limited · RC {CONTACT.rc}</span>
+				<span>
+					© 2026 NexaHubTech Limited · RC {CONTACT.rc} ·{" "}
+					<Link to="/privacy" className="hover:underline">
+						Privacy Policy
+					</Link>{" "}
+					·{" "}
+					<Link to="/terms" className="hover:underline">
+						Terms of Service
+					</Link>
+				</span>
 				<span>
 					We Build: {TAGLINE.build} · We Teach: {TAGLINE.learn}
 				</span>
