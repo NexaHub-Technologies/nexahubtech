@@ -13,10 +13,7 @@
     <loc>https://nexahubtech.company/cbt</loc>
   </url>
   <url>
-    <loc>https://nexahubtech.company/academy/about</loc>
-  </url>
-  <url>
-    <loc>https://nexahubtech.company/fees</loc>
+    <loc>https://nexahubtech.company/pricing</loc>
   </url>
   <url>
     <loc>https://nexahubtech.company/for-business</loc>
@@ -40,13 +37,10 @@
     <loc>https://nexahubtech.company/courses/computer-essentials</loc>
   </url>
   <url>
-    <loc>https://nexahubtech.company/courses/pc-basics</loc>
-  </url>
-  <url>
     <loc>https://nexahubtech.company/courses/office-essentials</loc>
   </url>
   <url>
-    <loc>https://nexahubtech.company/courses/microsoft-office</loc>
+    <loc>https://nexahubtech.company/courses/ai-for-office-use</loc>
   </url>
   <url>
     <loc>https://nexahubtech.company/courses/python-programming</loc>

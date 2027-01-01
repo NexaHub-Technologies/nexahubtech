@@ -1,4 +1,4 @@
-import { CBT_FROM_PRICE } from "./cbt";
+import { CBT_FROM_PRICE, isCbtSlug } from "./cbt";
 import { CONTACT } from "./contact";
 import { feeSummary, getCourseBySlug } from "./courses";
 
@@ -18,9 +18,9 @@ export const EMPLOYMENT = [
 	"Unemployed",
 ] as const;
 export const TRAINING_MODES = [
-	"Online training",
-	"In-home training",
-	"Hybrid — online and in-home",
+	"In-house",
+	"Virtual",
+	"Hybrid (both in-house and virtual)",
 ] as const;
 export const REFERRALS = [
 	"Social media",
@@ -56,6 +56,48 @@ export interface Enrolment {
 	updates: boolean;
 }
 
+/* the form while it is being filled in: a choice not yet made is "" */
+export type EnrolmentDraft = {
+	[K in keyof Enrolment]: Enrolment[K] extends string
+		? Enrolment[K] | ""
+		: Enrolment[K];
+};
+
+export const EMPTY_ENROLMENT: EnrolmentDraft = {
+	course: "",
+	fullName: "",
+	email: "",
+	phone: "",
+	gender: "",
+	employment: "",
+	mode: "",
+	experience: "",
+	experienceDetail: "",
+	laptop: "",
+	heardFrom: "",
+	commit: "",
+	comments: "",
+	accurate: false,
+	updates: false,
+};
+
+/* The pill choices are radios in a fieldset, which the browser won't enforce
+   as a group, so required-ness is checked here. Returns the message for the
+   first unanswered question, or null once the draft is complete — at which
+   point it is an Enrolment. The text fields and the agreement box are left to
+   the browser's own `required`. */
+export function missingAnswer(d: EnrolmentDraft): string | null {
+	if (!d.course) return "Choose the course you're applying for.";
+	if (!d.gender) return "Choose a gender option.";
+	if (!d.employment) return "Choose your employment status.";
+	if (!d.mode) return "Choose a training mode.";
+	if (!d.experience) return "Tell us whether you have prior tech experience.";
+	if (!d.laptop) return "Tell us whether you have a suitable laptop.";
+	if (!d.heardFrom) return "Tell us how you heard about us.";
+	if (!d.commit) return "Tell us whether you can give the hours a week.";
+	return null;
+}
+
 export function isOneOf<T extends readonly string[]>(
 	list: T,
 	v: unknown,
@@ -89,7 +131,7 @@ export interface EmailDocument {
 }
 
 export function courseLabel(slug: string): string {
-	if (slug === "cbt" || slug === "cbt-training") {
+	if (isCbtSlug(slug)) {
 		return "CBT Training (WAEC & JAMB)";
 	}
 	const course = getCourseBySlug(slug);
@@ -98,7 +140,7 @@ export function courseLabel(slug: string): string {
 }
 
 export function enrolmentDocument(e: Enrolment): EmailDocument {
-	const isCbt = e.course === "cbt" || e.course === "cbt-training";
+	const isCbt = isCbtSlug(e.course);
 	const course = getCourseBySlug(e.course);
 	/* every way the course is sold, with instalments — staff confirm which one
 	   when they agree the start date */
@@ -108,10 +150,8 @@ export function enrolmentDocument(e: Enrolment): EmailDocument {
 			? `From ${CBT_FROM_PRICE}`
 			: "—";
 	const courseDuration =
-		course?.duration ?? (isCbt ? "1 session – 4 weeks" : "—");
-	const courseName = isCbt
-		? "CBT Training (WAEC & JAMB)"
-		: (course?.t ?? e.course);
+		course?.duration ?? (isCbt ? "1 session – 4 Weeks" : "—");
+	const courseName = isCbt ? "CBT Training" : (course?.t ?? e.course);
 
 	const background: DocField[] = [
 		{ label: "Prior tech experience", value: e.experience },

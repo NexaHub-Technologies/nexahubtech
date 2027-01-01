@@ -20,7 +20,7 @@ By applying for a course or using the student portal, you agree to these terms. 
 
 ## Fees and payment
 
-- Each course's fee is shown on its course page and on our [Pricing](https://nexahubtech.company/fees) page, in Nigerian naira, and covers the whole course. Online and in-person places are priced differently.
+- Each course's fee is shown on its course page and on our [Pricing](https://nexahubtech.company/pricing) page, in Nigerian naira, and covers the whole course. Virtual and in-house places are priced differently.
 - You pay the fee in full before your first session, or in the equal instalments shown on the course page, which cost a little more in total. We agree your payment plan with you when you enrol.
 - We send you an invoice for each amount due.
 - If an instalment is not paid when it is due, we may pause your access to classes and to the student portal until it is paid.

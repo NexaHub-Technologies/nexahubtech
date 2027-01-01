@@ -12,7 +12,7 @@ Build the engine behind applications — APIs, databases, and server-side logic.
 
 | | |
 |---|---|
-| **Format** | Taught live — online or in person · start any time |
+| **Format** | Taught live — virtual or in-house · start any time |
 
 ## Before you start
 
@@ -28,7 +28,7 @@ a week outside sessions.
 | Week | Module | Focus |
 |---|---|---|
 | 1–2 | 01–02 | How servers work · Node.js & Express |
-| 3–4 | 03 | Databases & data modeling |
+| 3–4 | 03 | Databases & data modelling |
 | 5–6 | 04 | Authentication & security |
 | 7–8 | 05 | Deploying your API |
 
@@ -261,7 +261,7 @@ accurate account of the deliberate break.
 
 ---
 
-## Module 03 — Databases & data modeling
+## Module 03 — Databases & data modelling
 *Weeks 3–4*
 
 Store, query, and relate data. SQL or NoSQL — understanding the tradeoffs.

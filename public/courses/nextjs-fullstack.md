@@ -7,15 +7,15 @@ Canonical page: https://nexahubtech.company/courses/nextjs-fullstack
 | | |
 |---|---|
 | Subject | Fullstack React |
-| Fee — live online | ₦160,000, or 2 × ₦87,500 |
-| Fee — in person | ₦195,000, or 2 × ₦105,000 |
+| Fee — virtual | ₦160,000, or 2 × ₦87,500 |
+| Fee — in-house | ₦195,000, or 2 × ₦105,000 |
 | Duration | 10 Weeks |
-| Format | Taught live — online or in person. |
+| Format | Taught live — virtual or in-house. |
 | Level | Assumes you already write React |
 | Start | Any day |
-| Session times | Mon, Wed, Fri · 8:30 AM – 11:00 AM (in person); Tue, Thu · 2:00 PM – 4:00 PM (in person); Sat · 12:30 PM – 3:30 PM (in person); Mon, Wed, Fri · 7:00 PM – 9:00 PM (live online); Tue, Thu · 7:00 PM – 9:00 PM (live online) |
+| Session times | Mon, Wed, Fri · 8:30 AM – 11:00 AM (in-house); Tue, Thu · 2:00 PM – 4:00 PM (in-house); Sat · 12:30 PM – 3:30 PM (in-house); Mon, Wed, Fri · 7:00 PM – 9:00 PM (virtual); Tue, Thu · 7:00 PM – 9:00 PM (virtual) |
 
-You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.
+You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.
 
 ## The idea this course installs: One codebase, two machines
 

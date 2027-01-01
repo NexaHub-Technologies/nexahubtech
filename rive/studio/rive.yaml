@@ -1,0 +1,7 @@
+name: studio
+logs:
+  file: build/rive.log
+  problems: build/problems.log
+push:
+  projectId: 523091
+  fileId: 2777034

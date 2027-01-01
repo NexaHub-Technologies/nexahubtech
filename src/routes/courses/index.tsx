@@ -1,7 +1,9 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { CourseCard } from "../../components/fees";
-import { Eyebrow, useReveal } from "../../components/site";
+import { CourseCard } from "../../components/courses/course-card";
+import { TrackIcon } from "../../components/courses/course-icon";
+import { Eyebrow, PageHead } from "../../components/ui/headings";
+import { ViewLink } from "../../components/ui/links";
 import {
 	COURSE_COUNT_WORD_CAP,
 	coursesIn,
@@ -23,7 +25,6 @@ type Filter = Family | "all";
    starts — and the full price lives on the course page, one way at a time. */
 function CoursesIndex() {
 	const [filter, setFilter] = useState<Filter>("all");
-	useReveal();
 
 	/* /courses#video (from the Academy home and course pages) opens on that
 	   track. Read after mount, so the server render always shows every course. */
@@ -42,22 +43,16 @@ function CoursesIndex() {
 
 	return (
 		<>
-			<section className="wrap page-head">
-				<div className="max-w-[46rem]">
-					<span className="pill rise rise-1">
-						<span className="spark" />
-						NexaHubTech Academy
-					</span>
-					<h1 className="display rise rise-2 mt-6 text-[2.6rem] sm:text-[3.4rem]">
+			<PageHead
+				eyebrow="NexaHubTech Academy"
+				title={
+					<>
 						Find your <span className="hot-text">course</span>.
-					</h1>
-					<p className="lead rise rise-3 mt-6 text-[1.1rem] max-w-[38rem]">
-						{COURSE_COUNT_WORD_CAP} courses, grouped by what you want to do.
-						Every one is taught live by an instructor, online or in person, and
-						you can start any day.
-					</p>
-				</div>
-				<fieldset className="track-filter rise rise-4 mt-8">
+					</>
+				}
+				intro={`${COURSE_COUNT_WORD_CAP} courses, grouped by what you want to do. Every one is taught live by an instructor, virtual or in-house, and you can start any day.`}
+			>
+				<fieldset className="track-filter mt-8">
 					<legend className="sr-only">Show courses in</legend>
 					<button
 						type="button"
@@ -77,14 +72,17 @@ function CoursesIndex() {
 						</button>
 					))}
 				</fieldset>
-			</section>
+			</PageHead>
 
 			{shown.map((t) => (
 				<section key={t.id} id={t.id} className="wrap py-8 scroll-mt-28">
-					<div className="max-w-[42rem] mb-6">
-						<Eyebrow>{t.t}</Eyebrow>
-						<p className="lead mt-3">{t.d}</p>
-						<p className="text-[0.88rem] text-mute mt-1">For: {t.who}</p>
+					<div className="flex items-start gap-4 max-w-[46rem] mb-6">
+						<TrackIcon track={t.id} className="w-12 h-12 shrink-0" />
+						<div>
+							<Eyebrow>{t.t}</Eyebrow>
+							<p className="lead mt-1.5">{t.d}</p>
+							<p className="text-[0.88rem] text-mute mt-1">For: {t.who}</p>
+						</div>
 					</div>
 					<div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
 						{coursesIn(t.id).map((c) => (
@@ -96,25 +94,25 @@ function CoursesIndex() {
 
 			<section className="wrap py-14">
 				<div className="grid md:grid-cols-2 gap-5">
-					<div className="reveal card panel-learn p-8">
+					<div className="card panel-learn p-8">
 						<h2 className="display text-[1.4rem]">Sitting WAEC or JAMB?</h2>
 						<p className="lead mt-2 text-[0.95rem]">
-							Short, practical CBT preparation on real exam-style software —
-							from a single walk-in mock to a full masterclass.
+							Short, practical CBT Training on real exam-style software — from a
+							single walk-in mock to a full masterclass.
 						</p>
-						<Link to="/cbt" className="view-link mt-5">
-							CBT prep <i aria-hidden="true">→</i>
-						</Link>
+						<ViewLink to="/cbt" className="mt-5">
+							CBT Training
+						</ViewLink>
 					</div>
-					<div className="reveal card p-8">
+					<div className="card p-8">
 						<h2 className="display text-[1.4rem]">Not sure where to start?</h2>
 						<p className="lead mt-2 text-[0.95rem]">
 							Tell us what you want to be able to do. We'll point you to the
 							right first course — honestly, even if it's the cheapest one.
 						</p>
-						<Link to="/contact" className="view-link mt-5">
-							Ask us <i aria-hidden="true">→</i>
-						</Link>
+						<ViewLink to="/contact" className="mt-5">
+							Ask us
+						</ViewLink>
 					</div>
 				</div>
 			</section>

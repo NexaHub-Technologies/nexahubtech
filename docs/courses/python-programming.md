@@ -13,7 +13,7 @@ from scripts to AI.
 
 | | |
 |---|---|
-| **Format** | Taught live — online or in person · start any time |
+| **Format** | Taught live — virtual or in-house · start any time |
 
 ## Before you start
 
@@ -237,7 +237,7 @@ and objects — not "it changed because lists are weird".
 ## Module 02 — Functions & data structures
 *Week 2*
 
-Organize your code and your data. Lists, dictionaries, and clean function design.
+Organise your code and your data. Lists, dictionaries, and clean function design.
 
 **By the end you can**
 - Choose between a list, a dictionary, a set and a tuple for a given job.

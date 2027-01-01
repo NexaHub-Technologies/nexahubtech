@@ -1,10 +1,5 @@
 import { CBT_DETAILS } from "./cbt";
-import {
-	CENTRE_SEATS,
-	type Course,
-	type Delivery,
-	type Family,
-} from "./courses";
+import type { Course, Delivery, Family } from "./courses";
 
 /* The week, as the school actually runs it. There are no cohorts: a learner
    starts any day and joins one of these standing slots, and people at different
@@ -12,9 +7,9 @@ import {
    and model answers carry each person at their own pace, and the live time goes
    on explaining, reviewing and unsticking.
 
-   The centre has one room. Every in-person slot below is in it, so no two may
+   The centre has one room. Every in-house slot below is in it, so no two may
    overlap, and each family is one instructor, who cannot be in two slots at
-   once. timetable.test.ts holds both, and holds every in-person slot inside the
+   once. timetable.test.ts holds both, and holds every in-house slot inside the
    opening hours the site publishes. */
 
 export type Weekday = "Mon" | "Tue" | "Wed" | "Thu" | "Fri" | "Sat";
@@ -27,7 +22,7 @@ export const WEEKDAYS: readonly Weekday[] = [
 	"Sat",
 ];
 
-/* CBT practice is not a course, but it uses the same room and the same
+/* CBT Training is not a course, but it uses the same room and the same
    instructor as the digital-skills courses, so it sits on the same timetable */
 export type SlotFamily = Family | "cbt";
 
@@ -35,7 +30,7 @@ export const FAMILY_LABEL: Record<SlotFamily, string> = {
 	digital: "Computer & office skills",
 	development: "Development & data",
 	video: "Video",
-	cbt: "CBT exam practice",
+	cbt: "CBT Training",
 };
 
 /* who teaches each family. CBT shares the digital-skills instructor. */
@@ -58,7 +53,7 @@ export interface SessionSlot {
 }
 
 export const SLOTS: SessionSlot[] = [
-	/* ── in person, at the learning centre ── */
+	/* ── in-house, at the learning centre ── */
 	{
 		id: "development-mwf-morning",
 		family: "development",
@@ -137,7 +132,7 @@ export const SLOTS: SessionSlot[] = [
 		note: "Timed mock exams",
 	},
 
-	/* ── live online ── */
+	/* ── virtual ── */
 	{
 		id: "digital-mw-evening",
 		family: "digital",
@@ -201,9 +196,7 @@ export function slotLabel(s: SessionSlot): string {
 }
 
 export function seatsLabel(s: SessionSlot): string {
-	return s.delivery === "inhouse"
-		? `In person · up to ${CENTRE_SEATS} per class`
-		: "Live online";
+	return s.delivery === "inhouse" ? "In-house" : "Virtual";
 }
 
 /* minutes since midnight, for overlap checks */

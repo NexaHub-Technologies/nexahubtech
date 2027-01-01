@@ -10,8 +10,9 @@ import { defineConfig } from "vitest/config";
 export default defineConfig({
 	test: {
 		environment: "node",
-		include: ["src/**/*.test.ts"],
-		setupFiles: ["./src/test-setup.ts"],
+		/* unit tests live in src/__tests__/, mirroring the tree they test */
+		include: ["src/__tests__/**/*.test.ts"],
+		setupFiles: ["./src/__tests__/setup.ts"],
 		environmentOptions: {
 			/* jsdom defaults the document to about:blank, which is an opaque origin —
 			   and it refuses both localStorage and real cookie behaviour there

@@ -1,7 +1,13 @@
 import { createFileRoute, Link, redirect } from "@tanstack/react-router";
-import { PriceBox } from "../../components/fees";
-import { SessionLoop } from "../../components/session-loop";
-import { CONTACT, Eyebrow, useReveal } from "../../components/site";
+import { CourseIcon } from "../../components/courses/course-icon";
+import { PriceBox } from "../../components/courses/fees";
+import { Figure } from "../../components/evidence/figure";
+import { CtaBanner } from "../../components/ui/cta";
+import { Eyebrow, SectionHead } from "../../components/ui/headings";
+import { ExternalLink } from "../../components/ui/links";
+import { CheckList, StepList } from "../../components/ui/lists";
+import { NotFound } from "../../components/ui/not-found";
+import { CONTACT } from "../../lib/contact";
 import {
 	deliveryPhrase,
 	getCourseBySlug,
@@ -14,8 +20,23 @@ import { pageMeta } from "../../lib/seo";
 
 export const Route = createFileRoute("/courses/$slug/")({
 	/* a paused course's old address lands on the catalogue, not a dead end.
-	   302, because the course is coming back. */
+	   302, because the course is coming back.
+	   Legacy merged slugs redirect 301 to their new consolidated courses. */
 	beforeLoad: ({ params }) => {
+		if (params.slug === "pc-basics") {
+			throw redirect({
+				to: "/courses/$slug",
+				params: { slug: "computer-essentials" },
+				statusCode: 301,
+			});
+		}
+		if (params.slug === "microsoft-office") {
+			throw redirect({
+				to: "/courses/$slug",
+				params: { slug: "office-essentials" },
+				statusCode: 301,
+			});
+		}
 		if (isPaused(params.slug))
 			throw redirect({ to: "/courses", statusCode: 302 });
 	},
@@ -42,19 +63,17 @@ export const Route = createFileRoute("/courses/$slug/")({
 function CourseDetail() {
 	const { slug } = Route.useParams();
 	const course = getCourseBySlug(slug);
-	useReveal();
 
 	if (!course) {
 		return (
-			<section className="wrap page-head">
-				<h1 className="display text-[2.6rem]">Course not found</h1>
-				<p className="lead mt-4">
-					The course you're looking for doesn't exist.
-				</p>
+			<NotFound
+				title="Course not found"
+				body="The course you're looking for doesn't exist."
+			>
 				<Link to="/courses" className="btn btn-primary mt-6">
 					View all courses
 				</Link>
-			</section>
+			</NotFound>
 		);
 	}
 
@@ -64,36 +83,40 @@ function CourseDetail() {
 	return (
 		<>
 			<section className="wrap page-head">
-				<div className="max-w-[46rem]">
-					<Link to="/courses" hash={course.family} className="pill rise rise-1">
-						<span className="spark" />
-						{track?.t ?? "Course"}
-						{course.d ? ` · ${course.d}` : ""}
-					</Link>
-					<h1 className="display rise rise-2 mt-6 text-[2.6rem] sm:text-[3.4rem]">
-						{course.t}
-					</h1>
-					<p className="lead rise rise-3 mt-6 text-[1.1rem] max-w-[38rem]">
-						{course.tagline}
-					</p>
-					<p className="rise rise-4 mt-6 text-mute font-semibold">
-						{course.duration} · {deliveryPhrase(course)} ·{" "}
-						{onRequest ? "opens on request" : "start any day"} ·{" "}
-						{priceLabel(course)}
-					</p>
+				<div className="flex flex-col-reverse md:flex-row md:items-start justify-between gap-6 relative">
+					<div className="max-w-[46rem]">
+						<Link to="/courses" hash={course.family} className="pill">
+							{track?.t ?? "Course"}
+							{course.d ? ` · ${course.d}` : ""}
+						</Link>
+						<h1 className="h1 mt-3">{course.t}</h1>
+						<p className="lead mt-6 text-[1.1rem] max-w-[38rem]">
+							{course.tagline}
+						</p>
+						<p className="mt-6 text-mute font-semibold">
+							{course.duration} · {deliveryPhrase(course)} ·{" "}
+							{onRequest ? "opens on request" : "start any day"} ·{" "}
+							{priceLabel(course)}
+						</p>
+					</div>
+
+					<CourseIcon
+						slug={course.slug}
+						className="w-16 h-16 md:w-28 md:h-28 shrink-0"
+					/>
 				</div>
 			</section>
 
 			{/* what you'll learn, with the price beside it. The timeline items
-			    animate on their own scroll timeline (styles.css), so they stay off
-			    .reveal — its transform would fight the timeline's. */}
+			    are a plain numbered list. */}
 			<section className="wrap py-10">
 				<div className="grid lg:grid-cols-[1.25fr_0.75fr] gap-10 lg:gap-14 items-start">
 					<div>
-						<Eyebrow>What you'll learn</Eyebrow>
-						<h2 className="shout shout-md mt-4">
-							{course.modules.length} modules, in order.
-						</h2>
+						<SectionHead
+							eyebrow="What you'll learn"
+							title={`${course.modules.length} modules, in order.`}
+							size="md"
+						/>
 						<p className="lead mt-4 max-w-[36rem]">
 							Each one establishes the idea before the syntax, so the next has
 							something solid to stand on.
@@ -128,39 +151,24 @@ function CourseDetail() {
 			{/* the honest check — so nobody signs up for a course they can't take
 			    part in */}
 			<section className="wrap py-14">
-				<div className="reveal card p-8 md:p-12">
-					<div className="max-w-[42rem]">
-						<Eyebrow variant="plain">Is it for me?</Eyebrow>
-						<h2 className="shout shout-md mt-4">
-							{course.requirements.level}.
-						</h2>
-					</div>
+				<div className="card p-8 md:p-12">
+					<SectionHead
+						eyebrow="Is it for me?"
+						title={`${course.requirements.level}.`}
+						size="md"
+					/>
 					<div className="grid md:grid-cols-2 gap-6 md:gap-10 mt-8">
 						<div>
 							<h3 className="display text-[1.15rem]">What you need to know</h3>
-							<div className="mt-3">
-								{course.requirements.know.map((r) => (
-									<div key={r} className="feat">
-										<span className="mk mk-learn" aria-hidden="true">
-											✓
-										</span>
-										<span>{r}</span>
-									</div>
-								))}
-							</div>
+							<CheckList items={course.requirements.know} className="mt-3" />
 						</div>
 						<div>
 							<h3 className="display text-[1.15rem]">What you need to have</h3>
-							<div className="mt-3">
-								{course.requirements.have.map((r) => (
-									<div key={r} className="feat">
-										<span className="mk mk-build" aria-hidden="true">
-											✓
-										</span>
-										<span>{r}</span>
-									</div>
-								))}
-							</div>
+							<CheckList
+								items={course.requirements.have}
+								tone="build"
+								className="mt-3"
+							/>
 						</div>
 					</div>
 					<p className="text-[0.88rem] text-mute mt-8 pt-6 border-t border-[var(--line-soft)]">
@@ -170,57 +178,67 @@ function CourseDetail() {
 				</div>
 			</section>
 
-			{/* how it is taught: the one idea the course hangs on, then the shape of
-			    every session — drawn as a loop, because it is one */}
+			{/* how it is taught: the one idea the course hangs on, then the parts of
+			    every session, in order */}
 			<section className="wrap py-14">
 				<div className="grid md:grid-cols-2 gap-6 items-stretch">
-					<div className="reveal card panel-learn p-8 md:p-10">
-						<Eyebrow>The idea at its heart</Eyebrow>
-						<h2 className="shout shout-md mt-4">{course.mentalModel.t}</h2>
-						<p className="lead mt-4">{course.mentalModel.d}</p>
+					<div className="card panel-learn p-8 md:p-10">
+						<SectionHead
+							eyebrow="The idea at its heart"
+							title={course.mentalModel.t}
+							intro={course.mentalModel.d}
+							size="md"
+						/>
 					</div>
-					<div className="reveal card p-8 md:p-10">
-						<Eyebrow variant="build">How it's taught</Eyebrow>
+					<div className="card p-8 md:p-10">
+						<Eyebrow>How it's taught</Eyebrow>
 						<h2 className="display text-[1.4rem] mt-4">{course.format.t}</h2>
 						<p className="lead mt-3 text-[0.95rem]">{course.format.d}</p>
-						<div className="mt-6">
-							<SessionLoop parts={course.session} />
-						</div>
+						<h3 className="kicker mt-6">The parts of a session</h3>
+						<StepList
+							steps={course.session}
+							size="sm"
+							label="The parts of a session"
+							className="mt-4"
+						/>
 					</div>
 				</div>
 			</section>
 
+			{/* what a learner made on it — from src/lib/evidence.ts */}
 			<section className="wrap py-14">
-				<div className="reveal card panel-learn p-8 md:p-10 flex flex-col md:flex-row gap-6 items-start md:items-center justify-between">
-					<div className="max-w-[36rem]">
-						<h2 className="display text-[1.6rem]">
-							{onRequest ? "Interested?" : "Ready to start?"}
-						</h2>
-						<p className="lead text-[0.97rem] mt-2">
-							{onRequest
-								? "Register your interest and we will be in touch as soon as it opens."
-								: "Enrol in a couple of minutes. We'll agree your start date and session with you."}
-						</p>
-					</div>
-					<div className="flex flex-wrap gap-3 shrink-0">
-						<Link
-							to="/enrol"
-							search={{ course: course.slug }}
-							className="btn btn-primary"
-						>
-							{onRequest ? "Register your interest" : "Enrol"}
-						</Link>
-						<a
-							href={CONTACT.whatsapp}
-							target="_blank"
-							rel="noreferrer"
-							className="btn btn-ghost"
-						>
-							Ask on WhatsApp
-						</a>
+				<div className="max-w-[52rem]">
+					<Eyebrow>Made on this course</Eyebrow>
+					<div className="mt-4">
+						<Figure
+							kind={course.family === "video" ? "photo" : "screenshot"}
+							alt={`A learner's project from ${course.t}`}
+							ratio="16 / 10"
+						/>
 					</div>
 				</div>
 			</section>
+
+			<CtaBanner
+				title={onRequest ? "Interested?" : "Ready to start?"}
+				lead={
+					onRequest
+						? "Register your interest and we will be in touch as soon as it opens."
+						: "Enrol in a couple of minutes. We'll agree your start date and session with you."
+				}
+				tone="learn"
+			>
+				<Link
+					to="/enrol"
+					search={{ course: course.slug }}
+					className="btn btn-primary"
+				>
+					{onRequest ? "Register your interest" : "Enrol"}
+				</Link>
+				<ExternalLink href={CONTACT.whatsapp} className="btn btn-ghost">
+					Ask on WhatsApp
+				</ExternalLink>
+			</CtaBanner>
 		</>
 	);
 }

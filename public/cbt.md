@@ -1,11 +1,11 @@
 # WAEC & JAMB CBT Training — NexaHubTech Academy
 
-> Get comfortable with the computer-based exam before the day. CBT practice for JAMB and WAEC candidates at NexaHubTech Academy, Phase 2, F01 Building Materials Market, Kubwa: keyboard shortcuts, pacing, past questions and timed mock exams.
+> WAEC and JAMB CBT Training in Kubwa, Abuja: timed mock exams and past questions before the real day.
 
 Canonical page: https://nexahubtech.company/cbt
 
 - Exams covered: JAMB UTME, WAEC CB-WASSCE
-- Where: Phase 2, F01 Building Materials Market, Kubwa, FCT-Abuja, Nigeria — taught in person, on the centre's desktop computers
+- Where: Phase 2, F01 Building Materials Market, Kubwa, FCT-Abuja, Nigeria — taught in-house, on the centre's desktop computers
 - Hours: Monday – Saturday, 8:00 AM – 6:00 PM
 
 ## What you practise
@@ -19,7 +19,7 @@ Canonical page: https://nexahubtech.company/cbt
 
 ### Full Training — ₦25,000 (Most popular)
 
-4 weeks · Mon – Fri. Ideal for: candidates who want to be fully ready.
+4 Weeks · Mon – Fri. Ideal for: candidates who want to be fully ready.
 
 - 2 hours of guided practice each day
 - Keyboard shortcuts and on-screen calculator
@@ -28,7 +28,7 @@ Canonical page: https://nexahubtech.company/cbt
 
 ### Crash Course — ₦15,000
 
-2 weeks · Mon – Fri. Ideal for: candidates whose exam is close.
+2 Weeks · Mon – Fri. Ideal for: candidates whose exam is close.
 
 - Daily timed practice
 - Speed drills on the keyboard and calculator
@@ -36,7 +36,7 @@ Canonical page: https://nexahubtech.company/cbt
 
 ### School & Group Training — ₦20,000 (For schools)
 
-4 weeks · Mon – Fri · per candidate, groups of 10 or more. Ideal for: schools, tutorial centres and study groups of 10 or more.
+4 Weeks · Mon – Fri · per candidate, groups of 10 or more. Ideal for: schools, tutorial centres and study groups of 10 or more.
 
 - The Full Training, for every candidate in the group
 - Morning or weekend sessions set aside for the group

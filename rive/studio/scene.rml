@@ -1,0 +1,775 @@
+<Rive version="1" kind="fragment">
+    <FontAsset file="assets/hanken-grotesk-latin-400-normal.ttf" name="HankenRegular" id="0:100"/>
+    <FontAsset file="assets/hanken-grotesk-latin-600-normal.ttf" name="HankenSemiBold" id="0:101"/>
+    <FontAsset file="assets/hanken-grotesk-latin-800-normal.ttf" name="HankenExtraBold" id="0:102"/>
+
+    <Artboard defaultStateMachineId="0:7" styleId="0:5" width="1280" height="720" name="NexaHubTech Studio" id="0:2">
+        <LayoutComponentStyle name="Artboard Style" id="0:5"/>
+
+        <!-- ============================================================
+             PERSISTENT TOP BAR & PROGRESS INDICATOR (always on top)
+             ============================================================ -->
+        <Node x="0" y="0" opacity="1" name="TopChrome" id="0:20">
+            <!-- Small corner brand mark -->
+            <Shape x="68" y="48" scaleX="0.022" scaleY="0.022" name="TopLogo" id="0:21">
+                <PointsPath isClosed="true" name="P1" id="0:253">
+                    <StraightVertex x="-628.4" y="-628.4" id="0:254"/>
+                    <StraightVertex x="-242.8" y="-628.4" id="0:255"/>
+                    <StraightVertex x="-242.8" y="-528.4" id="0:256"/>
+                    <StraightVertex x="-528.4" y="-528.4" id="0:257"/>
+                    <StraightVertex x="-528.4" y="-50" id="0:258"/>
+                    <StraightVertex x="-628.4" y="-50" id="0:259"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P2" id="0:260">
+                    <StraightVertex x="-142.8" y="528.4" id="0:261"/>
+                    <StraightVertex x="142.8" y="528.4" id="0:262"/>
+                    <StraightVertex x="142.8" y="628.4" id="0:263"/>
+                    <StraightVertex x="-142.8" y="628.4" id="0:264"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P3" id="0:265">
+                    <StraightVertex x="628.4" y="624.8" id="0:266"/>
+                    <StraightVertex x="242.8" y="624.8" id="0:267"/>
+                    <StraightVertex x="242.8" y="524.8" id="0:268"/>
+                    <StraightVertex x="528.4" y="524.8" id="0:269"/>
+                    <StraightVertex x="528.4" y="46.4" id="0:270"/>
+                    <StraightVertex x="628.4" y="46.4" id="0:271"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P4" id="0:272">
+                    <StraightVertex x="-435.6" y="-435.6" id="0:273"/>
+                    <StraightVertex x="435.6" y="-435.6" id="0:274"/>
+                    <StraightVertex x="435.6" y="435.6" id="0:275"/>
+                    <StraightVertex x="-435.6" y="435.6" id="0:276"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P5" id="0:277">
+                    <StraightVertex x="628.4" y="-624.8" id="0:278"/>
+                    <StraightVertex x="628.4" y="-46.4" id="0:279"/>
+                    <StraightVertex x="528.4" y="-46.4" id="0:280"/>
+                    <StraightVertex x="528.4" y="-524.8" id="0:281"/>
+                    <StraightVertex x="242.8" y="-524.8" id="0:282"/>
+                    <StraightVertex x="242.8" y="-624.8" id="0:283"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P6" id="0:284">
+                    <StraightVertex x="-142.8" y="-628.4" id="0:285"/>
+                    <StraightVertex x="142.8" y="-628.4" id="0:286"/>
+                    <StraightVertex x="142.8" y="-528.4" id="0:287"/>
+                    <StraightVertex x="-142.8" y="-528.4" id="0:288"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P7" id="0:289">
+                    <StraightVertex x="-528.4" y="50" id="0:290"/>
+                    <StraightVertex x="-528.4" y="528.4" id="0:291"/>
+                    <StraightVertex x="-242.8" y="528.4" id="0:292"/>
+                    <StraightVertex x="-242.8" y="628.4" id="0:293"/>
+                    <StraightVertex x="-628.4" y="628.4" id="0:294"/>
+                    <StraightVertex x="-628.4" y="50" id="0:295"/>
+                </PointsPath>
+                <Fill fillRule="1" name="Fill" id="0:296">
+                    <SolidColor colorValue="FFFFFFFF" name="Color" id="0:297"/>
+                </Fill>
+            </Shape>
+
+            <Text x="96" y="48" sizingValue="autoWidth" originX="0" originY="0.5" name="TopBrand" id="0:22">
+                <TextStylePaint fontSize="18" fontAssetId="0:102" letterSpacing="0.5" name="S1" id="0:23">
+                    <Fill name="F" id="0:298"><SolidColor colorValue="FFFFFFFF" name="C" id="0:299"/></Fill>
+                </TextStylePaint>
+                <TextStylePaint fontSize="18" fontAssetId="0:100" letterSpacing="0.5" name="S2" id="0:24">
+                    <Fill name="F" id="0:300"><SolidColor colorValue="FFF06BA8" name="C" id="0:301"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:23" text="NexaHubTech" name="R1" id="0:302"/>
+                <TextValueRun styleId="0:24" text="  ·  Studio" name="R2" id="0:303"/>
+            </Text>
+
+            <!-- Top-right live badge -->
+            <Shape x="1136" y="48" name="TopBadgeBg" id="0:25">
+                <Rectangle width="188" height="34" cornerRadiusTL="17" originX="0.5" originY="0.5" name="R" id="0:304"/>
+                <Fill name="F" id="0:305"><SolidColor colorValue="1FFFFFFF" name="C" id="0:306"/></Fill>
+                <Stroke thickness="1" name="S" id="0:307"><SolidColor colorValue="33FFFFFF" name="C" id="0:308"/></Stroke>
+            </Shape>
+            <Shape x="1060" y="48" name="TopBadgeDot" id="0:26">
+                <Ellipse width="8" height="8" originX="0.5" originY="0.5" name="E" id="0:309"/>
+                <Fill name="F" id="0:310"><SolidColor colorValue="FFF06BA8" name="C" id="0:311"/></Fill>
+            </Shape>
+            <Text x="1146" y="48" sizingValue="autoWidth" originX="0.5" originY="0.5" name="TopBadgeText" id="0:27">
+                <TextStylePaint fontSize="12" fontAssetId="0:101" letterSpacing="1.2" name="S" id="0:28">
+                    <Fill name="F" id="0:312"><SolidColor colorValue="FFE6D9F0" name="C" id="0:313"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:28" text="SOFTWARE STUDIO" name="R" id="0:314"/>
+            </Text>
+
+            <!-- Bottom progress bar -->
+            <Shape x="640" y="706" name="ProgressBar" id="0:29">
+                <PointsPath isClosed="false" name="P" id="0:315">
+                    <StraightVertex x="-580" y="0" id="0:316"/>
+                    <StraightVertex x="580" y="0" id="0:317"/>
+                </PointsPath>
+                <Stroke thickness="3" cap="round" name="S" id="0:318">
+                    <SolidColor colorValue="FFF06BA8" name="C" id="0:319"/>
+                    <TrimPath start="0" end="0" offset="0" modeValue="sequential" name="Trim" id="0:30"/>
+                </Stroke>
+            </Shape>
+            <Shape x="640" y="706" name="ProgressTrack" id="0:31">
+                <PointsPath isClosed="false" name="P" id="0:320">
+                    <StraightVertex x="-580" y="0" id="0:321"/>
+                    <StraightVertex x="580" y="0" id="0:322"/>
+                </PointsPath>
+                <Stroke thickness="3" cap="round" name="S" id="0:323">
+                    <SolidColor colorValue="22FFFFFF" name="C" id="0:324"/>
+                </Stroke>
+            </Shape>
+        </Node>
+
+        <!-- ============================================================
+             BEAT 4 (350–480f): CTA & MOTTO LOCKUP
+             ============================================================ -->
+        <Node x="0" y="0" opacity="0" name="Beat4_CTA" id="0:80">
+            <Text x="640" y="545" sizingValue="autoWidth" originX="0.5" originY="0.5" name="B4Location" id="0:81">
+                <TextStylePaint fontSize="16" fontAssetId="0:100" letterSpacing="0.6" name="S" id="0:82">
+                    <Fill name="F" id="0:325"><SolidColor colorValue="FFBFAECB" name="C" id="0:326"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:82" text="Abuja, Nigeria  ·  Serving teams worldwide" name="R" id="0:327"/>
+            </Text>
+
+            <Node x="640" y="468" scaleX="0.9" scaleY="0.9" name="B4Button" id="0:83">
+                <Text x="0" y="0" sizingValue="autoWidth" originX="0.5" originY="0.5" name="B4BtnText" id="0:84">
+                    <TextStylePaint fontSize="20" fontAssetId="0:102" name="S" id="0:85">
+                        <Fill name="F" id="0:328"><SolidColor colorValue="FF380B4C" name="C" id="0:329"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:85" text="nexahubtech.company/services" name="R" id="0:330"/>
+                </Text>
+                <Shape x="0" y="0" name="B4BtnPill" id="0:86">
+                    <Rectangle width="380" height="58" cornerRadiusTL="29" originX="0.5" originY="0.5" name="R" id="0:331"/>
+                    <Fill name="F" id="0:332"><SolidColor colorValue="FFFFFFFF" name="C" id="0:333"/></Fill>
+                </Shape>
+            </Node>
+
+            <Text x="640" y="375" sizingValue="autoWidth" originX="0.5" originY="0.5" name="B4Motto" id="0:87">
+                <TextStylePaint fontSize="64" fontAssetId="0:102" letterSpacing="-1.2" name="S" id="0:88">
+                    <Fill name="F" id="0:334"><SolidColor colorValue="FFFFFFFF" name="C" id="0:335"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:88" text="Design. Ship. Support." name="R" id="0:336"/>
+            </Text>
+
+            <Text x="640" y="305" sizingValue="autoWidth" originX="0.5" originY="0.5" name="B4Eyebrow" id="0:89">
+                <TextStylePaint fontSize="16" fontAssetId="0:101" letterSpacing="3" name="S" id="0:90">
+                    <Fill name="F" id="0:337"><SolidColor colorValue="FFF06BA8" name="C" id="0:338"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:90" text="NEXAHUBTECH STUDIO" name="R" id="0:339"/>
+            </Text>
+
+            <Shape x="640" y="215" scaleX="0.065" scaleY="0.065" name="B4Logo" id="0:91">
+                <PointsPath isClosed="true" name="P1" id="0:340">
+                    <StraightVertex x="-628.4" y="-628.4" id="0:341"/>
+                    <StraightVertex x="-242.8" y="-628.4" id="0:342"/>
+                    <StraightVertex x="-242.8" y="-528.4" id="0:343"/>
+                    <StraightVertex x="-528.4" y="-528.4" id="0:344"/>
+                    <StraightVertex x="-528.4" y="-50" id="0:345"/>
+                    <StraightVertex x="-628.4" y="-50" id="0:346"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P2" id="0:347">
+                    <StraightVertex x="-142.8" y="528.4" id="0:348"/>
+                    <StraightVertex x="142.8" y="528.4" id="0:349"/>
+                    <StraightVertex x="142.8" y="628.4" id="0:350"/>
+                    <StraightVertex x="-142.8" y="628.4" id="0:351"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P3" id="0:352">
+                    <StraightVertex x="628.4" y="624.8" id="0:353"/>
+                    <StraightVertex x="242.8" y="624.8" id="0:354"/>
+                    <StraightVertex x="242.8" y="524.8" id="0:355"/>
+                    <StraightVertex x="528.4" y="524.8" id="0:356"/>
+                    <StraightVertex x="528.4" y="46.4" id="0:357"/>
+                    <StraightVertex x="628.4" y="46.4" id="0:358"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P4" id="0:359">
+                    <StraightVertex x="-435.6" y="-435.6" id="0:360"/>
+                    <StraightVertex x="435.6" y="-435.6" id="0:361"/>
+                    <StraightVertex x="435.6" y="435.6" id="0:362"/>
+                    <StraightVertex x="-435.6" y="435.6" id="0:363"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P5" id="0:364">
+                    <StraightVertex x="628.4" y="-624.8" id="0:365"/>
+                    <StraightVertex x="628.4" y="-46.4" id="0:366"/>
+                    <StraightVertex x="528.4" y="-46.4" id="0:367"/>
+                    <StraightVertex x="528.4" y="-524.8" id="0:368"/>
+                    <StraightVertex x="242.8" y="-524.8" id="0:369"/>
+                    <StraightVertex x="242.8" y="-624.8" id="0:370"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P6" id="0:371">
+                    <StraightVertex x="-142.8" y="-628.4" id="0:372"/>
+                    <StraightVertex x="142.8" y="-628.4" id="0:373"/>
+                    <StraightVertex x="142.8" y="-528.4" id="0:374"/>
+                    <StraightVertex x="-142.8" y="-528.4" id="0:375"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P7" id="0:376">
+                    <StraightVertex x="-528.4" y="50" id="0:377"/>
+                    <StraightVertex x="-528.4" y="528.4" id="0:378"/>
+                    <StraightVertex x="-242.8" y="528.4" id="0:379"/>
+                    <StraightVertex x="-242.8" y="628.4" id="0:380"/>
+                    <StraightVertex x="-628.4" y="628.4" id="0:381"/>
+                    <StraightVertex x="-628.4" y="50" id="0:382"/>
+                </PointsPath>
+                <Fill fillRule="1" name="Fill" id="0:383">
+                    <SolidColor colorValue="FFFFFFFF" name="Color" id="0:384"/>
+                </Fill>
+            </Shape>
+        </Node>
+
+        <!-- ============================================================
+             BEAT 3 (210–355f): PRODUCTION SYSTEMS & ARCHITECTURE CARD
+             ============================================================ -->
+        <Node x="0" y="0" opacity="0" name="Beat3_Build" id="0:60">
+            <!-- Left copy -->
+            <Text x="100" y="235" sizingValue="autoWidth" originX="0" originY="0.5" name="B3Eyebrow" id="0:61">
+                <TextStylePaint fontSize="15" fontAssetId="0:101" letterSpacing="2.5" name="S" id="0:62">
+                    <Fill name="F" id="0:385"><SolidColor colorValue="FFF06BA8" name="C" id="0:386"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:62" text="PRODUCTION ENGINEERING" name="R" id="0:387"/>
+            </Text>
+
+            <Text x="100" y="335" width="460" sizingValue="autoHeight" wrapValue="wrap" originX="0" originY="0.5" name="B3Title" id="0:63">
+                <TextStylePaint fontSize="48" fontAssetId="0:102" lineHeight="54" letterSpacing="-1" name="S" id="0:64">
+                    <Fill name="F" id="0:388"><SolidColor colorValue="FFFFFFFF" name="C" id="0:389"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:64" text="Custom software, APIs &amp; cloud systems." name="R" id="0:390"/>
+            </Text>
+
+            <Text x="100" y="465" width="440" sizingValue="autoHeight" wrapValue="wrap" originX="0" originY="0.5" name="B3Sub" id="0:65">
+                <TextStylePaint fontSize="20" fontAssetId="0:100" lineHeight="30" name="S" id="0:66">
+                    <Fill name="F" id="0:391"><SolidColor colorValue="FFE6D9F0" name="C" id="0:392"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:66" text="Websites, mobile apps, process automation, and enterprise platforms engineered for real reliability." name="R" id="0:393"/>
+            </Text>
+
+            <!-- Right stylized product window -->
+            <Node x="900" y="370" name="B3Window" id="0:67">
+                <!-- Status pill inside window -->
+                <Text x="135" y="-128" sizingValue="autoWidth" originX="0.5" originY="0.5" name="B3PillText" id="0:68">
+                    <TextStylePaint fontSize="12" fontAssetId="0:101" letterSpacing="1" name="S" id="0:69">
+                        <Fill name="F" id="0:394"><SolidColor colorValue="FFFFFFFF" name="C" id="0:395"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:69" text="SHIPPED · LIVE" name="R" id="0:396"/>
+                </Text>
+                <Shape x="76" y="-128" name="B3PillDot" id="0:70">
+                    <Ellipse width="8" height="8" originX="0.5" originY="0.5" name="E" id="0:397"/>
+                    <Fill name="F" id="0:398"><SolidColor colorValue="FFF06BA8" name="C" id="0:399"/></Fill>
+                </Shape>
+                <Shape x="128" y="-128" name="B3PillBg" id="0:71">
+                    <Rectangle width="136" height="28" cornerRadiusTL="14" originX="0.5" originY="0.5" name="R" id="0:400"/>
+                    <Fill name="F" id="0:401"><SolidColor colorValue="33F06BA8" name="C" id="0:402"/></Fill>
+                </Shape>
+
+                <!-- Animated code/metric bars inside window -->
+                <Shape x="-165" y="-45" name="Bar1" id="0:72">
+                    <Rectangle width="180" height="14" cornerRadiusTL="7" originX="0" originY="0.5" name="R" id="0:201"/>
+                    <Fill name="F" id="0:403"><SolidColor colorValue="FFF06BA8" name="C" id="0:404"/></Fill>
+                </Shape>
+                <Shape x="-165" y="-10" name="Bar2" id="0:73">
+                    <Rectangle width="290" height="14" cornerRadiusTL="7" originX="0" originY="0.5" name="R" id="0:202"/>
+                    <Fill name="F" id="0:405"><SolidColor colorValue="99FFFFFF" name="C" id="0:406"/></Fill>
+                </Shape>
+                <Shape x="-165" y="25" name="Bar3" id="0:74">
+                    <Rectangle width="230" height="14" cornerRadiusTL="7" originX="0" originY="0.5" name="R" id="0:203"/>
+                    <Fill name="F" id="0:407"><SolidColor colorValue="66FFFFFF" name="C" id="0:408"/></Fill>
+                </Shape>
+
+                <!-- Three mini module cards at bottom of window -->
+                <Text x="-115" y="102" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Mod1T" id="0:75">
+                    <TextStylePaint fontSize="14" fontAssetId="0:101" name="S" id="0:204">
+                        <Fill name="F" id="0:409"><SolidColor colorValue="FFFFFFFF" name="C" id="0:410"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:204" text="Web &amp; Mobile" name="R" id="0:411"/>
+                </Text>
+                <Shape x="-115" y="102" name="Mod1Bg" id="0:205">
+                    <Rectangle width="120" height="58" cornerRadiusTL="12" originX="0.5" originY="0.5" name="R" id="0:412"/>
+                    <Fill name="F" id="0:413"><SolidColor colorValue="1AFFFFFF" name="C" id="0:414"/></Fill>
+                </Shape>
+
+                <Text x="20" y="102" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Mod2T" id="0:76">
+                    <TextStylePaint fontSize="14" fontAssetId="0:101" name="S" id="0:206">
+                        <Fill name="F" id="0:415"><SolidColor colorValue="FFFFFFFF" name="C" id="0:416"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:206" text="APIs &amp; Cloud" name="R" id="0:417"/>
+                </Text>
+                <Shape x="20" y="102" name="Mod2Bg" id="0:207">
+                    <Rectangle width="120" height="58" cornerRadiusTL="12" originX="0.5" originY="0.5" name="R" id="0:418"/>
+                    <Fill name="F" id="0:419"><SolidColor colorValue="1AFFFFFF" name="C" id="0:420"/></Fill>
+                </Shape>
+
+                <Text x="155" y="102" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Mod3T" id="0:77">
+                    <TextStylePaint fontSize="14" fontAssetId="0:101" name="S" id="0:208">
+                        <Fill name="F" id="0:421"><SolidColor colorValue="FFFFFFFF" name="C" id="0:422"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:208" text="Automation" name="R" id="0:423"/>
+                </Text>
+                <Shape x="155" y="102" name="Mod3Bg" id="0:209">
+                    <Rectangle width="120" height="58" cornerRadiusTL="12" originX="0.5" originY="0.5" name="R" id="0:424"/>
+                    <Fill name="F" id="0:425"><SolidColor colorValue="1AFFFFFF" name="C" id="0:426"/></Fill>
+                </Shape>
+
+                <!-- Window dots -->
+                <Shape x="-185" y="-128" name="Dot1" id="0:210">
+                    <Ellipse width="10" height="10" originX="0.5" originY="0.5" name="E" id="0:427"/>
+                    <Fill name="F" id="0:428"><SolidColor colorValue="FFF06BA8" name="C" id="0:429"/></Fill>
+                </Shape>
+                <Shape x="-167" y="-128" name="Dot2" id="0:211">
+                    <Ellipse width="10" height="10" originX="0.5" originY="0.5" name="E" id="0:430"/>
+                    <Fill name="F" id="0:431"><SolidColor colorValue="66FFFFFF" name="C" id="0:432"/></Fill>
+                </Shape>
+                <Shape x="-149" y="-128" name="Dot3" id="0:212">
+                    <Ellipse width="10" height="10" originX="0.5" originY="0.5" name="E" id="0:433"/>
+                    <Fill name="F" id="0:434"><SolidColor colorValue="44FFFFFF" name="C" id="0:435"/></Fill>
+                </Shape>
+
+                <!-- Window outer frame -->
+                <Shape x="0" y="0" name="B3WindowFrame" id="0:79">
+                    <Rectangle width="470" height="330" cornerRadiusTL="22" originX="0.5" originY="0.5" name="R" id="0:436"/>
+                    <Fill name="F" id="0:437">
+                        <LinearGradient startX="-235" startY="-165" endX="235" endY="165" name="G" id="0:438">
+                            <GradientStop colorValue="2EFFFFFF" position="0" id="0:439"/>
+                            <GradientStop colorValue="14FFFFFF" position="1" id="0:440"/>
+                        </LinearGradient>
+                    </Fill>
+                    <Stroke thickness="1.5" name="S" id="0:441"><SolidColor colorValue="38FFFFFF" name="C" id="0:442"/></Stroke>
+                </Shape>
+            </Node>
+        </Node>
+
+        <!-- ============================================================
+             BEAT 2 (90–215f): THREE-BEAT PILLARS (Design · Ship · Support)
+             ============================================================ -->
+        <Node x="0" y="0" opacity="0" name="Beat2_Pillars" id="0:40">
+            <Text x="640" y="175" sizingValue="autoWidth" originX="0.5" originY="0.5" name="B2Heading" id="0:41">
+                <TextStylePaint fontSize="42" fontAssetId="0:102" letterSpacing="-0.8" name="S" id="0:42">
+                    <Fill name="F" id="0:443"><SolidColor colorValue="FFFFFFFF" name="C" id="0:444"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:42" text="Two arms. One engineering standard." name="R" id="0:445"/>
+            </Text>
+
+            <!-- Card 1: Design -->
+            <Node x="255" y="395" name="Card1" id="0:43">
+                <Text x="-125" y="32" width="250" sizingValue="autoHeight" wrapValue="wrap" originX="0" originY="0.5" name="C1Desc" id="0:220">
+                    <TextStylePaint fontSize="18" fontAssetId="0:100" lineHeight="26" name="S" id="0:221">
+                        <Fill name="F" id="0:446"><SolidColor colorValue="FFE6D9F0" name="C" id="0:447"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:221" text="Scoped carefully around how your business actually works." name="R" id="0:448"/>
+                </Text>
+                <Text x="-125" y="-32" sizingValue="autoWidth" originX="0" originY="0.5" name="C1Title" id="0:222">
+                    <TextStylePaint fontSize="30" fontAssetId="0:102" name="S" id="0:223">
+                        <Fill name="F" id="0:449"><SolidColor colorValue="FFFFFFFF" name="C" id="0:450"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:223" text="Design" name="R" id="0:451"/>
+                </Text>
+                <Text x="-125" y="-82" sizingValue="autoWidth" originX="0" originY="0.5" name="C1Num" id="0:224">
+                    <TextStylePaint fontSize="14" fontAssetId="0:101" letterSpacing="2" name="S" id="0:225">
+                        <Fill name="F" id="0:452"><SolidColor colorValue="FFF06BA8" name="C" id="0:453"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:225" text="01  ·  DISCOVERY" name="R" id="0:454"/>
+                </Text>
+                <Shape x="0" y="0" name="C1Bg" id="0:226">
+                    <Rectangle width="320" height="250" cornerRadiusTL="20" originX="0.5" originY="0.5" name="R" id="0:455"/>
+                    <Fill name="F" id="0:456"><SolidColor colorValue="1FFFFFFF" name="C" id="0:457"/></Fill>
+                    <Stroke thickness="1.5" name="S" id="0:458"><SolidColor colorValue="33FFFFFF" name="C" id="0:459"/></Stroke>
+                </Shape>
+            </Node>
+
+            <!-- Card 2: Ship -->
+            <Node x="640" y="395" name="Card2" id="0:44">
+                <Text x="-125" y="32" width="250" sizingValue="autoHeight" wrapValue="wrap" originX="0" originY="0.5" name="C2Desc" id="0:230">
+                    <TextStylePaint fontSize="18" fontAssetId="0:100" lineHeight="26" name="S" id="0:231">
+                        <Fill name="F" id="0:460"><SolidColor colorValue="FFE6D9F0" name="C" id="0:461"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:231" text="Production web, mobile, and API systems built properly." name="R" id="0:462"/>
+                </Text>
+                <Text x="-125" y="-32" sizingValue="autoWidth" originX="0" originY="0.5" name="C2Title" id="0:232">
+                    <TextStylePaint fontSize="30" fontAssetId="0:102" name="S" id="0:233">
+                        <Fill name="F" id="0:463"><SolidColor colorValue="FFFFFFFF" name="C" id="0:464"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:233" text="Ship" name="R" id="0:465"/>
+                </Text>
+                <Text x="-125" y="-82" sizingValue="autoWidth" originX="0" originY="0.5" name="C2Num" id="0:234">
+                    <TextStylePaint fontSize="14" fontAssetId="0:101" letterSpacing="2" name="S" id="0:235">
+                        <Fill name="F" id="0:466"><SolidColor colorValue="FFF06BA8" name="C" id="0:467"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:235" text="02  ·  ENGINEERING" name="R" id="0:468"/>
+                </Text>
+                <Shape x="0" y="0" name="C2Bg" id="0:236">
+                    <Rectangle width="320" height="250" cornerRadiusTL="20" originX="0.5" originY="0.5" name="R" id="0:469"/>
+                    <Fill name="F" id="0:470"><SolidColor colorValue="26FFFFFF" name="C" id="0:471"/></Fill>
+                    <Stroke thickness="1.5" name="S" id="0:472"><SolidColor colorValue="44F06BA8" name="C" id="0:473"/></Stroke>
+                </Shape>
+            </Node>
+
+            <!-- Card 3: Support -->
+            <Node x="1025" y="395" name="Card3" id="0:45">
+                <Text x="-125" y="32" width="250" sizingValue="autoHeight" wrapValue="wrap" originX="0" originY="0.5" name="C3Desc" id="0:240">
+                    <TextStylePaint fontSize="18" fontAssetId="0:100" lineHeight="26" name="S" id="0:241">
+                        <Fill name="F" id="0:474"><SolidColor colorValue="FFE6D9F0" name="C" id="0:475"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:241" text="Updates, cloud hosting, and real support long after launch." name="R" id="0:476"/>
+                </Text>
+                <Text x="-125" y="-32" sizingValue="autoWidth" originX="0" originY="0.5" name="C3Title" id="0:242">
+                    <TextStylePaint fontSize="30" fontAssetId="0:102" name="S" id="0:243">
+                        <Fill name="F" id="0:477"><SolidColor colorValue="FFFFFFFF" name="C" id="0:478"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:243" text="Support" name="R" id="0:479"/>
+                </Text>
+                <Text x="-125" y="-82" sizingValue="autoWidth" originX="0" originY="0.5" name="C3Num" id="0:244">
+                    <TextStylePaint fontSize="14" fontAssetId="0:101" letterSpacing="2" name="S" id="0:245">
+                        <Fill name="F" id="0:480"><SolidColor colorValue="FFF06BA8" name="C" id="0:481"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:245" text="03  ·  LONGEVITY" name="R" id="0:482"/>
+                </Text>
+                <Shape x="0" y="0" name="C3Bg" id="0:246">
+                    <Rectangle width="320" height="250" cornerRadiusTL="20" originX="0.5" originY="0.5" name="R" id="0:483"/>
+                    <Fill name="F" id="0:484"><SolidColor colorValue="1FFFFFFF" name="C" id="0:485"/></Fill>
+                    <Stroke thickness="1.5" name="S" id="0:486"><SolidColor colorValue="33FFFFFF" name="C" id="0:487"/></Stroke>
+                </Shape>
+            </Node>
+
+            <!-- Connecting beam above cards -->
+            <Shape x="640" y="250" name="PillarBeam" id="0:46">
+                <PointsPath isClosed="false" name="P" id="0:488">
+                    <StraightVertex x="-385" y="0" id="0:489"/>
+                    <StraightVertex x="385" y="0" id="0:490"/>
+                </PointsPath>
+                <Stroke thickness="3" cap="round" name="S" id="0:491">
+                    <SolidColor colorValue="AAF06BA8" name="C" id="0:492"/>
+                    <TrimPath start="0" end="0" offset="0" modeValue="sequential" name="Trim" id="0:47"/>
+                </Stroke>
+            </Shape>
+        </Node>
+
+        <!-- ============================================================
+             BEAT 1 (0–95f): HERO BRAND REVEAL
+             ============================================================ -->
+        <Node x="0" y="0" opacity="1" name="Beat1_Hero" id="0:10">
+            <Text x="640" y="492" sizingValue="autoWidth" originX="0.5" originY="0.5" name="B1Sub" id="0:11">
+                <TextStylePaint fontSize="22" fontAssetId="0:100" name="S" id="0:250">
+                    <Fill name="F" id="0:493"><SolidColor colorValue="FFE6D9F0" name="C" id="0:494"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:250" text="Custom software designed, built &amp; supported for businesses." name="R" id="0:495"/>
+            </Text>
+
+            <Text x="640" y="410" sizingValue="autoWidth" originX="0.5" originY="0.5" name="B1Headline" id="0:12">
+                <TextStylePaint fontSize="74" fontAssetId="0:102" letterSpacing="-1.5" name="S" id="0:251">
+                    <Fill name="F" id="0:496"><SolidColor colorValue="FFFFFFFF" name="C" id="0:497"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:251" text="Software built to last." name="R" id="0:498"/>
+            </Text>
+
+            <Text x="640" y="330" sizingValue="autoWidth" originX="0.5" originY="0.5" name="B1Eyebrow" id="0:13">
+                <TextStylePaint fontSize="16" fontAssetId="0:101" letterSpacing="3.5" name="S" id="0:252">
+                    <Fill name="F" id="0:499"><SolidColor colorValue="FFF06BA8" name="C" id="0:500"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:252" text="NEXAHUBTECH STUDIO" name="R" id="0:501"/>
+            </Text>
+
+            <Shape x="640" y="232" scaleX="0.07" scaleY="0.07" rotation="-0.25" name="B1Logo" id="0:14">
+                <PointsPath isClosed="true" name="P1" id="0:502">
+                    <StraightVertex x="-628.4" y="-628.4" id="0:503"/>
+                    <StraightVertex x="-242.8" y="-628.4" id="0:504"/>
+                    <StraightVertex x="-242.8" y="-528.4" id="0:505"/>
+                    <StraightVertex x="-528.4" y="-528.4" id="0:506"/>
+                    <StraightVertex x="-528.4" y="-50" id="0:507"/>
+                    <StraightVertex x="-628.4" y="-50" id="0:508"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P2" id="0:509">
+                    <StraightVertex x="-142.8" y="528.4" id="0:510"/>
+                    <StraightVertex x="142.8" y="528.4" id="0:511"/>
+                    <StraightVertex x="142.8" y="628.4" id="0:512"/>
+                    <StraightVertex x="-142.8" y="628.4" id="0:513"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P3" id="0:514">
+                    <StraightVertex x="628.4" y="624.8" id="0:515"/>
+                    <StraightVertex x="242.8" y="624.8" id="0:516"/>
+                    <StraightVertex x="242.8" y="524.8" id="0:517"/>
+                    <StraightVertex x="528.4" y="524.8" id="0:518"/>
+                    <StraightVertex x="528.4" y="46.4" id="0:519"/>
+                    <StraightVertex x="628.4" y="46.4" id="0:520"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P4" id="0:521">
+                    <StraightVertex x="-435.6" y="-435.6" id="0:522"/>
+                    <StraightVertex x="435.6" y="-435.6" id="0:523"/>
+                    <StraightVertex x="435.6" y="435.6" id="0:524"/>
+                    <StraightVertex x="-435.6" y="435.6" id="0:525"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P5" id="0:526">
+                    <StraightVertex x="628.4" y="-624.8" id="0:527"/>
+                    <StraightVertex x="628.4" y="-46.4" id="0:528"/>
+                    <StraightVertex x="528.4" y="-46.4" id="0:529"/>
+                    <StraightVertex x="528.4" y="-524.8" id="0:530"/>
+                    <StraightVertex x="242.8" y="-524.8" id="0:531"/>
+                    <StraightVertex x="242.8" y="-624.8" id="0:532"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P6" id="0:533">
+                    <StraightVertex x="-142.8" y="-628.4" id="0:534"/>
+                    <StraightVertex x="142.8" y="-628.4" id="0:535"/>
+                    <StraightVertex x="142.8" y="-528.4" id="0:536"/>
+                    <StraightVertex x="-142.8" y="-528.4" id="0:537"/>
+                </PointsPath>
+                <PointsPath isClosed="true" name="P7" id="0:538">
+                    <StraightVertex x="-528.4" y="50" id="0:539"/>
+                    <StraightVertex x="-528.4" y="528.4" id="0:540"/>
+                    <StraightVertex x="-242.8" y="528.4" id="0:541"/>
+                    <StraightVertex x="-242.8" y="628.4" id="0:542"/>
+                    <StraightVertex x="-628.4" y="628.4" id="0:543"/>
+                    <StraightVertex x="-628.4" y="50" id="0:544"/>
+                </PointsPath>
+                <Fill fillRule="1" name="Fill" id="0:545">
+                    <SolidColor colorValue="FFFFFFFF" name="Color" id="0:546"/>
+                </Fill>
+            </Shape>
+        </Node>
+
+        <!-- ============================================================
+             AMBIENT BACKGROUND ORBS & BRAND WATERMARK
+             ============================================================ -->
+        <Shape x="1080" y="140" name="OrbRose" id="0:95">
+            <Ellipse width="540" height="540" originX="0.5" originY="0.5" name="E" id="0:547"/>
+            <Fill name="F" id="0:548">
+                <RadialGradient startX="0" startY="0" endX="270" endY="0" name="RG" id="0:549">
+                    <GradientStop colorValue="44F06BA8" position="0" id="0:550"/>
+                    <GradientStop colorValue="00F06BA8" position="1" id="0:551"/>
+                </RadialGradient>
+            </Fill>
+        </Shape>
+        <Shape x="200" y="600" name="OrbViolet" id="0:96">
+            <Ellipse width="620" height="620" originX="0.5" originY="0.5" name="E" id="0:552"/>
+            <Fill name="F" id="0:553">
+                <RadialGradient startX="0" startY="0" endX="310" endY="0" name="RG" id="0:554">
+                    <GradientStop colorValue="556A2CAD" position="0" id="0:555"/>
+                    <GradientStop colorValue="006A2CAD" position="1" id="0:556"/>
+                </RadialGradient>
+            </Fill>
+        </Shape>
+
+        <!-- Background surface (last child = bottommost layer) -->
+        <Shape x="640" y="360" name="Background" id="0:99">
+            <Rectangle width="1280" height="720" originX="0.5" originY="0.5" name="R" id="0:557"/>
+            <Fill name="F" id="0:558">
+                <LinearGradient startX="-640" startY="-360" endX="640" endY="360" name="BG" id="0:559">
+                    <GradientStop colorValue="FF4A1063" position="0" id="0:560"/>
+                    <GradientStop colorValue="FF311049" position="0.55" id="0:561"/>
+                    <GradientStop colorValue="FF1C0729" position="1" id="0:562"/>
+                </LinearGradient>
+            </Fill>
+        </Shape>
+
+        <!-- ============================================================
+             STATE MACHINE & 8-SECOND (480f @ 60fps) ANIMATION
+             ============================================================ -->
+        <StateMachine name="StudioMarketingSM" id="0:7">
+            <StateMachineLayer name="Main" id="0:8">
+                <AnyState x="200" y="-120" id="0:563"/>
+                <ExitState x="400" y="-120" id="0:564"/>
+                <EntryState id="0:565">
+                    <StateTransition stateToId="0:109" id="0:566"/>
+                </EntryState>
+                <AnimationState x="200" animationId="0:6" id="0:109"/>
+            </StateMachineLayer>
+        </StateMachine>
+
+        <LinearAnimation fps="60" duration="480" loopValue="loop" name="StudioMarketing" id="0:6">
+            <!-- Global progress bar -->
+            <KeyedObject objectId="0:30" id="0:567">
+                <KeyedProperty propertyKey="115" id="0:568">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="linear" id="0:569"/>
+                    <KeyFrameDouble value="1" frame="480" interpolationType="linear" id="0:570"/>
+                </KeyedProperty>
+            </KeyedObject>
+
+            <!-- Ambient orbs drift -->
+            <KeyedObject objectId="0:95" id="0:571">
+                <KeyedProperty propertyKey="13" id="0:572">
+                    <KeyFrameDouble value="1080" frame="0" interpolationType="cubic" id="0:573">
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:574"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="980" frame="240" interpolationType="cubic" id="0:575">
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:576"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="1080" frame="480" interpolationType="linear" id="0:577"/>
+                </KeyedProperty>
+                <KeyedProperty propertyKey="14" id="0:578">
+                    <KeyFrameDouble value="140" frame="0" interpolationType="cubic" id="0:579">
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:580"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="220" frame="240" interpolationType="cubic" id="0:581">
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:582"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="140" frame="480" interpolationType="linear" id="0:583"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:96" id="0:584">
+                <KeyedProperty propertyKey="13" id="0:585">
+                    <KeyFrameDouble value="200" frame="0" interpolationType="cubic" id="0:586">
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:587"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="310" frame="240" interpolationType="cubic" id="0:588">
+                        <CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:589"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="200" frame="480" interpolationType="linear" id="0:590"/>
+                </KeyedProperty>
+            </KeyedObject>
+
+            <!-- Beat 1: Hero (0-100f) -->
+            <KeyedObject objectId="0:10" id="0:591">
+                <KeyedProperty propertyKey="18" id="0:592">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="cubic" id="0:593">
+                        <CubicEaseInterpolator x1="0" y1="0" x2="0.2" y2="1" id="0:594"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="20" interpolationType="hold" id="0:595"/>
+                    <KeyFrameDouble value="1" frame="80" interpolationType="cubic" id="0:596">
+                        <CubicEaseInterpolator x1="0.4" y1="0" x2="1" y2="1" id="0:597"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="100" interpolationType="hold" id="0:598"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:14" id="0:599">
+                <KeyedProperty propertyKey="15" id="0:600">
+                    <KeyFrameDouble value="-0.35" frame="0" interpolationType="cubic" id="0:601">
+                        <CubicEaseInterpolator x1="0.16" y1="1" x2="0.3" y2="1" id="0:602"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="32" interpolationType="hold" id="0:603"/>
+                </KeyedProperty>
+                <KeyedProperty propertyKey="16" id="0:604">
+                    <KeyFrameDouble value="0.04" frame="0" interpolationType="cubic" id="0:605">
+                        <CubicEaseInterpolator x1="0.16" y1="1" x2="0.3" y2="1" id="0:606"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="0.07" frame="32" interpolationType="hold" id="0:607"/>
+                </KeyedProperty>
+                <KeyedProperty propertyKey="17" id="0:608">
+                    <KeyFrameDouble value="0.04" frame="0" interpolationType="cubic" id="0:609">
+                        <CubicEaseInterpolator x1="0.16" y1="1" x2="0.3" y2="1" id="0:610"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="0.07" frame="32" interpolationType="hold" id="0:611"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:12" id="0:612">
+                <KeyedProperty propertyKey="14" id="0:613">
+                    <KeyFrameDouble value="440" frame="6" interpolationType="cubic" id="0:614">
+                        <CubicEaseInterpolator x1="0.16" y1="1" x2="0.3" y2="1" id="0:615"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="410" frame="34" interpolationType="hold" id="0:616"/>
+                </KeyedProperty>
+            </KeyedObject>
+
+            <!-- Beat 2: Pillars (92-212f) -->
+            <KeyedObject objectId="0:40" id="0:617">
+                <KeyedProperty propertyKey="18" id="0:618">
+                    <KeyFrameDouble value="0" frame="90" interpolationType="cubic" id="0:619">
+                        <CubicEaseInterpolator x1="0" y1="0" x2="0.2" y2="1" id="0:620"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="108" interpolationType="hold" id="0:621"/>
+                    <KeyFrameDouble value="1" frame="195" interpolationType="cubic" id="0:622">
+                        <CubicEaseInterpolator x1="0.4" y1="0" x2="1" y2="1" id="0:623"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="212" interpolationType="hold" id="0:624"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:43" id="0:625">
+                <KeyedProperty propertyKey="14" id="0:626">
+                    <KeyFrameDouble value="455" frame="95" interpolationType="cubic" id="0:627">
+                        <CubicEaseInterpolator x1="0.16" y1="1" x2="0.3" y2="1" id="0:628"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="395" frame="125" interpolationType="hold" id="0:629"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:44" id="0:630">
+                <KeyedProperty propertyKey="14" id="0:631">
+                    <KeyFrameDouble value="455" frame="105" interpolationType="cubic" id="0:632">
+                        <CubicEaseInterpolator x1="0.16" y1="1" x2="0.3" y2="1" id="0:633"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="395" frame="135" interpolationType="hold" id="0:634"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:45" id="0:635">
+                <KeyedProperty propertyKey="14" id="0:636">
+                    <KeyFrameDouble value="455" frame="115" interpolationType="cubic" id="0:637">
+                        <CubicEaseInterpolator x1="0.16" y1="1" x2="0.3" y2="1" id="0:638"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="395" frame="145" interpolationType="hold" id="0:639"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:47" id="0:640">
+                <KeyedProperty propertyKey="115" id="0:641">
+                    <KeyFrameDouble value="0" frame="110" interpolationType="cubic" id="0:642">
+                        <CubicEaseInterpolator x1="0.25" y1="0.1" x2="0.25" y2="1" id="0:643"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="165" interpolationType="hold" id="0:644"/>
+                </KeyedProperty>
+            </KeyedObject>
+
+            <!-- Beat 3: Production Engineering (215-360f) -->
+            <KeyedObject objectId="0:60" id="0:645">
+                <KeyedProperty propertyKey="18" id="0:646">
+                    <KeyFrameDouble value="0" frame="215" interpolationType="cubic" id="0:647">
+                        <CubicEaseInterpolator x1="0" y1="0" x2="0.2" y2="1" id="0:648"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="235" interpolationType="hold" id="0:649"/>
+                    <KeyFrameDouble value="1" frame="340" interpolationType="cubic" id="0:650">
+                        <CubicEaseInterpolator x1="0.4" y1="0" x2="1" y2="1" id="0:651"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="360" interpolationType="hold" id="0:652"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:67" id="0:653">
+                <KeyedProperty propertyKey="13" id="0:654">
+                    <KeyFrameDouble value="960" frame="218" interpolationType="cubic" id="0:655">
+                        <CubicEaseInterpolator x1="0.16" y1="1" x2="0.3" y2="1" id="0:656"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="900" frame="255" interpolationType="hold" id="0:657"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:201" id="0:658">
+                <KeyedProperty propertyKey="20" id="0:659">
+                    <KeyFrameDouble value="30" frame="235" interpolationType="cubic" id="0:660">
+                        <CubicEaseInterpolator x1="0.16" y1="1" x2="0.3" y2="1" id="0:661"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="240" frame="275" interpolationType="hold" id="0:662"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:202" id="0:663">
+                <KeyedProperty propertyKey="20" id="0:664">
+                    <KeyFrameDouble value="30" frame="243" interpolationType="cubic" id="0:665">
+                        <CubicEaseInterpolator x1="0.16" y1="1" x2="0.3" y2="1" id="0:666"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="315" frame="283" interpolationType="hold" id="0:667"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:203" id="0:668">
+                <KeyedProperty propertyKey="20" id="0:669">
+                    <KeyFrameDouble value="30" frame="251" interpolationType="cubic" id="0:670">
+                        <CubicEaseInterpolator x1="0.16" y1="1" x2="0.3" y2="1" id="0:671"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="265" frame="291" interpolationType="hold" id="0:672"/>
+                </KeyedProperty>
+            </KeyedObject>
+
+            <!-- Beat 4: CTA Lockup (352-480f) -->
+            <KeyedObject objectId="0:80" id="0:673">
+                <KeyedProperty propertyKey="18" id="0:674">
+                    <KeyFrameDouble value="0" frame="352" interpolationType="cubic" id="0:675">
+                        <CubicEaseInterpolator x1="0" y1="0" x2="0.2" y2="1" id="0:676"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="372" interpolationType="hold" id="0:677"/>
+                    <KeyFrameDouble value="1" frame="458" interpolationType="cubic" id="0:678">
+                        <CubicEaseInterpolator x1="0.4" y1="0" x2="1" y2="1" id="0:679"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="478" interpolationType="hold" id="0:680"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:83" id="0:681">
+                <KeyedProperty propertyKey="16" id="0:682">
+                    <KeyFrameDouble value="0.88" frame="362" interpolationType="cubic" id="0:683">
+                        <CubicEaseInterpolator x1="0.16" y1="1" x2="0.3" y2="1" id="0:684"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="1.0" frame="395" interpolationType="hold" id="0:685"/>
+                </KeyedProperty>
+                <KeyedProperty propertyKey="17" id="0:686">
+                    <KeyFrameDouble value="0.88" frame="362" interpolationType="cubic" id="0:687">
+                        <CubicEaseInterpolator x1="0.16" y1="1" x2="0.3" y2="1" id="0:688"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="1.0" frame="395" interpolationType="hold" id="0:689"/>
+                </KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+    </Artboard>
+</Rive>

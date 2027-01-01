@@ -63,7 +63,7 @@ test("an application reaches the staff console", async ({
 	};
 	await choose("Gender", "Female");
 	await choose("Employment status", "Student");
-	await choose("Training mode", "Hybrid — online and in-home");
+	await choose("Training mode", "Hybrid (both in-house and virtual)");
 	await choose("Do you have prior experience in tech?", "Yes");
 	await field("Briefly describe your experience").fill(
 		"Built a small Flutter app.",
@@ -95,7 +95,7 @@ test("an application reaches the staff console", async ({
 		phone: "0913 451 3173",
 		gender: "Female",
 		employment: "Student",
-		mode: "Hybrid — online and in-home",
+		mode: "Hybrid (both in-house and virtual)",
 		has_experience: true,
 		experience_detail: "Built a small Flutter app.",
 		has_laptop: true,

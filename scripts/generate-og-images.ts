@@ -9,7 +9,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { basename } from "node:path";
 import { COURSES } from "../src/lib/courses";
-import { modeForPath } from "../src/lib/mode";
+import { inAcademy } from "../src/lib/site";
 import { coursePage, PAGES, type Page, servicePage } from "../src/lib/pages";
 import { SERVICES } from "../src/lib/services";
 
@@ -105,6 +105,13 @@ function svg(
 	   push the subline off the bottom of the card */
 	const lastBaseline = top + (lines.length - 1) * (size + 14);
 	const blockEnd = accent ? lastBaseline + size + 14 : lastBaseline;
+	/* the Academy's cards carry the site's one gradient, violet → orange (its
+	   dark-ground values, --accent → --orange-ink under .dark), on the same
+	   things it marks on the page: the Academy's name and the highlighted
+	   phrase. The studio's cards keep the rose cue. librsvg gives a <tspan> no
+	   box of its own, so the name's gradient is pinned to where it sits. */
+	const cue = academy ? "url(#hot)" : "#f9a8cd";
+	const rule = academy ? "url(#hot)" : "#f06ba8";
 	return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -113,6 +120,10 @@ function svg(
     <radialGradient id="glow" cx="0.82" cy="0.18" r="0.55">
       <stop offset="0%" stop-color="#f06ba8" stop-opacity="0.30"/><stop offset="100%" stop-color="#f06ba8" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="hot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7"/><stop offset="100%" stop-color="#ff9a62"/>
+    </linearGradient>
+    <linearGradient id="hot-name" href="#hot" gradientUnits="userSpaceOnUse" x1="366" y1="0" x2="494" y2="0"/>
     <radialGradient id="glow2" cx="0.08" cy="0.92" r="0.5">
       <stop offset="0%" stop-color="#6a2cad" stop-opacity="0.38"/><stop offset="100%" stop-color="#6a2cad" stop-opacity="0"/>
     </radialGradient>
@@ -121,11 +132,11 @@ function svg(
   <rect width="1200" height="630" fill="url(#glow)"/>
   <rect width="1200" height="630" fill="url(#glow2)"/>
   <g transform="translate(80,74) scale(0.0501)">${logo}</g>
-  <text x="150" y="112" font-family="Cal Sans" font-weight="400" font-size="34" letter-spacing="-0.5" fill="#ffffff">NexaHubTech${academy ? '<tspan dx="12" fill="#f9a8cd" font-weight="400" font-size="30">Academy</tspan>' : ""}</text>
-  <text x="80" y="186" font-family="Hanken Grotesk" font-weight="600" font-size="26" fill="#f9a8cd" letter-spacing="3">${esc(eyebrow.toUpperCase())}</text>
+  <text x="150" y="112" font-family="Cal Sans" font-weight="400" font-size="34" letter-spacing="-0.5" fill="#ffffff">NexaHubTech${academy ? '<tspan dx="12" fill="url(#hot-name)" font-weight="400" font-size="30">Academy</tspan>' : ""}</text>
+  <text x="80" y="186" font-family="Hanken Grotesk" font-weight="600" font-size="26" fill="${cue}" letter-spacing="3">${esc(eyebrow.toUpperCase())}</text>
   ${body}
-  ${accent ? `<text x="80" y="${blockEnd}" font-family="Cal Sans" font-weight="400" font-size="${size}" letter-spacing="${track}" fill="#f9a8cd">${esc(accent)}</text>` : ""}
-  <rect x="80" y="${blockEnd + 46}" width="86" height="4" rx="2" fill="#f06ba8"/>
+  ${accent ? `<text x="80" y="${blockEnd}" font-family="Cal Sans" font-weight="400" font-size="${size}" letter-spacing="${track}" fill="${cue}">${esc(accent)}</text>` : ""}
+  <rect x="80" y="${blockEnd + 46}" width="86" height="4" rx="2" fill="${rule}"/>
   <text x="80" y="${blockEnd + 104}" font-family="Hanken Grotesk" font-weight="500" font-size="27" fill="#cfbcdd">${esc(sub)}</text>
 </svg>`;
 }
@@ -142,7 +153,7 @@ const jobs = pages.map((p) => ({
 	...p.card,
 	accent: p.card.accent ?? "",
 	/* the Academy's pages carry its name on their cards, like they do in the header */
-	academy: modeForPath(p.path) === "learn",
+	academy: inAcademy(p.path),
 }));
 
 await ensureFonts();

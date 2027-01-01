@@ -60,7 +60,7 @@ export const PRIVACY: LegalSection[] = [
 		t: "Who we are",
 		blocks: [
 			{
-				p: `This policy explains what personal data NexaHubTech collects, why, and what you can ask us to do with it. NexaHubTech is ${COMPANY}, a Nigerian company that builds software and runs NexaHubTech Academy, which teaches tech skills in live classes, online and in person at our centre in Kubwa, Abuja.`,
+				p: `This policy explains what personal data NexaHubTech collects, why, and what you can ask us to do with it. NexaHubTech is ${COMPANY}, a Nigerian company that builds software and runs NexaHubTech Academy, which teaches tech skills in live classes, virtually and in-house at our centre in Kubwa, Abuja.`,
 			},
 			{
 				p: `We decide how your data is used, so under Nigeria's Data Protection Act 2023 (NDPA) we are its data controller. You can reach us at ${EMAIL} or ${PHONE}, or write to us at ${ADDRESS}.`,
@@ -81,7 +81,7 @@ export const PRIVACY: LegalSection[] = [
 				ul: [
 					"your full name, email address and phone number",
 					"your gender and employment status",
-					"the course you want and how you want to take it (online, in-home or hybrid)",
+					"the course you want and how you want to take it (in-house, virtual or hybrid)",
 					"whether you have done anything similar before, and what",
 					"whether you have a laptop, how you heard about us, and whether you can commit to the course",
 					"any comments you add",
@@ -257,7 +257,7 @@ export const PRIVACY: LegalSection[] = [
 		t: "Cookies and local storage",
 		blocks: [
 			{
-				p: "This website uses no analytics or advertising trackers. It sets one cookie, `nht-mode`, which remembers whether you were last looking at our software studio or at NexaHubTech Academy, so the site opens in the same section next time. It keeps a copy of the same setting in your browser's local storage. It holds nothing else and lasts one year.",
+				p: "This website sets no cookies and uses no analytics or advertising trackers. It remembers one thing in your browser: whether you chose the light or dark theme. That stays on your device and is not sent to us.",
 			},
 			{
 				p: "The student portal and the staff console use a cookie to keep you signed in. They use no advertising trackers either.",
@@ -321,7 +321,7 @@ export const TERMS: LegalSection[] = [
 		blocks: [
 			{
 				ul: [
-					"Each course's fee is shown on its course page and on our [Pricing](/fees) page, in Nigerian naira, and covers the whole course. Online and in-person places are priced differently.",
+					"Each course's fee is shown on its course page and on our [Pricing](/pricing) page, in Nigerian naira, and covers the whole course. Virtual and in-house places are priced differently.",
 					"You pay the fee in full before your first session, or in the equal instalments shown on the course page, which cost a little more in total. We agree your payment plan with you when you enrol.",
 					"We send you an invoice for each amount due.",
 					"If an instalment is not paid when it is due, we may pause your access to classes and to the student portal until it is paid.",

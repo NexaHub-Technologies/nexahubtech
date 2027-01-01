@@ -7,15 +7,15 @@ Canonical page: https://nexahubtech.company/courses/data-analysis
 | | |
 |---|---|
 | Subject | Data Analysis |
-| Fee — live online | ₦130,000, or 2 × ₦70,000 |
-| Fee — in person | ₦160,000, or 2 × ₦87,500 |
+| Fee — virtual | ₦130,000, or 2 × ₦70,000 |
+| Fee — in-house | ₦160,000, or 2 × ₦87,500 |
 | Duration | 10 Weeks |
-| Format | Taught live — online or in person. |
+| Format | Taught live — virtual or in-house. |
 | Level | Open to beginners who enjoy a question |
 | Start | Any day |
-| Session times | Mon, Wed, Fri · 8:30 AM – 11:00 AM (in person); Tue, Thu · 2:00 PM – 4:00 PM (in person); Sat · 12:30 PM – 3:30 PM (in person); Mon, Wed, Fri · 7:00 PM – 9:00 PM (live online); Tue, Thu · 7:00 PM – 9:00 PM (live online) |
+| Session times | Mon, Wed, Fri · 8:30 AM – 11:00 AM (in-house); Tue, Thu · 2:00 PM – 4:00 PM (in-house); Sat · 12:30 PM – 3:30 PM (in-house); Mon, Wed, Fri · 7:00 PM – 9:00 PM (virtual); Tue, Thu · 7:00 PM – 9:00 PM (virtual) |
 
-You choose how you learn. Join live online from anywhere, with materials and feedback shared on WhatsApp, or attend in person in a class of no more than 6. The instructor, the materials and the standard are the same either way — and you start the day you are ready.
+You choose how you learn. Join a live virtual class from anywhere, with materials and feedback shared on WhatsApp, or learn in-house at our Kubwa centre. The instructor, the materials and the standard are the same either way — and you start the day you are ready.
 
 ## The idea this course installs: Data answers the question you actually asked
 
@@ -46,7 +46,7 @@ What you need to have:
 01. **Thinking with data** — Asking the right questions. What data can tell you — and what it can't.
 02. **SQL for analysis** — Query, filter, and join data. Get comfortable pulling insights from real databases.
 03. **Python for data** — Pandas, NumPy, and Jupyter. Clean, transform, and explore datasets efficiently.
-04. **Visualization & storytelling** — Charts, dashboards, and narratives. Make your findings clear and compelling.
+04. **Visualisation & storytelling** — Charts, dashboards, and narratives. Make your findings clear and compelling.
 05. **A real analysis project** — Take a dataset from question to insight to presentation.
 
 ## What you build
@@ -66,7 +66,7 @@ What you need to have:
 
 - SQL and Python for data work
 - Data cleaning and transformation
-- Visualization with real datasets
+- Visualisation with real datasets
 - Analytical thinking and storytelling
 - Capstone analysis project
 

@@ -1,6 +1,6 @@
 /* Preview stand-ins for @tanstack/react-router: a card has no router. Links are
    plain anchors that do not navigate, and the current path is PREVIEW_PATH — a
-   page neither arm owns (build.ts checks), so a card's mode follows its theme. */
+   page outside the Academy's section (build.ts checks). */
 const R = window.React;
 const PATH = PREVIEW_PATH;
 
@@ -48,6 +48,34 @@ export function Link({
 		},
 		children,
 	);
+}
+
+/* createLink(Comp): a Link that renders Comp in place of the <a> — Comp
+   receives the resolved href, as it would from the router */
+export function createLink(Comp) {
+	return function CreatedLink({
+		to,
+		params,
+		search,
+		hash,
+		onClick,
+		activeProps,
+		activeOptions,
+		inactiveProps,
+		preload,
+		replace,
+		resetScroll,
+		...rest
+	}) {
+		return R.createElement(Comp, {
+			...rest,
+			href: hrefFor(to, params, search, hash),
+			onClick: (e) => {
+				e.preventDefault();
+				onClick?.(e);
+			},
+		});
+	};
 }
 
 export function useRouterState({ select } = {}) {

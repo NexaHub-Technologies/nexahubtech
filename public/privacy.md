@@ -8,7 +8,7 @@ Last updated: 30 November 2026
 
 ## Who we are
 
-This policy explains what personal data NexaHubTech collects, why, and what you can ask us to do with it. NexaHubTech is NexaHubTech Limited (RC 9545130), a Nigerian company that builds software and runs NexaHubTech Academy, which teaches tech skills in live classes, online and in person at our centre in Kubwa, Abuja.
+This policy explains what personal data NexaHubTech collects, why, and what you can ask us to do with it. NexaHubTech is NexaHubTech Limited (RC 9545130), a Nigerian company that builds software and runs NexaHubTech Academy, which teaches tech skills in live classes, virtually and in-house at our centre in Kubwa, Abuja.
 
 We decide how your data is used, so under Nigeria's Data Protection Act 2023 (NDPA) we are its data controller. You can reach us at [nexahubt@gmail.com](mailto:nexahubt@gmail.com) or [+234 913 451 3173](tel:+2349134513173), or write to us at Phase 2, F01 Building Materials Market, Kubwa, FCT-Abuja, Nigeria.
 
@@ -20,7 +20,7 @@ It covers this website, the NexaHubTech Academy student portal and staff console
 
 - your full name, email address and phone number
 - your gender and employment status
-- the course you want and how you want to take it (online, in-home or hybrid)
+- the course you want and how you want to take it (in-house, virtual or hybrid)
 - whether you have done anything similar before, and what
 - whether you have a laptop, how you heard about us, and whether you can commit to the course
 - any comments you add
@@ -129,7 +129,7 @@ Students under 18 can enrol only with the consent of a parent or guardian. The p
 
 ## Cookies and local storage
 
-This website uses no analytics or advertising trackers. It sets one cookie, `nht-mode`, which remembers whether you were last looking at our software studio or at NexaHubTech Academy, so the site opens in the same section next time. It keeps a copy of the same setting in your browser's local storage. It holds nothing else and lasts one year.
+This website sets no cookies and uses no analytics or advertising trackers. It remembers one thing in your browser: whether you chose the light or dark theme. That stays on your device and is not sent to us.
 
 The student portal and the staff console use a cookie to keep you signed in. They use no advertising trackers either.
 
